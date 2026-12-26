@@ -2,8 +2,10 @@
 
 **A minimal robot-use agent: one model, one conversation, one loop of 100 lines.**
 
-A general-purpose model looks at a robot's camera images and drives the robot with short JSON commands. mini-RUA is the
-smallest harness around that idea that still works. It is to robots what
+A general-purpose model looks at a robot's camera images and drives the robot with short JSON commands. mini-RUA is a
+simple, universal harness around that idea: any vision model, any robot, one loop. Because the harness is the same for
+every model, models can be compared inside it. Against each model's default harness (Codex, Claude Code) it solves about
+as many episodes, for 82% to 102% of the cost. It is to robots what
 [mini-SWE-agent](https://github.com/SWE-agent/mini-swe-agent) is to code: small enough to read in one sitting, and a
 baseline to start from before building anything more elaborate.
 
@@ -20,11 +22,12 @@ nothing else, and has to say by itself when it is done.
 **Figure 1.** One panel per benchmark: cost per episode across, success rate up, the same scale in every panel. Each
 model is two circles: open for the model in its default harness (Codex or Claude Code), blue for the same model in
 mini-RUA, on the same episodes. Up and to the left is better. n is the number of episodes. Seven benchmarks, four
-models, 28 pairs.
+models, 28 pairs. LIBERO is its full test set of 2,000 episodes (40 tasks, 50 initial states each) for GPT-6 Astra and
+Opus 5.5; the two newer models have run 400 of them (10 initial states per task).
 
 - **About as many episodes solved.** In 21 of the 28 pairs the difference is within the noise. mini-RUA is clearly
   ahead in 6 and clearly behind in 1 (Opus 5.5 on the robosuite arms).
-- **Often cheaper, not always.** Cost per episode is 72% to 151% of the default harness's, and lower in 15 of the 28
+- **A little cheaper with most models.** Cost per episode is 72% to 151% of the default harness's, and lower in 15 of the 28
   pairs: in 12 of 16 on LIBERO and its harder variants, in 3 of 12 on the other robots.
 - **Not faster.** The median time per episode is shorter in only 6 of the 28 pairs.
 
@@ -39,8 +42,11 @@ Each model over all of its benchmarks:
 
 Brackets are 95% intervals. Two caveats. Opus 5.5's lead comes from LIBERO, which is 2,000 of its episodes; with its
 seven benchmarks weighted equally it is -2.4 points (-6.6 to +1.9), and it is behind on the three other robots.
-GPT-6 Astra is run with mini-RUA's optional finish check, the other three with the defaults. All 28 pairs, the
-per-episode data and a table of fourteen models are in [docs/release-results.md](docs/release-results.md).
+GPT-6 Astra is run with mini-RUA's optional finish check, the other three with the defaults.
+
+The same loop also ran fourteen models on the same 40 LIBERO episodes, with nothing changed per model: from 38 of 40
+solved (Opus 5.6) down to none. That table, all 28 pairs and the per-episode data are in
+[docs/release-results.md](docs/release-results.md).
 
 ## The whole harness
 
@@ -97,12 +103,28 @@ is better). Lines are 95% intervals.
 
 The loop alone is cheap and fast but solves 54.5% against Codex's 64.8%. The finish check and the goal step add about
 six points each, and the released setting ends at 69.2% for 89% of Codex's cost. It takes longer: a median of 137 s
-against 105 s. These 400 episodes are the ones the parts were developed on. On the other 1,600 LIBERO episodes the
-released setting solves 72.1% against Codex's 63.3%.
+against 105 s. Figure 3 uses 400 of LIBERO's 2,000 test episodes, the first ten initial states of every task: every
+setting had to be run on the same episodes, and these are the ones we looked at while choosing the parts. On the other
+1,600 episodes, run only after the setting was fixed, the released setting solves 72.1% against Codex's 63.3%.
 
 Models differ in what they need. GPT-6 Astra says finish too early without the finish check (57.2% instead of 69.2%).
 With the newer models the check adds little (GPT-6.2 Astra +2.0 points, Opus 5.6 +0.5), which is why it is a switch
 and not a default. The goal step adds 3.5 to 8.8 points with each of the four.
+
+## What we learned
+
+- **Write the goal down first.** One call before the first move that says what done will look like added 3.5 to 8.8
+  points with each of the four models.
+- **Saying "done" is the hard part.** In the plain loop GPT-6 Astra said finish too early in 118 of 400 episodes; the
+  finish check brought that to 85. The two newest models hardly need it (+0.5 to +2.0 points), so it is a switch.
+- **Never rewrite the conversation.** Prompt caches match exact prefixes. Dropping old images read fewer tokens and
+  cost more: re-reading after each cut was 12% to 31% of the bill. The loop now only appends.
+- **Leave room to think.** Hidden reasoning counts toward the reply limit; a limit of 4,096 tokens cost Opus 5.6 one
+  whole task (0 of 10 solved, 6 of 10 with 16,384).
+- **Let the robot define its own commands.** The loop owns only `{"finish": true}`, so the same 100 lines drive one arm,
+  four other arms, a mobile manipulator and a two-arm robot.
+
+More on each in the [blog post](https://yunbeizhang.github.io/mini-rua/#lessons).
 
 ## Try it
 
