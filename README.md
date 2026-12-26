@@ -131,7 +131,3 @@ models and keys, the options of `minirua run` and the benchmark commands are in 
   url    = {https://github.com/yunbeiz/mini-RUA}
 }
 ```
-
-## License
-
-[MIT](LICENSE)
