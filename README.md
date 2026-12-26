@@ -17,13 +17,17 @@ We compare each model in mini-RUA with the same model in its default harness, it
 models, Claude Code for Opus. Same episodes, same robot adapter. The model gets RGB images and the robot's own state,
 nothing else, and has to say by itself when it is done.
 
+<p align="center"><img src="docs/fig_headline.png" width="760" alt="LIBERO's test set: cost per episode against success rate, each model in its default harness and in mini-RUA"></p>
+
+**Figure 1.** LIBERO's test set: cost per episode across, success rate up. Each model is two circles, open in its default
+harness and blue in mini-RUA, on the same episodes. Up and to the left is better. The test set is 2,000 episodes (40
+tasks, 50 initial states each) for GPT-6 Astra and Opus 5.5; the two newer models have run 400 of them (10 initial
+states per task).
+
 <p align="center"><img src="docs/fig_overview.png" width="820" alt="Seven panels, one per benchmark: cost per episode against success rate, each model in its default harness and in mini-RUA"></p>
 
-**Figure 1.** One panel per benchmark: cost per episode across, success rate up, the same scale in every panel. Each
-model is two circles: open for the model in its default harness (Codex or Claude Code), blue for the same model in
-mini-RUA, on the same episodes. Up and to the left is better. n is the number of episodes. Seven benchmarks, four
-models, 28 pairs. LIBERO is its full test set of 2,000 episodes (40 tasks, 50 initial states each) for GPT-6 Astra and
-Opus 5.5; the two newer models have run 400 of them (10 initial states per task).
+**Figure 2.** Every benchmark, one panel each, all on the same scale, drawn as Figure 1. n is the number of episodes.
+Seven benchmarks, four models, 28 pairs.
 
 - **About as many episodes solved.** In 21 of the 28 pairs the difference is within the noise. mini-RUA is clearly
   ahead in 6 and clearly behind in 1 (Opus 5.5 on the robosuite arms).
@@ -52,7 +56,7 @@ solved (Opus 5.6) down to none. That table, all 28 pairs and the per-episode dat
 
 <p align="center"><img src="docs/fig_harness.png" width="820" alt="The harness: task, goal step, the loop with model and robot, optional finish check, done; and one turn of a real episode"></p>
 
-**Figure 2.** Top: all of mini-RUA. Blue is what the harness adds; the model and the robot are yours. Bottom: one turn
+**Figure 3.** Top: all of mini-RUA. Blue is what the harness adds; the model and the robot are yours. Bottom: one turn
 of a real LIBERO episode: the two images and the state the model was sent, its reply, and the robot's answer.
 
 The loop is [minirua/agent.py](minirua/agent.py). Without its limits and logging:
@@ -97,13 +101,13 @@ fresh call with only the task and the current images.
 
 <p align="center"><img src="docs/fig_components.png" width="820" alt="GPT-6 Astra on 400 LIBERO episodes: success rate, cost and median time for Codex and for mini-RUA with one part added per row"></p>
 
-**Figure 3.** One model, GPT-6 Astra, on 400 LIBERO episodes. The first row is the model in Codex, its default harness;
+**Figure 4.** One model, GPT-6 Astra, on 400 LIBERO episodes. The first row is the model in Codex, its default harness;
 each later row adds one part to mini-RUA. Success rate is blue (higher is better); cost is red and time is green (lower
 is better). Lines are 95% intervals.
 
 The loop alone is cheap and fast but solves 54.5% against Codex's 64.8%. The finish check and the goal step add about
 six points each, and the released setting ends at 69.2% for 89% of Codex's cost. It takes longer: a median of 137 s
-against 105 s. Figure 3 uses 400 of LIBERO's 2,000 test episodes, the first ten initial states of every task: every
+against 105 s. Figure 4 uses 400 of LIBERO's 2,000 test episodes, the first ten initial states of every task: every
 setting had to be run on the same episodes, and these are the ones we looked at while choosing the parts. On the other
 1,600 episodes, run only after the setting was fixed, the released setting solves 72.1% against Codex's 63.3%.
 
@@ -184,7 +188,7 @@ python -m bench.cli_agent --agent codex --model openai.gpt-6-astra --effort low 
 
 python results/scripts/release_pairs.py --libero-as-one   # the table of 28 pairs, from results/release_setting_episodes.csv
 python results/scripts/release_pairs.py --by-model        # each model over all of its benchmarks
-python docs/make_figures.py                               # the three figures
+python docs/make_figures.py                               # the four figures
 ```
 
 Every episode behind the figures is a row in

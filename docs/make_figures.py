@@ -1,7 +1,10 @@
-"""Draws the three figures of the README and of the blog post.
+"""Draws the four figures of the README and of the blog post.
 
-    python docs/make_figures.py            # writes fig_overview.png, fig_harness.png and fig_components.png next to this file
+    python docs/make_figures.py            # writes fig_headline.png, fig_overview.png, fig_harness.png and fig_components.png next to this file
     python docs/make_figures.py out/       # or into another folder
+
+fig_headline    LIBERO's test set in one chart: cost per episode across, success rate up; each model in its default
+                harness and in mini-RUA
 
 fig_overview    every benchmark as one panel: cost per episode across, success rate up; each model twice, in its
                 default harness (its maker's own agent: Codex, Claude Code) and in mini-RUA, on the same episodes
@@ -70,12 +73,12 @@ def summary(episodes):
     return pd.DataFrame(rows)
 
 
-def place(ax, fig, names, pairs, size):
+def place(ax, fig, names, pairs, size, own=5.0, mine=4.4):
     """Writes each model's name beside its two circles: touching one of them where that covers nothing, else a little
     off with a thin line to the circle. A name covers no circle, arrow or other name and is nearer to its own circles
     than to another model's. pairs: per name, its default-harness circle and its mini-RUA circle, in display coordinates."""
     renderer, pt, frame, back = fig.canvas.get_renderer(), fig.dpi / 72, ax.get_window_extent(), ax.transData.inverted()
-    marks = [(c, r * pt, k) for k, (a, b) in enumerate(pairs) for c, r in ((a, 5.0), (b, 4.4))]       # the circles
+    marks = [(c, r * pt, k) for k, (a, b) in enumerate(pairs) for c, r in ((a, own), (b, mine))]      # the circles
     marks += [(a + (b - a) * i / n, 1.5 * pt, k) for k, (a, b) in enumerate(pairs)                  # and the arrows
               for n in [max(1, int(np.hypot(*(b - a)) / (2 * pt)))] for i in range(1, n)]
     gap = lambda box, c: np.hypot(max(box[0] - c[0], 0, c[0] - box[2]), max(box[1] - c[1], 0, c[1] - box[3]))  # from a box to a point
@@ -89,7 +92,7 @@ def place(ax, fig, names, pairs, size):
     for k, (name, (a, b)) in enumerate(zip(names, pairs)):
         t = ax.text(0, 0, name, fontsize=size); w, h = t.get_window_extent(renderer).size; t.remove()
         spots = []
-        for c, r in ((b, 4.4 * pt), (a, 5.0 * pt)):            # touching the mini-RUA circle first, then the other one
+        for c, r in ((b, mine * pt), (a, own * pt)):           # touching the mini-RUA circle first, then the other one
             d = r + 2 * pt
             spots += [(c[0] + d, c[1] - h / 2), (c[0] - d - w, c[1] - h / 2)]                                     # right, left
             spots += [(x, y) for y in (c[1] + d, c[1] - d - h) for x in (c[0] - w / 2, c[0] - r, c[0] + r - w)]   # above, below
@@ -123,6 +126,47 @@ def place(ax, fig, names, pairs, size):
                         arrowprops=dict(arrowstyle="-", color=FAINT, linewidth=0.6, shrinkA=0, shrinkB=5))
         ax.text(*back.transform(box[:2]), name, ha="left", va="bottom", fontsize=size, color=INK, zorder=6,
                 path_effects=[effects.withStroke(linewidth=2.2, foreground="white")])
+
+
+def headline(episodes, style_it=True, sizes=(12, 10, 9)):
+    """Figure 1: LIBERO's test set in one chart, cost per episode across and success rate up. Each model is an open circle
+    (its default harness) and a blue one (mini-RUA) with an arrow between them and its name beside them."""
+    if style_it:
+        style(sizes)
+    here = summary(episodes); here = here[here.panel == "LIBERO"]
+    most = int(here.episodes.max())
+    fig, ax = plt.subplots(figsize=(7.2, 4.9))
+    fig.subplots_adjust(left=0.105, right=0.975, top=0.845, bottom=0.255)
+    fig.text(0.54, 0.957, "mini-RUA against each model's default harness", ha="center", va="center", fontsize=sizes[0], fontweight="bold")
+    fig.text(0.54, 0.896, f"LIBERO test set (n = {most:,})", ha="center", va="center", fontsize=sizes[1], color=SUB)
+    ax.set_xlim(0, 1.7); ax.set_ylim(35, 102)
+    ax.set_xticks([0.5, 1, 1.5]); ax.set_xticklabels(["0.5", "1", "1.5"]); ax.set_yticks([40, 60, 80, 100])
+    ax.grid(True, color=GRID, linewidth=0.8, zorder=0); ax.set_axisbelow(True)
+    for side in ("left", "bottom"):
+        ax.spines[side].set_linewidth(1.2)
+    ax.set_xlabel("COST PER EPISODE ($)", fontsize=sizes[1], labelpad=8); ax.set_ylabel("SUCCESS RATE (%)", fontsize=sizes[1], labelpad=8)
+    own_style = dict(markerfacecolor="white", markeredgecolor=FAINT, markeredgewidth=1.8, linestyle="none")
+    mine_style = dict(markerfacecolor=BLUE, markeredgecolor="white", markeredgewidth=0.8, linestyle="none")
+    pt, names, pairs, starred = fig.dpi / 72, [], [], False
+    for model in MODELS:
+        g = here[here.model == model]
+        own, mine = g[~g.mine].iloc[0], g[g.mine].iloc[0]
+        a, b = ax.transData.transform((own.usd, own.solved)), ax.transData.transform((mine.usd, mine.solved))
+        if np.hypot(*(b - a)) > 18 * pt:                       # closer than that, the blue circle sits in the open one
+            ax.annotate("", xy=(mine.usd, mine.solved), xytext=(own.usd, own.solved), zorder=3,
+                        arrowprops=dict(arrowstyle="-|>", color=SUB, linewidth=1.4, mutation_scale=11, shrinkA=6.5, shrinkB=6))
+        ax.plot(own.usd, own.solved, "o", markersize=10.5, zorder=4, **own_style)
+        ax.plot(mine.usd, mine.solved, "o", markersize=8.5, zorder=5, **mine_style)
+        names.append(model + "*" * bool(mine.episodes < most)); pairs.append((a, b))
+        starred = starred or mine.episodes < most
+    place(ax, fig, names, pairs, sizes[1], own=7.2, mine=6.0)
+    ax.plot([], [], "o", markersize=8.5, label="mini-RUA", **mine_style)
+    ax.plot([], [], "o", markersize=10.5, label="Default harness", **own_style)
+    ax.legend(loc="upper right", frameon=True, facecolor="white", edgecolor=GRID, framealpha=1, borderpad=0.7, labelspacing=0.6, handletextpad=0.3,
+              fontsize=sizes[2])
+    note = "The default harness is Codex for GPT models and Claude Code for Opus models.\nGPT-6 Astra runs in mini-RUA with its finish check on."
+    fig.text(0.54, 0.018, note + ("  * 400 of the 2,000 episodes." if starred else ""), ha="center", va="bottom", fontsize=sizes[2], color=SUB, linespacing=1.45)
+    return fig
 
 
 def overview(episodes, style_it=True, sizes=(10, 9, 8)):
@@ -165,7 +209,7 @@ def overview(episodes, style_it=True, sizes=(10, 9, 8)):
             ax.grid(True, color=GRID, linewidth=0.7, zorder=0); ax.set_axisbelow(True)
             ax.tick_params(labelleft=k == 0)
             if k == 0:
-                ax.set_ylabel("Success rate (%)")
+                ax.set_ylabel("SUCCESS RATE (%)", fontsize=sizes[1])
             names, pairs = [], []
             for model in MODELS:
                 g = here[here.model == model]
@@ -178,7 +222,7 @@ def overview(episodes, style_it=True, sizes=(10, 9, 8)):
                 names.append(model + "*" * bool(mine.episodes < most)); pairs.append((a, b))
                 starred = starred or mine.episodes < most
             place(ax, fig, names, pairs, sizes[2])
-        fig.text((left + room / 2) / W, (top - tall - 0.4) / H, "Cost per episode ($)", ha="center", va="center", fontsize=sizes[0])
+        fig.text((left + room / 2) / W, (top - tall - 0.4) / H, "COST PER EPISODE ($)", ha="center", va="center", fontsize=sizes[1])
         top -= tall + 1.07
     note = ("* on 400 of the 2,000 LIBERO episodes.   " if starred else "") + "GPT-6 Astra runs in mini-RUA with its finish check switched on."
     fig.text(left / W, 0.13 / H, note, ha="left", va="center", fontsize=sizes[2], color=SUB)
@@ -204,8 +248,8 @@ def components(episodes, settings, style_it=True, sizes=(10, 9, 8)):
     fig, axes = plt.subplots(1, 3, figsize=(7.2, 2.6), sharey=True)
     fig.subplots_adjust(left=0.335, right=0.985, top=0.89, bottom=0.2, wspace=0.24)
     y = np.arange(len(rows))[::-1]
-    measures = ((1, "Success rate (%)", 100, "{:.1f}", "higher is better \u2192", BLUE), (4, "Cost per episode ($)", 1.75, "{:.2f}", "\u2190 lower is better", RED),
-                (7, "Median time (s)", 190, "{:.0f}", "\u2190 lower is better", GREEN))
+    measures = ((1, "SUCCESS RATE (%)", 100, "{:.1f}", "higher is better \u2192", BLUE), (4, "COST PER EPISODE ($)", 1.75, "{:.2f}", "\u2190 lower is better", RED),
+                (7, "MEDIAN TIME (s)", 190, "{:.0f}", "\u2190 lower is better", GREEN))
     for ax, (col, name, limit, fmt, cue, color) in zip(axes, measures):
         pale = tuple(1 - 0.36 * (1 - np.array(to_rgb(color))))                 # the same colour, lighter, for the settings before the released one
         for i, row in enumerate(rows):
@@ -214,7 +258,7 @@ def components(episodes, settings, style_it=True, sizes=(10, 9, 8)):
                     edgecolor=EDGE if own else color, hatch="////" if own else None, linewidth=0.8 if own else 0.6)
             ax.plot([row[col + 1], row[col + 2]], [y[i]] * 2, color=INK, linewidth=0.8, zorder=3)
             ax.text(row[col + 2] + 0.025 * limit, y[i], fmt.format(row[col]), ha="left", va="center", fontsize=sizes[1], zorder=4)
-        ax.set_xlim(0, limit); ax.set_xlabel(name); ax.set_ylim(-0.6, len(rows) - 0.4)
+        ax.set_xlim(0, limit); ax.set_xlabel(name, fontsize=sizes[1]); ax.set_ylim(-0.6, len(rows) - 0.4)
         ax.xaxis.grid(True, color=GRID, linewidth=0.7, zorder=0); ax.set_axisbelow(True)
         ax.spines["bottom"].set_visible(False); ax.tick_params(axis="x", length=0); ax.tick_params(axis="y", length=0)
         ax.text(1.0, 1.02, cue, transform=ax.transAxes, ha="right", va="bottom", fontsize=sizes[2], color=SUB)
@@ -297,7 +341,7 @@ def harness(example=None, style_it=True, sizes=(10, 9, 8)):
 if __name__ == "__main__":
     out = Path(sys.argv[1]) if len(sys.argv) > 1 else HERE
     episodes = pd.read_csv(RESULTS / "release_setting_episodes.csv")
-    figures = {"fig_overview.png": overview(episodes), "fig_harness.png": harness(),
+    figures = {"fig_headline.png": headline(episodes), "fig_overview.png": overview(episodes), "fig_harness.png": harness(),
                "fig_components.png": components(episodes, pd.read_csv(RESULTS / "settings_libero400.csv"))}
     for name, figure in figures.items():
         figure.savefig(out / name)
