@@ -1,0 +1,9 @@
+__pycache__/
+.pytest_cache/
+.venv/
+.env
+*.egg-info/
+runs/
+check/
+minirua-run/
+minirua-demo/

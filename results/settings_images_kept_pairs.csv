@@ -1,0 +1,19 @@
+model,"images kept, goal step only, against",episodes,solved,other solved,points,points lo,points hi,cost %,cost % lo,cost % hi,median time %,time % lo,time % hi,mean time %
+GPT-6 Astra,loop alone,400,229,218,2.8,-2.5,8.2,90,82,99,112,99,126,104
+GPT-6 Astra,loop + finish check,400,229,241,-3.0,-8.0,2.0,85,78,93,97,88,108,92
+GPT-6 Astra,loop + goal step + finish check,400,229,267,-9.5,-14.8,-4.5,70,63,77,66,60,74,77
+GPT-6 Astra,own agent (Codex),400,229,259,-7.5,-12.5,-2.5,57,52,62,85,77,95,84
+GPT-6.2 Astra,loop alone,400,305,280,6.2,1.2,11.2,118,105,132,106,99,118,139
+GPT-6.2 Astra,loop + finish check,400,305,257,12.0,7.2,16.5,87,78,98,97,90,106,106
+GPT-6.2 Astra,loop + goal step,400,305,315,-2.5,-7.2,2.2,95,85,107,99,91,108,116
+GPT-6.2 Astra,loop + goal step + finish check,400,305,323,-4.5,-9.0,-0.2,70,62,79,65,61,73,82
+GPT-6.2 Astra,own agent (Codex),400,305,311,-1.5,-6.0,3.0,103,93,113,102,95,112,123
+Opus 5.5,loop alone,400,207,164,10.8,5.5,16.0,74,68,80,78,61,91,85
+Opus 5.5,loop + finish check,400,207,179,7.0,1.5,12.2,74,69,81,72,58,89,85
+Opus 5.5,loop + goal step + finish check,400,207,193,3.5,-1.8,8.8,71,65,76,74,58,87,79
+Opus 5.5,own agent (Claude Code),400,207,175,8.0,2.8,13.2,80,74,87,88,71,104,78
+Opus 5.6,loop alone,400,367,346,5.2,2.2,8.5,103,92,115,129,120,138,119
+Opus 5.6,loop + finish check,400,367,348,4.8,2.0,7.5,105,96,115,126,118,133,121
+Opus 5.6,loop + goal step,400,367,366,0.2,-2.0,2.5,85,77,94,90,85,97,100
+Opus 5.6,loop + goal step + finish check,400,367,368,-0.2,-2.5,2.0,83,75,91,83,79,89,97
+Opus 5.6,own agent (Claude Code),400,367,377,-2.5,-5.2,0.2,115,102,129,123,118,132,168

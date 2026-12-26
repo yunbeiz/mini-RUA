@@ -1,0 +1,41 @@
+simulator,robot,harness,model,episodes,solved,$/episode,input k,median s,mean s,robot motion s,Lift,Stack,PickPlaceCan,NutAssemblySquare,note
+robosuite,Panda,mini-RUA,GPT-6 Astra,12,12,0.72,167,99,116,25.1,3/3,3/3,3/3,3/3,
+robosuite,Panda,Codex,GPT-6 Astra,12,12,0.88,499,76,88,15.2,3/3,3/3,3/3,3/3,
+robosuite,UR5e,mini-RUA,GPT-6 Astra,12,11,0.98,223,114,157,41.1,2/3,3/3,3/3,3/3,
+robosuite,UR5e,Codex,GPT-6 Astra,12,11,0.9,506,95,98,20.1,3/3,2/3,3/3,3/3,
+robosuite,Sawyer,mini-RUA,GPT-6 Astra,12,7,1.58,382,325,268,93.4,3/3,2/3,1/3,1/3,"in the check without a model, Sawyer could not move from the table centre toward -y at 0.9 m height (stalled in every adapter version)"
+robosuite,Sawyer,Codex,GPT-6 Astra,12,8,1.58,1025,174,233,68.7,3/3,2/3,0/3,3/3,"in the check without a model, Sawyer could not move from the table centre toward -y at 0.9 m height (stalled in every adapter version)"
+robosuite,Kinova3,mini-RUA,GPT-6 Astra,12,12,0.66,149,101,113,28.8,3/3,3/3,3/3,3/3,
+robosuite,Kinova3,Codex,GPT-6 Astra,12,9,0.85,470,85,93,19.6,3/3,3/3,2/3,1/3,
+robosuite,all four,mini-RUA,GPT-6 Astra,48,42,0.99,230,115,164,47.1,11/12,11/12,10/12,10/12,
+robosuite,all four,Codex,GPT-6 Astra,48,40,1.05,625,104,128,30.9,12/12,10/12,8/12,10/12,"7 episodes ended by Codex stopping without finish, 1 of them for Bedrock's request-size limit"
+robosuite,Panda,mini-RUA,Opus 5.5,12,10,1.41,558,246,386,70.5,3/3,3/3,2/3,2/3,
+robosuite,Panda,Claude Code,Opus 5.5,12,12,0.42,755,96,130,21.6,3/3,3/3,3/3,3/3,
+robosuite,UR5e,mini-RUA,Opus 5.5,12,10,1.04,391,230,306,61.0,3/3,3/3,2/3,2/3,
+robosuite,UR5e,Claude Code,Opus 5.5,12,9,0.55,1068,118,187,40.4,3/3,3/3,2/3,1/3,
+robosuite,Sawyer,mini-RUA,Opus 5.5,12,1,2.07,830,605,592,140.5,1/3,0/3,0/3,0/3,"in the check without a model, Sawyer could not move from the table centre toward -y at 0.9 m height (stalled in every adapter version)"
+robosuite,Sawyer,Claude Code,Opus 5.5,12,5,1.18,2600,463,438,118.5,2/3,1/3,0/3,2/3,"in the check without a model, Sawyer could not move from the table centre toward -y at 0.9 m height (stalled in every adapter version)"
+robosuite,Kinova3,mini-RUA,Opus 5.5,12,7,1.17,462,288,331,69.7,3/3,3/3,0/3,1/3,
+robosuite,Kinova3,Claude Code,Opus 5.5,12,12,0.56,1061,178,201,49.2,3/3,3/3,3/3,3/3,
+robosuite,all four,mini-RUA,Opus 5.5,48,28,1.42,560,470,404,85.4,10/12,9/12,4/12,5/12,21 episodes used up the robot's 150 s of motion
+robosuite,all four,Claude Code,Opus 5.5,48,38,0.68,1371,163,239,57.4,11/12,10/12,8/12,9/12,
+"RoboCasa (earlier tracker rule = the default, run 1)",Panda on a wheeled base,mini-RUA,GPT-6 Astra,65,39,1.79,444,209,272,71.9,,,,,"65 single-stage kitchen tasks, initial state 1; 13 of its 44 finishes were wrong"
+"RoboCasa (earlier tracker rule = the default, run 1)",Panda on a wheeled base,Codex,GPT-6 Astra,65,36,1.96,1375,200,283,62.0,,,,,"65 single-stage kitchen tasks, initial state 1; 21 episodes ended by Codex stopping without finish (3 of them solved), 1 of these for Bedrock's request-size limit"
+"RoboCasa (earlier tracker rule = the default, run 1)",Panda on a wheeled base,mini-RUA,Opus 5.5,65,27,1.62,699,411,415,91.2,,,,,
+"RoboCasa (earlier tracker rule = the default, run 1)",Panda on a wheeled base,Claude Code,Opus 5.5,65,21,0.75,1611,184,315,65.1,,,,,
+"RoboCasa (earlier tracker rule = the default, run 1)",Panda on a wheeled base,mini-RUA,GPT-6.2 Astra,65,30,1.03,315,96,199,50.9,,,,,"earlier tracker rule (code v61 with the adapter file of v43), 2026-12-24; said finish 50 times, right 27; 14 episodes used up the robot's 150 s"
+"RoboCasa (earlier tracker rule = the default, run 1)",Panda on a wheeled base,Codex,GPT-6.2 Astra,65,37,0.68,789,85,187,41.4,,,,,"earlier tracker rule (code v61 with the adapter file of v43), 2026-12-24; said finish 51 times, right 36; 2 episodes used up the robot's 150 s"
+"RoboCasa (earlier tracker rule = the default, run 1)",Panda on a wheeled base,mini-RUA,Opus 5.6,65,49,1.3,468,205,328,50.7,,,,,"earlier tracker rule (code v61 with the adapter file of v43), 2026-12-24; said finish 55 times, right 45; 9 episodes used up the robot's 150 s; no list price for Opus 5.6"
+"RoboCasa (earlier tracker rule = the default, run 1)",Panda on a wheeled base,Claude Code,Opus 5.6,65,50,0.84,1260,171,245,46.0,,,,,"earlier tracker rule (code v61 with the adapter file of v43), 2026-12-24; said finish 54 times, right 49; 2 episodes used up the robot's 150 s; no list price for Opus 5.6"
+"RoboCasa (earlier tracker rule = the default, run 2)",Panda on a wheeled base,mini-RUA,GPT-6 Astra,65,35,1.86,461,121,242,75.7,,,,,"second run on the earlier tracker rule (code v61 with the adapter file of v43), 2026-12-24; said finish 42 times, right 29; 16 episodes used up the robot's 150 s"
+"RoboCasa (earlier tracker rule = the default, run 2)",Panda on a wheeled base,Codex,GPT-6 Astra,65,29,2.07,1459,202,260,67.1,,,,,"second run on the earlier tracker rule (code v61 with the adapter file of v43), 2026-12-24; said finish 39 times, right 25; 5 episodes used up the robot's 150 s"
+"RoboCasa (patient tracker rule, run 1)",Panda on a wheeled base,mini-RUA,GPT-6 Astra,65,27,1.75,433,274,259,88.2,,,,,"65 single-stage kitchen tasks, initial state 1, code v61; said finish 37 times, right 26; 25 episodes used up the robot's 150 s"
+"RoboCasa (patient tracker rule, run 1)",Panda on a wheeled base,Codex,GPT-6 Astra,65,37,2.06,1457,165,254,65.1,,,,,"65 single-stage kitchen tasks, initial state 1, code v61; said finish 44 times, right 36; 7 episodes used up the robot's 150 s"
+"RoboCasa (patient tracker rule, run 1)",Panda on a wheeled base,mini-RUA,Opus 5.5,65,23,1.45,610,376,388,94.6,,,,,"65 single-stage kitchen tasks, initial state 1, code v61; said finish 37 times, right 20; 27 episodes used up the robot's 150 s"
+"RoboCasa (patient tracker rule, run 1)",Panda on a wheeled base,Claude Code,Opus 5.5,65,21,0.73,1486,201,307,70.5,,,,,"65 single-stage kitchen tasks, initial state 1, code v61; said finish 47 times, right 20; 14 episodes used up the robot's 150 s"
+"RoboCasa (patient tracker rule, run 1)",Panda on a wheeled base,mini-RUA,GPT-6.2 Astra,65,36,0.77,230,93,176,47.9,,,,,"65 single-stage kitchen tasks, initial state 1, code v61; said finish 56 times, right 34; 9 episodes used up the robot's 150 s"
+"RoboCasa (patient tracker rule, run 1)",Panda on a wheeled base,Codex,GPT-6.2 Astra,65,36,0.54,557,72,141,35.7,,,,,"65 single-stage kitchen tasks, initial state 1, code v61; said finish 55 times, right 36; 2 episodes used up the robot's 150 s"
+"RoboCasa (patient tracker rule, run 1)",Panda on a wheeled base,mini-RUA,Opus 5.6,65,43,1.38,503,193,348,61.4,,,,,"65 single-stage kitchen tasks, initial state 1, code v61; said finish 51 times, right 41; 14 episodes used up the robot's 150 s; no list price for Opus 5.6"
+"RoboCasa (patient tracker rule, run 1)",Panda on a wheeled base,Claude Code,Opus 5.6,65,51,0.79,1134,168,224,48.0,,,,,"65 single-stage kitchen tasks, initial state 1, code v61; said finish 53 times, right 48; 6 episodes used up the robot's 150 s; no list price for Opus 5.6"
+"RoboCasa (patient tracker rule, run 2)",Panda on a wheeled base,mini-RUA,GPT-6 Astra,65,28,1.81,445,241,262,83.8,,,,,"second run of the same 65 tasks, code v61; said finish 37 times, right 27; 20 episodes used up the robot's 150 s"
+"RoboCasa (patient tracker rule, run 2)",Panda on a wheeled base,Codex,GPT-6 Astra,65,34,1.95,1363,155,255,67.8,,,,,"second run of the same 65 tasks, code v61; said finish 42 times, right 32; 8 episodes used up the robot's 150 s"

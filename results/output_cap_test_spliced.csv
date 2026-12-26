@@ -1,0 +1,4 @@
+"Opus 5.6, 400 episodes",solved,Claude Code,points,lo,hi,$ per episode,cost %,c lo,c hi,median s,median time %,t lo,t hi,mean s,mean time %,m lo,m hi,"at the 1,500 s limit"
+"as run, cap 4,096",367,377,-2.5,-5.2,0.2,0.47,115,102,129,82,123,118,132,172,168,148,188,10
+"spliced: the 20 rerun episodes (cap 16,384) in place of the same 20",370,377,-1.8,-4.0,0.5,0.451,111,99,123,82,123,118,132,164,159,143,176,2
+spliced: only the 10 drawer episodes replaced,373,377,-1.0,-3.2,1.5,0.451,111,99,123,82,123,118,132,163,159,142,176,2

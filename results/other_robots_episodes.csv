@@ -1,0 +1,193 @@
+run,robot,task,init,language,success,exit,wall,steps,commands,calls,input,cached,output,cost
+v44/a2/astra-spec,Kinova3,Lift,0,Pick up the red cube and hold it about 10 cm above the table.,True,finished,41.27,78,4,6,29637,15423,1475,0.23131
+v44/a2/astra-spec,Kinova3,Lift,1,Pick up the red cube and hold it about 10 cm above the table.,True,finished,36.65,76,5,7,41308,24922,845,0.23103
+v44/a2/astra-spec,Kinova3,Lift,2,Pick up the red cube and hold it about 10 cm above the table.,True,finished,76.74,233,13,12,107659,72575,1344,0.49062
+v44/a2/astra-spec,Kinova3,Stack,0,Stack the red cube on top of the green cube and let go of it.,True,finished,74.75,149,10,9,71507,50670,2015,0.35979
+v44/a2/astra-spec,Kinova3,Stack,1,Stack the red cube on top of the green cube and let go of it.,True,finished,217.51,918,43,29,355398,247169,2386,1.44876
+v44/a2/astra-spec,Kinova3,Stack,2,Stack the red cube on top of the green cube and let go of it.,True,finished,52.61,150,10,9,71448,50625,937,0.30571
+v44/a2/astra-spec,Kinova3,PickPlaceCan,0,"Pick up the red can, put it into the compartment that shows a faint grey can, and take the gripper away.",True,finished,114.22,815,20,14,136336,87960,1386,0.64102
+v44/a2/astra-spec,Kinova3,PickPlaceCan,1,"Pick up the red can, put it into the compartment that shows a faint grey can, and take the gripper away.",True,finished,290.67,2169,55,30,378457,254279,2801,1.63611
+v44/a2/astra-spec,Kinova3,PickPlaceCan,2,"Pick up the red can, put it into the compartment that shows a faint grey can, and take the gripper away.",True,finished,115.4,699,24,16,164006,111329,1511,0.71365
+v44/a2/astra-spec,Kinova3,NutAssemblySquare,0,Fit the square nut over the square peg and take the gripper away.,True,finished,88.08,452,14,12,108802,73353,1218,0.48874
+v44/a2/astra-spec,Kinova3,NutAssemblySquare,1,Fit the square nut over the square peg and take the gripper away.,True,finished,133.14,690,20,17,180284,125677,1532,0.7483500000000001
+v44/a2/astra-spec,Kinova3,NutAssemblySquare,2,Fit the square nut over the square peg and take the gripper away.,True,finished,117.64,495,18,15,148524,98245,1362,0.6691400000000001
+v44/a2/astra-spec,Panda,Lift,0,Pick up the red cube and hold it about 10 cm above the table.,True,finished,33.64,51,4,6,29677,15448,1008,0.20814
+v44/a2/astra-spec,Panda,Lift,1,Pick up the red cube and hold it about 10 cm above the table.,True,finished,95.76,262,15,12,107883,72692,2217,0.5354500000000001
+v44/a2/astra-spec,Panda,Lift,2,Pick up the red cube and hold it about 10 cm above the table.,True,finished,29.0,49,4,6,29651,15433,749,0.19506
+v44/a2/astra-spec,Panda,Stack,0,Stack the red cube on top of the green cube and let go of it.,True,finished,109.84,264,19,17,179636,125216,1382,0.7385200000000001
+v44/a2/astra-spec,Panda,Stack,1,Stack the red cube on top of the green cube and let go of it.,True,finished,122.23,321,24,17,180779,126002,2137,0.7806200000000001
+v44/a2/astra-spec,Panda,Stack,2,Stack the red cube on top of the green cube and let go of it.,True,finished,93.75,218,16,14,134625,86993,1191,0.6228600000000001
+v44/a2/astra-spec,Panda,PickPlaceCan,0,"Pick up the red can, put it into the compartment that shows a faint grey can, and take the gripper away.",True,finished,136.82,805,19,17,181844,126788,1335,0.7441
+v44/a2/astra-spec,Panda,PickPlaceCan,1,"Pick up the red can, put it into the compartment that shows a faint grey can, and take the gripper away.",True,finished,91.3,452,15,13,125006,87510,1079,0.51642
+v44/a2/astra-spec,Panda,PickPlaceCan,2,"Pick up the red can, put it into the compartment that shows a faint grey can, and take the gripper away.",True,finished,89.22,483,14,13,125248,87645,1260,0.52668
+v44/a2/astra-spec,Panda,NutAssemblySquare,0,Fit the square nut over the square peg and take the gripper away.,True,finished,101.63,374,20,14,136493,88174,1757,0.6592100000000001
+v44/a2/astra-spec,Panda,NutAssemblySquare,1,Fit the square nut over the square peg and take the gripper away.,True,finished,360.32,2082,56,41,591292,414640,4214,2.39186
+v44/a2/astra-spec,Panda,NutAssemblySquare,2,Fit the square nut over the square peg and take the gripper away.,True,finished,134.28,655,21,17,180874,126115,1518,0.7496
+v44/a2/astra-spec,Sawyer,Lift,0,Pick up the red cube and hold it about 10 cm above the table.,True,finished,150.28,932,29,19,204114,136414,1600,0.89341
+v44/a2/astra-spec,Sawyer,Lift,1,Pick up the red cube and hold it about 10 cm above the table.,True,finished,66.63,390,8,9,71673,50797,1025,0.31081
+v44/a2/astra-spec,Sawyer,Lift,2,Pick up the red cube and hold it about 10 cm above the table.,True,finished,102.04,580,11,13,125123,87600,1096,0.51763
+v44/a2/astra-spec,Sawyer,Stack,0,Stack the red cube on top of the green cube and let go of it.,True,finished,337.45,1986,47,40,517654,352206,3181,2.16574
+v44/a2/astra-spec,Sawyer,Stack,1,Stack the red cube on top of the green cube and let go of it.,False,ended,358.14,3000,56,35,469340,324831,2749,1.90737
+v44/a2/astra-spec,Sawyer,Stack,2,Stack the red cube on top of the green cube and let go of it.,True,finished,141.38,700,18,20,205508,135797,1516,0.90871
+v44/a2/astra-spec,Sawyer,PickPlaceCan,0,"Pick up the red can, put it into the compartment that shows a faint grey can, and take the gripper away.",False,ended,413.02,3000,44,43,594639,407540,3288,2.44293
+v44/a2/astra-spec,Sawyer,PickPlaceCan,1,"Pick up the red can, put it into the compartment that shows a faint grey can, and take the gripper away.",True,finished,312.23,2270,47,33,423794,295005,2359,1.70084
+v44/a2/astra-spec,Sawyer,PickPlaceCan,2,"Pick up the red can, put it into the compartment that shows a faint grey can, and take the gripper away.",False,ended,340.63,3000,51,34,458946,314422,2701,1.89471
+v44/a2/astra-spec,Sawyer,NutAssemblySquare,0,Fit the square nut over the square peg and take the gripper away.,False,ended,432.74,3000,80,46,658236,453510,3787,2.6901200000000003
+v44/a2/astra-spec,Sawyer,NutAssemblySquare,1,Fit the square nut over the square peg and take the gripper away.,True,finished,105.41,569,19,14,135960,87842,1336,0.63582
+v44/a2/astra-spec,Sawyer,NutAssemblySquare,2,Fit the square nut over the square peg and take the gripper away.,False,ended,455.98,3000,89,50,719564,496471,3767,2.91575
+v44/a2/astra-spec,UR5e,Lift,0,Pick up the red cube and hold it about 10 cm above the table.,True,finished,49.25,155,9,8,55216,36632,993,0.27212
+v44/a2/astra-spec,UR5e,Lift,1,Pick up the red cube and hold it about 10 cm above the table.,True,finished,29.71,73,5,6,29697,15457,765,0.19611
+v44/a2/astra-spec,UR5e,Lift,2,Pick up the red cube and hold it about 10 cm above the table.,False,ended,487.73,3000,108,56,833121,583987,4535,3.30208
+v44/a2/astra-spec,UR5e,Stack,0,Stack the red cube on top of the green cube and let go of it.,True,finished,177.41,524,37,20,188137,126122,5228,1.00767
+v44/a2/astra-spec,UR5e,Stack,1,Stack the red cube on top of the green cube and let go of it.,True,finished,111.65,635,27,15,149143,98574,1417,0.6751100000000001
+v44/a2/astra-spec,UR5e,Stack,2,Stack the red cube on top of the green cube and let go of it.,True,finished,345.3,1872,121,40,506924,340120,5312,2.27376
+v44/a2/astra-spec,UR5e,PickPlaceCan,0,"Pick up the red can, put it into the compartment that shows a faint grey can, and take the gripper away.",True,finished,125.79,820,25,15,148497,98161,1250,0.66402
+v44/a2/astra-spec,UR5e,PickPlaceCan,1,"Pick up the red can, put it into the compartment that shows a faint grey can, and take the gripper away.",True,finished,98.1,486,15,13,124747,87302,1163,0.5199
+v44/a2/astra-spec,UR5e,PickPlaceCan,2,"Pick up the red can, put it into the compartment that shows a faint grey can, and take the gripper away.",True,finished,110.81,648,16,16,163919,111247,1366,0.7062700000000001
+v44/a2/astra-spec,UR5e,NutAssemblySquare,0,Fit the square nut over the square peg and take the gripper away.,True,finished,82.2,424,16,12,108522,73186,1031,0.4781
+v44/a2/astra-spec,UR5e,NutAssemblySquare,1,Fit the square nut over the square peg and take the gripper away.,True,finished,116.68,417,16,16,162501,110345,1706,0.7172000000000001
+v44/a2/astra-spec,UR5e,NutAssemblySquare,2,Fit the square nut over the square peg and take the gripper away.,True,finished,153.64,814,26,19,205936,137670,2053,0.92298
+v44/a2/codex,Kinova3,Lift,0,Pick up the red cube and hold it about 10 cm above the table.,True,finished,64.84,272,11,19,390623,364418,1515,0.7022200000000001
+v44/a2/codex,Kinova3,Lift,1,Pick up the red cube and hold it about 10 cm above the table.,True,finished,57.88,159,11,19,387651,360893,1450,0.7009700000000001
+v44/a2/codex,Kinova3,Lift,2,Pick up the red cube and hold it about 10 cm above the table.,True,finished,41.87,70,5,13,251723,227890,1345,0.53347
+v44/a2/codex,Kinova3,Stack,0,Stack the red cube on top of the green cube and let go of it.,True,finished,88.55,293,18,18,428641,394469,2675,0.86994
+v44/a2/codex,Kinova3,Stack,1,Stack the red cube on top of the green cube and let go of it.,True,finished,53.29,140,10,16,324332,298645,1487,0.62987
+v44/a2/codex,Kinova3,Stack,2,Stack the red cube on top of the green cube and let go of it.,True,finished,57.74,140,10,19,386388,359662,1543,0.7040700000000001
+v44/a2/codex,Kinova3,PickPlaceCan,0,"Pick up the red can, put it into the compartment that shows a faint grey can, and take the gripper away.",True,finished,128.36,537,17,28,669793,637186,2629,1.09471
+v44/a2/codex,Kinova3,PickPlaceCan,1,"Pick up the red can, put it into the compartment that shows a faint grey can, and take the gripper away.",False,agent_exited_0,107.07,642,16,16,374382,341118,2680,0.80776
+v44/a2/codex,Kinova3,PickPlaceCan,2,"Pick up the red can, put it into the compartment that shows a faint grey can, and take the gripper away.",True,finished,103.64,594,18,23,525975,495097,2104,0.90908
+v44/a2/codex,Kinova3,NutAssemblySquare,0,Fit the square nut over the square peg and take the gripper away.,True,finished,162.81,691,21,30,785631,747904,3421,1.29622
+v44/a2/codex,Kinova3,NutAssemblySquare,1,Fit the square nut over the square peg and take the gripper away.,False,agent_exited_0,80.66,411,12,14,302241,271743,2387,0.6960700000000001
+v44/a2/codex,Kinova3,NutAssemblySquare,2,Fit the square nut over the square peg and take the gripper away.,False,agent_exited_0,169.12,757,18,32,814205,777663,3063,1.29623
+v44/a2/codex,Panda,Lift,0,Pick up the red cube and hold it about 10 cm above the table.,True,finished,39.46,57,5,13,240807,218507,1243,0.50366
+v44/a2/codex,Panda,Lift,1,Pick up the red cube and hold it about 10 cm above the table.,True,finished,52.78,114,10,19,391730,365064,1370,0.7002200000000001
+v44/a2/codex,Panda,Lift,2,Pick up the red cube and hold it about 10 cm above the table.,True,finished,62.35,97,8,19,401580,373709,1885,0.7466700000000001
+v44/a2/codex,Panda,Stack,0,Stack the red cube on top of the green cube and let go of it.,True,finished,75.07,177,15,22,474302,445496,1813,0.8242100000000001
+v44/a2/codex,Panda,Stack,1,Stack the red cube on top of the green cube and let go of it.,True,finished,77.05,164,14,22,481948,451965,2275,0.86555
+v44/a2/codex,Panda,Stack,2,Stack the red cube on top of the green cube and let go of it.,True,finished,75.29,213,19,16,366732,334580,2530,0.7826000000000001
+v44/a2/codex,Panda,PickPlaceCan,0,"Pick up the red can, put it into the compartment that shows a faint grey can, and take the gripper away.",True,finished,168.37,982,28,34,851085,815432,2753,1.3096100000000002
+v44/a2/codex,Panda,PickPlaceCan,1,"Pick up the red can, put it into the compartment that shows a faint grey can, and take the gripper away.",True,finished,84.41,390,15,23,488111,459554,1964,0.8433200000000001
+v44/a2/codex,Panda,PickPlaceCan,2,"Pick up the red can, put it into the compartment that shows a faint grey can, and take the gripper away.",True,finished,70.38,307,11,20,415383,388428,1582,0.7370800000000001
+v44/a2/codex,Panda,NutAssemblySquare,0,Fit the square nut over the square peg and take the gripper away.,True,finished,113.35,362,17,25,601932,568011,2879,1.05117
+v44/a2/codex,Panda,NutAssemblySquare,1,Fit the square nut over the square peg and take the gripper away.,True,finished,105.19,310,18,27,634395,601468,2508,1.05614
+v44/a2/codex,Panda,NutAssemblySquare,2,Fit the square nut over the square peg and take the gripper away.,True,finished,131.05,478,19,26,638441,603601,2836,1.0938
+v44/a2/codex,Sawyer,Lift,0,Pick up the red cube and hold it about 10 cm above the table.,True,finished,158.03,721,18,32,813993,776646,2923,1.29627
+v44/a2/codex,Sawyer,Lift,1,Pick up the red cube and hold it about 10 cm above the table.,True,finished,240.64,1345,29,42,1156969,1118362,3800,1.69443
+v44/a2/codex,Sawyer,Lift,2,Pick up the red cube and hold it about 10 cm above the table.,True,finished,223.65,1322,27,41,1096535,1058861,3803,1.62575
+v44/a2/codex,Sawyer,Stack,0,Stack the red cube on top of the green cube and let go of it.,False,agent_exited_1,717.9,2974,65,83,3327902,3261790,10402,4.44301
+v44/a2/codex,Sawyer,Stack,1,Stack the red cube on top of the green cube and let go of it.,True,finished,94.93,603,16,17,392107,359951,2294,0.7962100000000001
+v44/a2/codex,Sawyer,Stack,2,Stack the red cube on top of the green cube and let go of it.,True,finished,125.43,700,16,29,671536,639789,2233,1.06891
+v44/a2/codex,Sawyer,PickPlaceCan,0,"Pick up the red can, put it into the compartment that shows a faint grey can, and take the gripper away.",False,agent_exited_0,298.35,2653,36,43,1063395,1026712,5315,1.65929
+v44/a2/codex,Sawyer,PickPlaceCan,1,"Pick up the red can, put it into the compartment that shows a faint grey can, and take the gripper away.",False,agent_exited_0,108.44,784,13,17,389422,354971,2468,0.8228800000000001
+v44/a2/codex,Sawyer,PickPlaceCan,2,"Pick up the red can, put it into the compartment that shows a faint grey can, and take the gripper away.",False,ended,340.85,3000,45,36,1054678,1010960,6212,1.75874
+v44/a2/codex,Sawyer,NutAssemblySquare,0,Fit the square nut over the square peg and take the gripper away.,True,finished,146.71,982,25,22,549502,513114,3287,1.04134
+v44/a2/codex,Sawyer,NutAssemblySquare,1,Fit the square nut over the square peg and take the gripper away.,True,finished,155.48,494,23,33,862275,824429,3067,1.35624
+v44/a2/codex,Sawyer,NutAssemblySquare,2,Fit the square nut over the square peg and take the gripper away.,True,finished,190.9,919,26,34,927367,889395,3395,1.43887
+v44/a2/codex,UR5e,Lift,0,Pick up the red cube and hold it about 10 cm above the table.,True,finished,86.81,293,16,22,476293,447704,2157,0.8414400000000001
+v44/a2/codex,UR5e,Lift,1,Pick up the red cube and hold it about 10 cm above the table.,True,finished,57.67,180,9,17,360288,332839,1659,0.69028
+v44/a2/codex,UR5e,Lift,2,Pick up the red cube and hold it about 10 cm above the table.,True,finished,49.93,91,6,15,306002,279531,1645,0.6264900000000001
+v44/a2/codex,UR5e,Stack,0,Stack the red cube on top of the green cube and let go of it.,False,agent_exited_0,156.41,837,33,31,752111,718671,2929,1.19952
+v44/a2/codex,UR5e,Stack,1,Stack the red cube on top of the green cube and let go of it.,True,finished,79.88,362,18,15,331697,300917,2684,0.74292
+v44/a2/codex,UR5e,Stack,2,Stack the red cube on top of the green cube and let go of it.,True,finished,101.64,308,17,27,623910,592671,1569,0.98351
+v44/a2/codex,UR5e,PickPlaceCan,0,"Pick up the red can, put it into the compartment that shows a faint grey can, and take the gripper away.",True,finished,104.3,507,16,24,550045,519163,2193,0.93763
+v44/a2/codex,UR5e,PickPlaceCan,1,"Pick up the red can, put it into the compartment that shows a faint grey can, and take the gripper away.",True,finished,76.96,488,16,15,322778,293207,2174,0.69762
+v44/a2/codex,UR5e,PickPlaceCan,2,"Pick up the red can, put it into the compartment that shows a faint grey can, and take the gripper away.",True,finished,132.1,569,18,28,689622,654798,2138,1.10994
+v44/a2/codex,UR5e,NutAssemblySquare,0,Fit the square nut over the square peg and take the gripper away.,True,finished,87.89,422,16,15,363675,329463,1815,0.7623300000000001
+v44/a2/codex,UR5e,NutAssemblySquare,1,Fit the square nut over the square peg and take the gripper away.,True,finished,117.42,395,17,28,678266,644864,2773,1.11753
+v44/a2/codex,UR5e,NutAssemblySquare,2,Fit the square nut over the square peg and take the gripper away.,True,finished,119.38,372,17,25,614170,579360,3161,1.08551
+v44/a2/opus-spec,Kinova3,Lift,0,Pick up the red cube and hold it about 10 cm above the table.,True,finished,27.81,77,5,4,15424,940,1313,0.08815
+v44/a2/opus-spec,Kinova3,Lift,1,Pick up the red cube and hold it about 10 cm above the table.,True,finished,81.94,182,14,8,64650,30543,4069,0.23764
+v44/a2/opus-spec,Kinova3,Lift,2,Pick up the red cube and hold it about 10 cm above the table.,True,finished,293.1,624,52,27,337654,187920,14166,1.00133
+v44/a2/opus-spec,Kinova3,Stack,0,Stack the red cube on top of the green cube and let go of it.,True,finished,109.46,241,23,11,109858,54760,5092,0.3605
+v44/a2/opus-spec,Kinova3,Stack,1,Stack the red cube on top of the green cube and let go of it.,True,finished,133.16,327,31,16,188962,104038,4846,0.50238
+v44/a2/opus-spec,Kinova3,Stack,2,Stack the red cube on top of the green cube and let go of it.,True,finished,283.3,899,58,24,328439,186822,11778,0.92138
+v44/a2/opus-spec,Kinova3,PickPlaceCan,0,"Pick up the red can, put it into the compartment that shows a faint grey can, and take the gripper away.",False,ended,509.18,3000,76,41,671945,403054,15630,1.63534
+v44/a2/opus-spec,Kinova3,PickPlaceCan,1,"Pick up the red can, put it into the compartment that shows a faint grey can, and take the gripper away.",False,ended,597.42,3000,116,53,946372,565976,18890,2.2619
+v44/a2/opus-spec,Kinova3,PickPlaceCan,2,"Pick up the red can, put it into the compartment that shows a faint grey can, and take the gripper away.",False,ended,581.04,3000,100,51,887307,530704,18230,2.12689
+v44/a2/opus-spec,Kinova3,NutAssemblySquare,0,Fit the square nut over the square peg and take the gripper away.,False,finished,561.77,1853,93,52,886169,532398,19550,2.13776
+v44/a2/opus-spec,Kinova3,NutAssemblySquare,1,Fit the square nut over the square peg and take the gripper away.,True,finished,159.09,530,32,17,210943,120447,5448,0.54293
+v44/a2/opus-spec,Kinova3,NutAssemblySquare,2,Fit the square nut over the square peg and take the gripper away.,False,ended,629.64,3000,121,51,899788,544044,22951,2.22079
+v44/a2/opus-spec,Panda,Lift,0,Pick up the red cube and hold it about 10 cm above the table.,True,finished,230.75,616,58,20,258546,144781,10313,0.7542
+v44/a2/opus-spec,Panda,Lift,1,Pick up the red cube and hold it about 10 cm above the table.,True,finished,214.2,594,50,19,240912,131919,10071,0.7254
+v44/a2/opus-spec,Panda,Lift,2,Pick up the red cube and hold it about 10 cm above the table.,True,finished,175.2,288,28,15,172518,92213,9096,0.56437
+v44/a2/opus-spec,Panda,Stack,0,Stack the red cube on top of the green cube and let go of it.,True,finished,112.51,206,24,14,148076,80427,4479,0.40842
+v44/a2/opus-spec,Panda,Stack,1,Stack the red cube on top of the green cube and let go of it.,True,finished,674.42,1896,174,67,1274225,780330,26320,2.98695
+v44/a2/opus-spec,Panda,Stack,2,Stack the red cube on top of the green cube and let go of it.,True,finished,237.48,546,42,21,278885,160194,10851,0.7902300000000001
+v44/a2/opus-spec,Panda,PickPlaceCan,0,"Pick up the red can, put it into the compartment that shows a faint grey can, and take the gripper away.",False,ended,706.66,3000,154,50,896123,539385,29260,2.35334
+v44/a2/opus-spec,Panda,PickPlaceCan,1,"Pick up the red can, put it into the compartment that shows a faint grey can, and take the gripper away.",True,finished,100.64,368,17,11,109785,54665,3820,0.33504
+v44/a2/opus-spec,Panda,PickPlaceCan,2,"Pick up the red can, put it into the compartment that shows a faint grey can, and take the gripper away.",True,ended,591.0,3000,105,46,777038,458221,20545,1.98215
+v44/a2/opus-spec,Panda,NutAssemblySquare,0,Fit the square nut over the square peg and take the gripper away.,True,finished,254.13,688,37,26,358479,201088,9073,0.94397
+v44/a2/opus-spec,Panda,NutAssemblySquare,1,Fit the square nut over the square peg and take the gripper away.,False,ended,699.49,3000,165,62,1159880,706733,24224,2.73854
+v44/a2/opus-spec,Panda,NutAssemblySquare,2,Fit the square nut over the square peg and take the gripper away.,True,finished,633.36,2718,133,57,1018683,622436,21579,2.39632
+v44/a2/opus-spec,Sawyer,Lift,0,Pick up the red cube and hold it about 10 cm above the table.,False,ended,597.78,3000,132,46,804545,481741,21506,2.02702
+v44/a2/opus-spec,Sawyer,Lift,1,Pick up the red cube and hold it about 10 cm above the table.,True,finished,181.04,709,35,15,162599,82623,8078,0.53993
+v44/a2/opus-spec,Sawyer,Lift,2,Pick up the red cube and hold it about 10 cm above the table.,False,ended,608.52,3000,131,47,827670,500619,22004,2.05933
+v44/a2/opus-spec,Sawyer,Stack,0,Stack the red cube on top of the green cube and let go of it.,False,ended,514.39,3000,73,40,665645,400426,16607,1.63908
+v44/a2/opus-spec,Sawyer,Stack,1,Stack the red cube on top of the green cube and let go of it.,False,ended,618.43,3000,108,40,672065,406329,25229,1.81564
+v44/a2/opus-spec,Sawyer,Stack,2,Stack the red cube on top of the green cube and let go of it.,False,ended,595.52,3000,132,45,787029,468024,22117,2.01985
+v44/a2/opus-spec,Sawyer,PickPlaceCan,0,"Pick up the red can, put it into the compartment that shows a faint grey can, and take the gripper away.",False,ended,499.61,3000,78,42,693769,406357,14540,1.70452
+v44/a2/opus-spec,Sawyer,PickPlaceCan,1,"Pick up the red can, put it into the compartment that shows a faint grey can, and take the gripper away.",False,ended,600.81,3000,111,45,761296,449945,21600,1.96751
+v44/a2/opus-spec,Sawyer,PickPlaceCan,2,"Pick up the red can, put it into the compartment that shows a faint grey can, and take the gripper away.",False,ended,631.41,3000,89,47,803276,482071,23444,2.05503
+v44/a2/opus-spec,Sawyer,NutAssemblySquare,0,Fit the square nut over the square peg and take the gripper away.,False,ended,761.65,3000,158,54,977329,590361,32435,2.56851
+v44/a2/opus-spec,Sawyer,NutAssemblySquare,1,Fit the square nut over the square peg and take the gripper away.,False,ended,765.88,3000,195,77,1519504,934189,23580,3.39563
+v44/a2/opus-spec,Sawyer,NutAssemblySquare,2,Fit the square nut over the square peg and take the gripper away.,False,ended,734.39,3000,108,66,1289472,781578,24909,3.02015
+v44/a2/opus-spec,UR5e,Lift,0,Pick up the red cube and hold it about 10 cm above the table.,True,finished,441.2,1630,112,34,517207,296769,19381,1.46508
+v44/a2/opus-spec,UR5e,Lift,1,Pick up the red cube and hold it about 10 cm above the table.,True,finished,57.82,98,9,8,64790,30604,2361,0.20376
+v44/a2/opus-spec,UR5e,Lift,2,Pick up the red cube and hold it about 10 cm above the table.,True,finished,68.34,91,7,8,64521,31410,3233,0.21606
+v44/a2/opus-spec,UR5e,Stack,0,Stack the red cube on top of the green cube and let go of it.,True,finished,192.97,612,41,18,224926,120812,7723,0.65427
+v44/a2/opus-spec,UR5e,Stack,1,Stack the red cube on top of the green cube and let go of it.,True,finished,254.34,727,58,26,359797,201713,9264,0.95148
+v44/a2/opus-spec,UR5e,Stack,2,Stack the red cube on top of the green cube and let go of it.,True,finished,183.47,559,46,19,227779,120727,7004,0.65171
+v44/a2/opus-spec,UR5e,PickPlaceCan,0,"Pick up the red can, put it into the compartment that shows a faint grey can, and take the gripper away.",False,ended,633.64,3000,112,47,792802,470673,24458,2.0773
+v44/a2/opus-spec,UR5e,PickPlaceCan,1,"Pick up the red can, put it into the compartment that shows a faint grey can, and take the gripper away.",True,ended,609.41,3000,132,47,815251,489558,21295,2.03535
+v44/a2/opus-spec,UR5e,PickPlaceCan,2,"Pick up the red can, put it into the compartment that shows a faint grey can, and take the gripper away.",True,finished,205.27,776,38,19,240663,131772,7694,0.67718
+v44/a2/opus-spec,UR5e,NutAssemblySquare,0,Fit the square nut over the square peg and take the gripper away.,True,finished,268.54,914,48,29,414478,241563,9171,1.0243
+v44/a2/opus-spec,UR5e,NutAssemblySquare,1,Fit the square nut over the square peg and take the gripper away.,True,finished,124.2,231,16,14,157409,82378,4976,0.45598
+v44/a2/opus-spec,UR5e,NutAssemblySquare,2,Fit the square nut over the square peg and take the gripper away.,False,ended,634.61,3000,181,47,815546,491044,24703,2.09894
+v44/a2/claude-code,Kinova3,Lift,0,Pick up the red cube and hold it about 10 cm above the table.,True,finished,28.5,72,5,8,160444,148122,1383,0.11888
+v44/a2/claude-code,Kinova3,Lift,1,Pick up the red cube and hold it about 10 cm above the table.,True,finished,27.1,66,5,8,163824,150335,1495,0.1274
+v44/a2/claude-code,Kinova3,Lift,2,Pick up the red cube and hold it about 10 cm above the table.,True,finished,180.75,667,51,29,935337,898493,8845,0.54076
+v44/a2/claude-code,Kinova3,Stack,0,Stack the red cube on top of the green cube and let go of it.,True,finished,248.99,833,58,36,1391829,1343739,11513,0.7393900000000001
+v44/a2/claude-code,Kinova3,Stack,1,Stack the red cube on top of the green cube and let go of it.,True,finished,84.45,211,18,17,435594,412123,4252,0.28479
+v44/a2/claude-code,Kinova3,Stack,2,Stack the red cube on top of the green cube and let go of it.,True,finished,63.58,247,15,13,308661,288812,3191,0.2208
+v44/a2/claude-code,Kinova3,PickPlaceCan,0,"Pick up the red can, put it into the compartment that shows a faint grey can, and take the gripper away.",True,finished,221.32,1483,38,30,990730,954050,7987,0.5338900000000001
+v44/a2/claude-code,Kinova3,PickPlaceCan,1,"Pick up the red can, put it into the compartment that shows a faint grey can, and take the gripper away.",True,finished,452.61,2829,96,56,2505200,2443749,16119,1.11827
+v44/a2/claude-code,Kinova3,PickPlaceCan,2,"Pick up the red can, put it into the compartment that shows a faint grey can, and take the gripper away.",True,finished,358.04,2086,64,49,1957471,1901663,12968,0.91863
+v44/a2/claude-code,Kinova3,NutAssemblySquare,0,Fit the square nut over the square peg and take the gripper away.,True,finished,89.84,478,18,16,409469,386017,3894,0.27231
+v44/a2/claude-code,Kinova3,NutAssemblySquare,1,Fit the square nut over the square peg and take the gripper away.,True,finished,482.16,1948,99,52,2632409,2556438,22162,1.33428
+v44/a2/claude-code,Kinova3,NutAssemblySquare,2,Fit the square nut over the square peg and take the gripper away.,True,finished,175.96,887,33,26,836356,800237,7243,0.48545
+v44/a2/claude-code,Panda,Lift,0,Pick up the red cube and hold it about 10 cm above the table.,True,finished,37.09,62,7,8,165694,141156,2312,0.19715
+v44/a2/claude-code,Panda,Lift,1,Pick up the red cube and hold it about 10 cm above the table.,True,finished,36.02,76,7,10,213066,198465,1885,0.15038
+v44/a2/claude-code,Panda,Lift,2,Pick up the red cube and hold it about 10 cm above the table.,True,finished,81.32,271,25,15,382281,359065,4637,0.2806
+v44/a2/claude-code,Panda,Stack,0,Stack the red cube on top of the green cube and let go of it.,True,finished,72.83,156,16,16,392982,361206,3907,0.30923
+v44/a2/claude-code,Panda,Stack,1,Stack the red cube on top of the green cube and let go of it.,True,finished,190.9,501,46,30,1073035,1031842,9462,0.6015100000000001
+v44/a2/claude-code,Panda,Stack,2,Stack the red cube on top of the green cube and let go of it.,True,finished,57.64,138,17,12,285832,265773,3476,0.22295
+v44/a2/claude-code,Panda,PickPlaceCan,0,"Pick up the red can, put it into the compartment that shows a faint grey can, and take the gripper away.",True,finished,101.24,581,22,17,438277,414849,3632,0.27272
+v44/a2/claude-code,Panda,PickPlaceCan,1,"Pick up the red can, put it into the compartment that shows a faint grey can, and take the gripper away.",True,finished,102.36,593,20,17,436366,413067,4552,0.29011
+v44/a2/claude-code,Panda,PickPlaceCan,2,"Pick up the red can, put it into the compartment that shows a faint grey can, and take the gripper away.",True,finished,90.1,360,17,23,556752,535827,3337,0.27848
+v44/a2/claude-code,Panda,NutAssemblySquare,0,Fit the square nut over the square peg and take the gripper away.,True,finished,105.84,327,19,18,492613,455659,5475,0.38537
+v44/a2/claude-code,Panda,NutAssemblySquare,1,Fit the square nut over the square peg and take the gripper away.,True,finished,538.46,1654,133,71,3891565,3810255,23677,1.642
+v44/a2/claude-code,Panda,NutAssemblySquare,2,Fit the square nut over the square peg and take the gripper away.,True,finished,150.86,462,23,24,732571,700337,7188,0.44495
+v44/a2/claude-code,Sawyer,Lift,0,Pick up the red cube and hold it about 10 cm above the table.,False,ended,531.93,3000,120,61,3101150,3033209,18311,1.31244
+v44/a2/claude-code,Sawyer,Lift,1,Pick up the red cube and hold it about 10 cm above the table.,True,finished,503.9,2294,83,80,3621575,3554600,17618,1.398
+v44/a2/claude-code,Sawyer,Lift,2,Pick up the red cube and hold it about 10 cm above the table.,True,finished,397.8,1778,75,49,2453015,2381330,17881,1.19221
+v44/a2/claude-code,Sawyer,Stack,0,Stack the red cube on top of the green cube and let go of it.,False,ended,534.71,3000,77,63,3435116,3350499,22459,1.54224
+v44/a2/claude-code,Sawyer,Stack,1,Stack the red cube on top of the green cube and let go of it.,True,finished,483.44,2265,82,55,3038375,2958567,20797,1.40658
+v44/a2/claude-code,Sawyer,Stack,2,Stack the red cube on top of the green cube and let go of it.,False,ended,514.62,3000,97,58,3088372,3007053,21865,1.44519
+v44/a2/claude-code,Sawyer,PickPlaceCan,0,"Pick up the red can, put it into the compartment that shows a faint grey can, and take the gripper away.",False,ended,413.15,3000,69,48,1748028,1698399,13154,0.8508100000000001
+v44/a2/claude-code,Sawyer,PickPlaceCan,1,"Pick up the red can, put it into the compartment that shows a faint grey can, and take the gripper away.",False,ended,442.2,3000,78,53,2277962,2219152,14570,1.02917
+v44/a2/claude-code,Sawyer,PickPlaceCan,2,"Pick up the red can, put it into the compartment that shows a faint grey can, and take the gripper away.",False,finished,418.67,2358,66,52,2356520,2295947,14380,1.04955
+v44/a2/claude-code,Sawyer,NutAssemblySquare,0,Fit the square nut over the square peg and take the gripper away.,True,finished,395.52,1501,57,48,2150878,2090656,15417,1.02749
+v44/a2/claude-code,Sawyer,NutAssemblySquare,1,Fit the square nut over the square peg and take the gripper away.,True,finished,70.67,254,18,13,319237,298002,3649,0.23873
+v44/a2/claude-code,Sawyer,NutAssemblySquare,2,Fit the square nut over the square peg and take the gripper away.,False,ended,545.69,3000,86,60,3606567,3505418,21333,1.6333700000000002
+v44/a2/claude-code,UR5e,Lift,0,Pick up the red cube and hold it about 10 cm above the table.,True,finished,184.98,609,44,32,1055101,1007918,8070,0.5988300000000001
+v44/a2/claude-code,UR5e,Lift,1,Pick up the red cube and hold it about 10 cm above the table.,True,finished,26.44,73,5,8,160831,148313,1414,0.12052
+v44/a2/claude-code,UR5e,Lift,2,Pick up the red cube and hold it about 10 cm above the table.,True,finished,27.22,74,5,8,160460,148161,1425,0.11961
+v44/a2/claude-code,UR5e,Stack,0,Stack the red cube on top of the green cube and let go of it.,True,finished,67.21,157,13,14,352739,319291,3885,0.30877
+v44/a2/claude-code,UR5e,Stack,1,Stack the red cube on top of the green cube and let go of it.,True,finished,142.98,559,31,25,745756,712945,6608,0.43875
+v44/a2/claude-code,UR5e,Stack,2,Stack the red cube on top of the green cube and let go of it.,True,finished,176.51,539,37,29,973990,933852,9451,0.57642
+v44/a2/claude-code,UR5e,PickPlaceCan,0,"Pick up the red can, put it into the compartment that shows a faint grey can, and take the gripper away.",False,ended,602.17,3000,115,65,3134808,3067078,23228,1.4165
+v44/a2/claude-code,UR5e,PickPlaceCan,1,"Pick up the red can, put it into the compartment that shows a faint grey can, and take the gripper away.",True,finished,64.17,329,16,13,294468,276774,2722,0.19824
+v44/a2/claude-code,UR5e,PickPlaceCan,2,"Pick up the red can, put it into the compartment that shows a faint grey can, and take the gripper away.",True,finished,124.79,623,26,21,586790,557972,5316,0.36196
+v44/a2/claude-code,UR5e,NutAssemblySquare,0,Fit the square nut over the square peg and take the gripper away.,False,ended,610.9,3000,133,72,4244586,4143980,23102,1.79372
+v44/a2/claude-code,UR5e,NutAssemblySquare,1,Fit the square nut over the square peg and take the gripper away.,True,finished,100.9,385,22,18,504980,477012,5100,0.33721
+v44/a2/claude-code,UR5e,NutAssemblySquare,2,Fit the square nut over the square peg and take the gripper away.,False,finished,112.14,340,19,21,602117,572787,5580,0.37277

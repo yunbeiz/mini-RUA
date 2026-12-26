@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MiniRUA Live · 中途改指令</title>
+<style>
+*{box-sizing:border-box}html{--ink:#17332e;--muted:#526860;--red:#d34a35;--blue:#2e62cf;--green:#14856a;background:#f1f2ed;color:var(--ink);font:15px/1.55 system-ui,"PingFang SC","Microsoft YaHei",sans-serif}
+body{max-width:970px;margin:auto;padding:28px 24px}header,nav,.row,.speed,button,.readout{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header,.row,.readout{justify-content:space-between}header{margin-bottom:19px}h1{font:700 28px/1.1 Arial,sans-serif;letter-spacing:-1px;margin:0}h1 span{color:var(--green);font-weight:400}
+.logo{display:flex;align-items:center;gap:10px}.micro,output,kbd{font:12px ui-monospace,Consolas,monospace;letter-spacing:.03em}
+small,p,.micro{color:var(--muted)}p{margin:6px 0 16px;font-size:14px}main{background:#fffefa;border:1px solid #d7ded6;border-radius:20px;padding:24px 28px 20px;box-shadow:0 8px 30px #183e3210}
+h2{font-size:21px;margin:0;line-height:1.35;letter-spacing:-.4px}.screen{position:relative;background:#eef3ee;border:1px solid #dbe4dc;border-radius:14px;overflow:hidden;margin:15px 0}
+.readout{font-size:13px;padding:13px 18px 0;gap:5px}.screen svg{display:block;width:100%}.pin{display:inline-block;width:8px;height:8px;background:var(--green);border-radius:50%;margin-right:7px}
+button{font:inherit;font-weight:600;cursor:pointer;color:var(--ink);background:#fffefa;border:1px solid #ccd5cd;border-radius:10px;padding:10px 16px;justify-content:center;transition:background .12s}
+button:hover{background:#e8efe8}button:active{transform:translateY(1px)}button:focus-visible{outline:3px solid #db9c3f;outline-offset:2px}kbd{opacity:.75}button .pin{margin:0;width:11px;height:11px}
+#red[aria-pressed=true]{border-color:var(--red);background:#fff0eb}#blue[aria-pressed=true]{border-color:var(--blue);background:#eef4ff}#stop{background:var(--ink);color:#fff;border-color:var(--ink)}#stop:hover{background:#34564e}#play{font-size:13px;padding:7px 12px}
+nav{gap:9px}nav button{flex:1;white-space:nowrap}.speed{font-size:13px;gap:10px;padding:18px 0;justify-content:space-between}.speed input{flex:1;min-width:60px;accent-color:var(--green);margin:0}.speed output{width:54px;text-align:right}
+.log{border-top:1px solid #dbe4dc;padding-top:15px}.log h2{font-size:15px}.timeline{display:flex;align-items:stretch;gap:14px;font-size:13px;margin:14px 0 10px}.labels{display:grid;grid-template-rows:repeat(3,1fr);align-items:center;line-height:1}.labels span{white-space:nowrap}
+canvas{width:0;flex:1;height:102px;background:#f4f6f2;border-radius:5px}.caption{font-size:13px;color:var(--muted);display:flex;gap:9px;flex-wrap:wrap;justify-content:space-between}.caption strong{color:var(--ink)}footer{padding:13px 3px;font-size:12px;color:var(--muted)}
+@media(max-width:660px){body{padding:18px 12px}main{padding:17px 14px}nav{display:grid;grid-template-columns:1fr 1fr}h2{font-size:18px}h1{font-size:24px}header{margin-bottom:13px}p{font-size:13px}.micro{font-size:11px}button{font-size:14px;padding:10px 5px}.readout{padding:10px 10px 0;font-size:12px}.speed{gap:6px}.speed small{width:100%}.timeline{gap:8px}.screen svg{width:108%;margin-left:-4%}kbd{display:none}}
+</style>
+<header><div class="logo"><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#17332e"/><path d="M6 21V11h5l5 9 5-9h5v10" fill="none" stroke="#b1edcc" stroke-width="3" stroke-linejoin="round"/></svg><h1>MiniRUA <span>Live</span></h1></div><span class="micro">01 / 单轴滑台 · 离线交互演示</span></header>
+<main>
+<div class="row"><h2>走到一半，换个目标</h2><button id="play">↻ 自动演示</button></div>
+<p>先去红点，途中改去蓝点。试试交换两点的位置，观察滑台什么时候跟上变化。</p>
+<div class="screen">
+<div class="readout"><strong id="motion" aria-live="polite"></strong><span class="micro" id="pos"></span></div>
+<svg viewBox="0 0 840 190" role="img" aria-label="滑台沿着轨道在红蓝两点之间移动">
+<defs>
+<pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="14" cy="14" r="1" fill="#cfddd4"/></pattern>
+<pattern id="scale" width="17" height="8" patternUnits="userSpaceOnUse" x="80"><path d="M0 0V8" stroke="#9db2a4" stroke-width="2"/></pattern>
+<linearGradient id="metal" x2="0" y2="1"><stop stop-color="#fafdfb"/><stop offset="1" stop-color="#aec1b7"/></linearGradient>
+</defs>
+<rect x="0" y="0" width="840" height="190" fill="url(#grid)"/>
+<rect x="60" y="85" width="720" height="42" rx="8" fill="#9eb0a7" opacity=".3"/>
+<rect x="60" y="81" width="720" height="42" rx="8" fill="url(#metal)" stroke="#8a9e94"/>
+<rect x="78" y="96" width="684" height="12" rx="6" fill="#48635a"/><path d="M83 104H757" stroke="#799086" stroke-width="3"/>
+<rect x="80" y="134" width="681" height="8" fill="url(#scale)"/>
+<g font-family="monospace" font-size="15" text-anchor="middle" fill="#61796f"><text x="80" y="165">−1</text><text x="420" y="165">0</text><text x="760" y="165">+1</text></g>
+<g id="R" fill="#d34a35"><path stroke="#d34a35" stroke-width="2" stroke-dasharray="5 4" d="M0 41V137"/><circle cy="31" r="16"/><text y="37" text-anchor="middle" fill="white" font-size="17" font-weight="700">R</text></g>
+<g id="B" fill="#2e62cf"><path stroke="#2e62cf" stroke-width="2" stroke-dasharray="5 4" d="M0 41V137"/><circle cy="31" r="16"/><text y="37" text-anchor="middle" fill="white" font-size="17" font-weight="700">B</text></g>
+<g id="cart"><rect x="-37" y="70" width="74" height="69" rx="10" fill="#22493e" opacity=".22"/><rect x="-37" y="65" width="74" height="69" rx="10" fill="#17332e"/><rect x="-31" y="71" width="62" height="55" rx="6" fill="#31574b"/><g fill="#a9bfb2"><circle cx="-22" cy="80" r="3"/><circle cx="22" cy="80" r="3"/><circle cx="-22" cy="117" r="3"/><circle cx="22" cy="117" r="3"/></g><rect id="led" x="-14" y="94" width="28" height="9" rx="4.5" fill="#bcf2cd"/><path d="M-8 64L0 52 8 64Z" fill="#17332e"/></g>
+</svg>
+</div>
+<nav aria-label="改变目标或场景">
+<button id="red"><i class="pin" style="background:var(--red)"></i>去红点 <kbd>R</kbd></button>
+<button id="blue"><i class="pin" style="background:var(--blue)"></i>去蓝点 <kbd>B</kbd></button>
+<button id="stop">■ 停下 <kbd>空格</kbd></button>
+<button id="swap">⇄ 交换位置 <kbd>X</kbd></button>
+</nav>
+<label class="speed">模拟推理耗时<input type="range" aria-label="模拟推理耗时，毫秒" id="delay" min="150" max="1200" step="50" value="400"><output for="delay" id="ms"></output><small>单次动作最多持续 600 ms，超时就停等。</small></label>
+<section class="log"><div class="row"><h2>最近 8 秒</h2><span id="event" class="micro"></span></div>
+<div class="timeline"><div class="labels"><span>观测</span><span>推理</span><span>移动</span></div><canvas id="scope" aria-label="观测时刻、正在请求的目标颜色和实际移动时刻"></canvas></div>
+<div class="caption"><span>累计同时推理和移动 <strong id="overlap">0.00 s</strong>　丢弃旧回复 <strong id="drop">0</strong></span><span>× 旧回复到达　·　最右端为现在</span></div>
+</section>
+</main>
+<footer>这是独立的浏览器示意。自动演示特意延迟一次红点回复，方便观察丢弃过程。数据留在本机。Python 控制循环、真实运行记录和接入说明见 ZIP。</footer>
+<script>
+const $ = id => document.getElementById(id), colors = {R:'#d34a35', B:'#2e62cf'}
+const names = {R:'红点', B:'蓝点'}, canvas = $('scope'), ctx = canvas.getContext('2d')
+let frozen, frame, x, marks, gen, goal, target, until, jobs, history, overlap, drops, auto, delayed, status
+function reset(play) {
+  frame = x = gen = until = overlap = drops = 0
+  marks = {R:.9, B:-.8}
+  goal = target = null
+  jobs = []
+  history = []
+  frozen = false
+  auto = play
+  delayed = false
+  status = '已停下'
+  $('event').textContent = '点击任意目标开始'
+  if (play) { $('delay').value=400; steer('R') }
+  render()
+}
+function steer(g) {
+  gen++
+  goal = g
+  target = null
+  status = goal ? '等待新目标' : '已停下'
+  $('event').textContent = g ? '收到指令 · 去' + names[g] : '停下 · 已撤销当前动作'
+}
+function swap() {
+  marks = {R:marks.B, B:marks.R}
+  $('event').textContent = '位置交换 · 指令保持不变'
+}
+function tick() {
+  frame++
+  if (auto && frame===22) steer('B')
+  if (auto && frame===72) steer(null)
+  if (auto && frame===88) {
+    auto=false
+    frozen=true
+    $('event').textContent='演示结束 · 点击任意目标继续'
+  }
+  let stale = false
+  jobs = jobs.filter(job => {
+    if (job.end>frame) return true
+    if (job.gen===gen) {
+      target = job.target
+      until = frame+12
+    } else {
+      stale = true
+      drops++
+      $('event').textContent = '丢弃旧回复 · '+names[job.g]
+    }
+    return false
+  })
+  if (goal && jobs.length<2 && !jobs.some(j => j.gen===gen)) {
+    let length = Number($('delay').value)/50
+    if (auto && goal==='R' && x>0 && !delayed) { length=22; delayed=true }
+    jobs.push({gen, g:goal, target:marks[goal], end:frame+length})
+  }
+  if (frame>=until) target=null
+  const before = x
+  if (target!==null) x = Math.round((x+Math.max(-.025,Math.min(.025,target-x)))*1000)/1000
+  const moved = x!==before, pending = jobs.some(j=>j.gen===gen)
+  if (moved && pending) overlap++
+  status = !goal ? '已停下' : target===null ? '等待回复' : moved ? '正在移动' : '保持位置'
+  history.push({jobs:jobs.map(j=>j.g), moved, stale})
+  if (history.length>160) history.shift()
+  render()
+}
+function render() {
+  $('ms').value = $('delay').value+' ms'
+  for (const [id,v] of Object.entries({...marks, cart:x})) $(id).setAttribute('transform','translate('+(420+340*v)+' 0)')
+  $('motion').textContent=(goal?'去'+names[goal]+' · ':'')+status
+  $('pos').textContent='x = '+x.toFixed(3)+'   /   20 Hz'
+  $('led').setAttribute('fill',goal?colors[goal]:'#bcf2cd')
+  $('red').setAttribute('aria-pressed',goal==='R')
+  $('blue').setAttribute('aria-pressed',goal==='B')
+  $('stop').setAttribute('aria-pressed',!goal)
+  $('drop').textContent=drops
+  $('overlap').textContent=(overlap/20).toFixed(2)+' s'
+  const w=canvas.clientWidth, d=devicePixelRatio||1
+  if (canvas.width!==Math.round(w*d)) { canvas.width=w*d; canvas.height=102*d }
+  ctx.setTransform(d,0,0,d,0,0)
+  ctx.clearRect(0,0,w,102)
+  ctx.fillStyle='#dce6de'
+  for(let k=1;k<8;k++) ctx.fillRect(k*w/8,0,1,102)
+  const step=w/160
+  history.forEach((f,i)=>{
+    const left=w-(history.length-i)*step
+    ctx.fillStyle='#729d8e'
+    ctx.fillRect(left,12,Math.min(1.6,step*.65),10)
+    f.jobs.forEach((g,k)=>{ctx.fillStyle=colors[g];ctx.fillRect(left,42+k*10,step+.3,8)})
+    if(f.moved){ctx.fillStyle='#147a61';ctx.fillRect(left,78,step+.3,13)}
+    if(f.stale){ctx.fillStyle='#17332e';ctx.font='bold 15px monospace';ctx.fillText('×',left-4,41)}
+  })
+}
+function act(cmd) {
+  frozen=auto=false
+  if(cmd==='swap') swap()
+  else steer(({red:'R',blue:'B',stop:null})[cmd])
+  render()
+}
+for(const id of ['red','blue','stop','swap']) $(id).onclick=()=>act(id)
+$('play').onclick=()=>reset(true)
+$('delay').oninput=()=>{auto=false;render()}
+document.addEventListener('keydown',e=>{
+  if(e.key===' ' && e.target.tagName==='BUTTON' && e.target.matches(':focus-visible')) return
+  if(e.ctrlKey||e.metaKey||e.altKey||e.repeat) return
+  const key=({r:'red',b:'blue',x:'swap',' ':'stop'})[e.key.toLowerCase()]
+  if(key){e.preventDefault();act(key)}
+})
+window.addEventListener('resize',render)
+reset(!matchMedia('(prefers-reduced-motion: reduce)').matches)
+setInterval(()=>{ if(!document.hidden && !frozen) tick() },50)
+</script>
+</html>

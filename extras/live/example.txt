@@ -1,0 +1,19 @@
+ 0.00s  red   waiting  {'x': 0.0, 'y': 0.0}         calls=1 dropped=0
+ 0.35s  red   step     {'x': 0.025, 'y': 0.025}     calls=2 dropped=0
+ 0.50s  red   step     {'x': 0.1, 'y': 0.1}         calls=2 dropped=0
+ 0.70s  red   step     {'x': 0.2, 'y': 0.2}         calls=3 dropped=0
+ 0.75s  red   step     {'x': 0.225, 'y': 0.225}     calls=3 dropped=0
+ 0.91s  blue  waiting  {'x': 0.275, 'y': 0.275}     calls=4 dropped=0
+ 1.26s  blue  step     {'x': 0.25, 'y': 0.25}       calls=5 dropped=0
+ 1.51s  blue  step     {'x': 0.125, 'y': 0.125}     calls=5 dropped=0
+ 1.61s  blue  step     {'x': 0.075, 'y': 0.075}     calls=6 dropped=0
+ 1.76s  blue  step     {'x': 0.0, 'y': 0.0}         calls=6 dropped=0
+ 1.81s  blue  step     {'x': -0.025, 'y': -0.025}   calls=6 dropped=1
+ 1.96s  blue  step     {'x': -0.1, 'y': -0.1}       calls=7 dropped=1
+ 2.01s  blue  step     {'x': -0.125, 'y': -0.125}   calls=7 dropped=1
+ 2.26s  blue  step     {'x': -0.25, 'y': -0.25}     calls=7 dropped=1
+ 2.31s  blue  step     {'x': -0.275, 'y': -0.275}   calls=8 dropped=1
+ 2.52s  blue  step     {'x': -0.375, 'y': -0.375}   calls=8 dropped=1
+ 2.57s  -     idle     {'x': -0.375, 'y': -0.375}   calls=8 dropped=1
+ 2.67s  -     idle     {'x': -0.375, 'y': -0.375}   calls=8 dropped=2
+samples=64 requests=8 moved=37 moved_while_pending=37 discarded=2

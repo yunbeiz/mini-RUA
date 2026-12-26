@@ -1,0 +1,5 @@
+model,episodes,"median s, all: mini-RUA","median s, all: own agent",both solved,"median s, both solved: mini-RUA","median s, both solved: own agent",failed: mini-RUA n,failed: mini-RUA median s,failed: mini-RUA robot time used up,failed: own agent n,failed: own agent median s,failed: own agent robot time used up
+GPT-6 Astra,400,135,105,211,91,88,133,360,88,141,181,17
+GPT-6.2 Astra,400,74,47,278,59,43,77,372,45,89,73,1
+Opus 5.5,400,305,256,121,163,145,207,546,126,225,505,98
+Opus 5.6,400,100,67,356,92,62,32,698,18,23,130,0

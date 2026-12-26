@@ -1,0 +1,401 @@
+benchmark,model,harness,task,init,language,success,exit,wall,steps,calls,input,cached,output,cost,changes
+LIBERO-10,gpt-6-astra,chat,0,0,put both the alphabet soup and the tomato sauce in the basket,1,environment_ended,65.5,498,7,24075,18427,2790,0.21441,
+LIBERO-10,gpt-6-astra,chat,1,0,put both the cream cheese box and the butter in the basket,1,environment_ended,42.47,368,5,13745,9454,1905,0.14761,
+LIBERO-10,gpt-6-astra,chat,2,0,turn on the stove and put the moka pot on it,1,environment_ended,38.31,291,6,13886,10269,1563,0.12459,
+LIBERO-10,gpt-6-astra,chat,3,0,put the black bowl in the bottom drawer of the cabinet and close it,0,environment_ended,160.23,1000,17,119044,106244,6509,0.55969,
+LIBERO-10,gpt-6-astra,chat,4,0,put the white mug on the left plate and put the yellow and white mug on the right plate,1,environment_ended,46.74,338,5,11587,8028,2184,0.15282,
+LIBERO-10,gpt-6-astra,chat,5,0,pick up the book and place it in the back compartment of the caddy,1,environment_ended,26.99,107,2,2788,1088,1539,0.09504,
+LIBERO-10,gpt-6-astra,chat,6,0,put the white mug on the plate and put the chocolate pudding to the right of the plate,1,environment_ended,76.68,538,11,41305,34922,3206,0.25905,
+LIBERO-10,gpt-6-astra,chat,7,0,put both the alphabet soup and the cream cheese box in the basket,1,environment_ended,41.24,422,6,15547,11488,1497,0.12693,
+LIBERO-10,gpt-6-astra,chat,8,0,put both moka pots on the stove,1,environment_ended,57.38,423,6,13819,10193,2450,0.16895,
+LIBERO-10,gpt-6-astra,chat,9,0,put the yellow and white mug in the microwave and close it,0,environment_ended,216.82,1000,18,98897,88996,11333,0.75466,
+LIBERO-10,gpt-6-astra,codex,0,0,put both the alphabet soup and the tomato sauce in the basket,1,environment_ended,54.24,428,10,172443,151550,2824,0.50168,
+LIBERO-10,gpt-6-astra,codex,1,0,put both the cream cheese box and the butter in the basket,1,environment_ended,40.77,322,9,149305,130156,2331,0.4382,
+LIBERO-10,gpt-6-astra,codex,2,0,turn on the stove and put the moka pot on it,1,environment_ended,50.37,335,12,199292,179286,2882,0.52345,
+LIBERO-10,gpt-6-astra,codex,3,0,put the black bowl in the bottom drawer of the cabinet and close it,0,environment_ended,193.24,1000,18,386430,353694,11325,1.2473,
+LIBERO-10,gpt-6-astra,codex,4,0,put the white mug on the left plate and put the yellow and white mug on the right plate,1,environment_ended,44.28,360,11,181926,162681,2347,0.47248,
+LIBERO-10,gpt-6-astra,codex,5,0,pick up the book and place it in the back compartment of the caddy,1,environment_ended,33.65,201,8,127405,109386,2186,0.39888,
+LIBERO-10,gpt-6-astra,codex,6,0,put the white mug on the plate and put the chocolate pudding to the right of the plate,0,model_finished,109.64,731,19,370903,345051,6164,0.91177,
+LIBERO-10,gpt-6-astra,codex,7,0,put both the alphabet soup and the cream cheese box in the basket,1,environment_ended,49.57,343,10,165744,146432,2684,0.47375,
+LIBERO-10,gpt-6-astra,codex,8,0,put both moka pots on the stove,1,environment_ended,62.86,370,11,184497,164087,3618,0.54909,
+LIBERO-10,gpt-6-astra,codex,9,0,put the yellow and white mug in the microwave and close it,1,environment_ended,74.77,422,12,209589,188178,4350,0.61979,
+LIBERO-10,gpt-6-astra,live,0,0,put both the alphabet soup and the tomato sauce in the basket,1,environment_ended,76.33,429,6,10166,0,4556,0.32946,
+LIBERO-10,gpt-6-astra,live,1,0,put both the cream cheese box and the butter in the basket,0,environment_ended,176.71,1000,13,24546,0,10685,0.77971,
+LIBERO-10,gpt-6-astra,live,2,0,turn on the stove and put the moka pot on it,1,environment_ended,92.39,613,8,13298,0,5693,0.41763,
+LIBERO-10,gpt-6-astra,live,3,0,put the black bowl in the bottom drawer of the cabinet and close it,0,model_finished,102.0,541,11,19576,0,6290,0.51026,
+LIBERO-10,gpt-6-astra,live,4,0,put the white mug on the left plate and put the yellow and white mug on the right plate,1,environment_ended,77.21,389,7,10896,0,4633,0.34061,
+LIBERO-10,gpt-6-astra,live,5,0,pick up the book and place it in the back compartment of the caddy,1,environment_ended,41.32,178,3,4026,0,2829,0.18171,
+LIBERO-10,gpt-6-astra,live,6,0,put the white mug on the plate and put the chocolate pudding to the right of the plate,1,environment_ended,59.73,362,6,9247,0,3526,0.26877,
+LIBERO-10,gpt-6-astra,live,7,0,put both the alphabet soup and the cream cheese box in the basket,1,environment_ended,46.48,341,4,5834,0,2650,0.19084,
+LIBERO-10,gpt-6-astra,live,8,0,put both moka pots on the stove,0,model_finished,101.3,486,9,13650,0,6337,0.45335,
+LIBERO-10,gpt-6-astra,live,9,0,put the yellow and white mug in the microwave and close it,0,environment_ended,261.88,1000,19,30393,0,18243,1.21608,
+LIBERO-10,gpt-6-astra,sync,0,0,put both the alphabet soup and the tomato sauce in the basket,1,environment_ended,49.3,343,4,6049,1246,2674,0.18298,
+LIBERO-10,gpt-6-astra,sync,1,0,put both the cream cheese box and the butter in the basket,0,environment_ended,167.13,1000,11,20117,0,9476,0.67497,
+LIBERO-10,gpt-6-astra,sync,2,0,turn on the stove and put the moka pot on it,1,environment_ended,53.03,333,4,5422,0,2801,0.19427,
+LIBERO-10,gpt-6-astra,sync,3,0,put the black bowl in the bottom drawer of the cabinet and close it,0,environment_ended,194.18,1000,12,20603,0,10933,0.75268,
+LIBERO-10,gpt-6-astra,sync,4,0,put the white mug on the left plate and put the yellow and white mug on the right plate,1,environment_ended,55.65,358,5,7291,0,3283,0.23706,
+LIBERO-10,gpt-6-astra,sync,5,0,pick up the book and place it in the back compartment of the caddy,1,environment_ended,49.24,216,3,3774,0,2897,0.18259,
+LIBERO-10,gpt-6-astra,sync,6,0,put the white mug on the plate and put the chocolate pudding to the right of the plate,1,environment_ended,74.27,479,6,9059,0,4006,0.29089,
+LIBERO-10,gpt-6-astra,sync,7,0,put both the alphabet soup and the cream cheese box in the basket,1,environment_ended,54.32,357,4,5732,0,3014,0.20802,
+LIBERO-10,gpt-6-astra,sync,8,0,put both moka pots on the stove,1,environment_ended,81.31,438,6,8546,0,4642,0.31756,
+LIBERO-10,gpt-6-astra,sync,9,0,put the yellow and white mug in the microwave and close it,0,environment_ended,241.62,1000,13,18832,0,14054,0.89102,
+LIBERO-10,gpt-6-astra,chat-thought,0,0,put both the alphabet soup and the tomato sauce in the basket,1,environment_ended,61.87,425,8,30524,24095,2790,0.22789,
+LIBERO-10,gpt-6-astra,chat-thought,1,0,put both the cream cheese box and the butter in the basket,1,environment_ended,58.32,383,10,44311,36705,2480,0.23677,
+LIBERO-10,gpt-6-astra,chat-thought,2,0,turn on the stove and put the moka pot on it,1,environment_ended,70.54,340,11,39330,32182,3536,0.28046,
+LIBERO-10,gpt-6-astra,chat-thought,3,0,put the black bowl in the bottom drawer of the cabinet and close it,1,environment_ended,241.9,947,26,265087,245818,11808,1.02891,
+LIBERO-10,gpt-6-astra,chat-thought,4,0,put the white mug on the left plate and put the yellow and white mug on the right plate,1,environment_ended,69.37,229,14,66173,57792,3416,0.3124,
+LIBERO-10,gpt-6-astra,chat-thought,5,0,pick up the book and place it in the back compartment of the caddy,1,environment_ended,43.31,175,6,14483,10723,2382,0.16742,
+LIBERO-10,gpt-6-astra,chat-thought,6,0,put the white mug on the plate and put the chocolate pudding to the right of the plate,1,environment_ended,88.8,456,15,70358,62052,3792,0.33471,
+LIBERO-10,gpt-6-astra,chat-thought,7,0,put both the alphabet soup and the cream cheese box in the basket,1,environment_ended,54.2,357,7,19734,15162,2490,0.18538,
+LIBERO-10,gpt-6-astra,chat-thought,8,0,put both moka pots on the stove,1,environment_ended,183.47,669,18,96310,85631,9682,0.67652,
+LIBERO-10,gpt-6-astra,chat-thought,9,0,put the yellow and white mug in the microwave and close it,1,environment_ended,146.71,657,15,70208,61863,7073,0.49896,
+LIBERO-10,opus-5.5,chat,0,0,put both the alphabet soup and the tomato sauce in the basket,1,environment_ended,247.69,828,10,59952,43761,19129,0.46514,
+LIBERO-10,opus-5.5,chat,1,0,put both the cream cheese box and the butter in the basket,1,environment_ended,127.49,380,8,38966,26519,9773,0.25729,
+LIBERO-10,opus-5.5,chat,2,0,turn on the stove and put the moka pot on it,1,environment_ended,195.43,310,11,52858,39401,16044,0.39054,
+LIBERO-10,opus-5.5,chat,3,0,put the black bowl in the bottom drawer of the cabinet and close it,0,time_limit,921.63,985,13,102541,79703,82809,1.77624,
+LIBERO-10,opus-5.5,chat,4,0,put the white mug on the left plate and put the yellow and white mug on the right plate,1,environment_ended,139.11,287,13,82439,65040,11012,0.31267,
+LIBERO-10,opus-5.5,chat,5,0,pick up the book and place it in the back compartment of the caddy,1,environment_ended,82.91,201,4,10481,4880,7095,0.16858,
+LIBERO-10,opus-5.5,chat,6,0,put the white mug on the plate and put the chocolate pudding to the right of the plate,1,environment_ended,153.18,345,9,38208,26767,12146,0.30074,
+LIBERO-10,opus-5.5,chat,7,0,put both the alphabet soup and the cream cheese box in the basket,1,environment_ended,66.85,305,5,14537,8721,4507,0.11821,
+LIBERO-10,opus-5.5,chat,8,0,put both moka pots on the stove,0,model_finished,132.81,385,10,46635,34066,10035,0.2654,
+LIBERO-10,opus-5.5,chat,9,0,put the yellow and white mug in the microwave and close it,1,environment_ended,600.44,607,9,41343,28901,53756,1.13829,
+LIBERO-10,opus-5.5,claude-code,0,0,put both the alphabet soup and the tomato sauce in the basket,1,environment_ended,173.22,689,14,341076,316902,381,0.4324,
+LIBERO-10,opus-5.5,claude-code,1,0,put both the cream cheese box and the butter in the basket,1,environment_ended,82.16,509,12,254562,238698,392,0.2166,
+LIBERO-10,opus-5.5,claude-code,2,0,turn on the stove and put the moka pot on it,1,environment_ended,231.97,417,33,964744,922293,558,0.72053,
+LIBERO-10,opus-5.5,claude-code,3,0,put the black bowl in the bottom drawer of the cabinet and close it,0,environment_ended,642.21,1000,42,2033422,1956682,325,1.82467,
+LIBERO-10,opus-5.5,claude-code,4,0,put the white mug on the left plate and put the yellow and white mug on the right plate,1,environment_ended,73.6,248,12,258973,243441,215,0.224,
+LIBERO-10,opus-5.5,claude-code,5,0,pick up the book and place it in the back compartment of the caddy,1,environment_ended,80.95,174,13,282696,266712,370,0.24676,
+LIBERO-10,opus-5.5,claude-code,6,0,put the white mug on the plate and put the chocolate pudding to the right of the plate,1,environment_ended,78.58,228,10,214060,199007,301,0.23289,
+LIBERO-10,opus-5.5,claude-code,7,0,put both the alphabet soup and the cream cheese box in the basket,1,environment_ended,98.93,420,18,402337,384803,285,0.27731,
+LIBERO-10,opus-5.5,claude-code,8,0,put both moka pots on the stove,1,environment_ended,260.0,460,25,779521,745573,248,0.72764,
+LIBERO-10,opus-5.5,claude-code,9,0,put the yellow and white mug in the microwave and close it,1,environment_ended,456.61,650,34,1329421,1265351,712,1.30449,
+LIBERO-10,opus-5.5,live,0,0,put both the alphabet soup and the tomato sauce in the basket,1,environment_ended,81.74,428,6,14090,0,5901,0.17438,
+LIBERO-10,opus-5.5,live,1,0,put both the cream cheese box and the butter in the basket,1,environment_ended,51.69,337,4,8305,0,3435,0.10192,
+LIBERO-10,opus-5.5,live,2,0,turn on the stove and put the moka pot on it,1,environment_ended,248.16,665,11,25638,0,21262,0.52779,
+LIBERO-10,opus-5.5,live,3,0,put the black bowl in the bottom drawer of the cabinet and close it,0,time_limit,902.63,951,17,43044,0,86611,1.9044,
+LIBERO-10,opus-5.5,live,4,0,put the white mug on the left plate and put the yellow and white mug on the right plate,1,environment_ended,61.8,235,3,5750,0,5646,0.13592,
+LIBERO-10,opus-5.5,live,5,0,pick up the book and place it in the back compartment of the caddy,1,environment_ended,48.12,201,2,3244,0,3740,0.08778,
+LIBERO-10,opus-5.5,live,6,0,put the white mug on the plate and put the chocolate pudding to the right of the plate,1,environment_ended,73.08,208,3,5566,0,6585,0.15396,
+LIBERO-10,opus-5.5,live,7,0,put both the alphabet soup and the cream cheese box in the basket,1,environment_ended,476.74,1000,12,28824,0,42284,0.96098,
+LIBERO-10,opus-5.5,live,8,0,put both moka pots on the stove,1,environment_ended,189.28,361,6,13282,0,16992,0.39297,
+LIBERO-10,opus-5.5,live,9,0,put the yellow and white mug in the microwave and close it,0,time_limit,1047.32,666,9,22038,0,100690,2.10195,
+LIBERO-10,opus-5.5,sync,0,0,put both the alphabet soup and the tomato sauce in the basket,1,environment_ended,56.24,345,4,8277,0,3732,0.10775,
+LIBERO-10,opus-5.5,sync,1,0,put both the cream cheese box and the butter in the basket,1,environment_ended,50.62,355,4,8152,0,3119,0.09499,
+LIBERO-10,opus-5.5,sync,2,0,turn on the stove and put the moka pot on it,1,environment_ended,493.99,814,9,19579,0,43687,0.95206,
+LIBERO-10,opus-5.5,sync,3,0,put the black bowl in the bottom drawer of the cabinet and close it,0,environment_ended,496.75,1000,10,25630,0,43932,0.98116,
+LIBERO-10,opus-5.5,sync,4,0,put the white mug on the left plate and put the yellow and white mug on the right plate,1,environment_ended,59.26,238,4,7701,0,4466,0.12012,
+LIBERO-10,opus-5.5,sync,5,0,pick up the book and place it in the back compartment of the caddy,1,environment_ended,68.48,204,3,5259,0,5648,0.134,
+LIBERO-10,opus-5.5,sync,6,0,put the white mug on the plate and put the chocolate pudding to the right of the plate,1,environment_ended,58.5,218,3,5200,0,4573,0.11226,
+LIBERO-10,opus-5.5,sync,7,0,put both the alphabet soup and the cream cheese box in the basket,1,environment_ended,55.61,363,4,7548,0,3695,0.10409,
+LIBERO-10,opus-5.5,sync,8,0,put both moka pots on the stove,0,model_finished,227.54,594,9,19607,0,18265,0.44373,
+LIBERO-10,opus-5.5,sync,9,0,put the yellow and white mug in the microwave and close it,0,time_limit,944.03,276,4,7469,0,89497,1.81982,
+LIBERO-10,opus-5.5,chat-thought,0,0,put both the alphabet soup and the tomato sauce in the basket,1,environment_ended,105.47,413,10,53748,38830,6879,0.21279,
+LIBERO-10,opus-5.5,chat-thought,1,0,put both the cream cheese box and the butter in the basket,1,environment_ended,105.41,447,11,65976,49130,6591,0.21804,
+LIBERO-10,opus-5.5,chat-thought,2,0,turn on the stove and put the moka pot on it,1,environment_ended,347.54,688,19,145284,122496,26519,0.6593,
+LIBERO-10,opus-5.5,chat-thought,3,0,put the black bowl in the bottom drawer of the cabinet and close it,0,time_limit,900.97,856,21,242783,206265,79378,1.79515,
+LIBERO-10,opus-5.5,chat-thought,4,0,put the white mug on the left plate and put the yellow and white mug on the right plate,1,environment_ended,101.92,323,11,56850,42863,7055,0.21321,
+LIBERO-10,opus-5.5,chat-thought,5,0,pick up the book and place it in the back compartment of the caddy,1,environment_ended,51.31,108,5,14195,7625,3919,0.10989,
+LIBERO-10,opus-5.5,chat-thought,6,0,put the white mug on the plate and put the chocolate pudding to the right of the plate,1,environment_ended,80.78,215,8,30814,20769,5858,0.16733,
+LIBERO-10,opus-5.5,chat-thought,7,0,put both the alphabet soup and the cream cheese box in the basket,1,environment_ended,90.07,434,10,45863,33131,5252,0.16985,
+LIBERO-10,opus-5.5,chat-thought,8,0,put both moka pots on the stove,0,model_finished,486.93,771,22,187927,161585,38458,0.92226,
+LIBERO-10,opus-5.5,chat-thought,9,0,put the yellow and white mug in the microwave and close it,1,environment_ended,514.19,420,8,30850,20495,45879,0.96917,
+LIBERO-PRO,gpt-6-astra,chat,0,0,put both the alphabet soup and the tomato sauce in the basket,1,environment_ended,50.54,406,5,14261,11075,2425,0.16418,
+LIBERO-PRO,gpt-6-astra,chat,1,0,put both the cream cheese box and the butter in the basket,1,environment_ended,35.59,316,5,13618,10646,1443,0.11252,
+LIBERO-PRO,gpt-6-astra,chat,2,0,turn on the stove and put the moka pot on it,1,environment_ended,96.23,718,13,54472,47053,4272,0.33484,
+LIBERO-PRO,gpt-6-astra,chat,3,0,put the black bowl in the bottom drawer of the cabinet and close it,1,environment_ended,150.27,796,12,63093,55029,7017,0.48652,
+LIBERO-PRO,gpt-6-astra,chat,4,0,put the white mug on the left plate and put the yellow and white mug on the right plate,0,model_finished,43.1,363,6,15667,12596,1879,0.13726,
+LIBERO-PRO,gpt-6-astra,chat,5,0,pick up the book and place it in the back compartment of the caddy,1,environment_ended,52.78,327,7,19572,16201,2544,0.17711,
+LIBERO-PRO,gpt-6-astra,chat,6,0,put the white mug on the plate and put the chocolate pudding to the right of the plate,1,environment_ended,43.76,345,5,10980,8706,1898,0.12635,
+LIBERO-PRO,gpt-6-astra,chat,7,0,put both the alphabet soup and the cream cheese box in the basket,1,environment_ended,82.63,804,11,43810,37003,2930,0.25157,
+LIBERO-PRO,gpt-6-astra,chat,8,0,put both moka pots on the stove,0,environment_ended,150.25,1000,15,69128,61012,6406,0.46247,
+LIBERO-PRO,gpt-6-astra,chat,9,0,put the yellow and white mug in the microwave and close it,0,environment_ended,155.77,1000,14,63499,55439,7388,0.50544,
+LIBERO-PRO,gpt-6-astra,codex,0,0,put both the alphabet soup and the tomato sauce in the basket,1,environment_ended,51.88,419,9,149308,129640,2508,0.45172,
+LIBERO-PRO,gpt-6-astra,codex,1,0,put both the cream cheese box and the butter in the basket,1,environment_ended,52.7,372,10,169654,149071,2780,0.4939,
+LIBERO-PRO,gpt-6-astra,codex,2,0,turn on the stove and put the moka pot on it,1,environment_ended,83.84,699,18,325560,302362,3962,0.73244,
+LIBERO-PRO,gpt-6-astra,codex,3,0,put the black bowl in the bottom drawer of the cabinet and close it,0,environment_ended,162.49,1000,21,462439,430993,8188,1.15485,
+LIBERO-PRO,gpt-6-astra,codex,4,0,put the white mug on the left plate and put the yellow and white mug on the right plate,0,model_finished,60.48,421,12,207377,186805,3120,0.54853,
+LIBERO-PRO,gpt-6-astra,codex,5,0,pick up the book and place it in the back compartment of the caddy,1,environment_ended,27.25,175,7,108696,91588,1633,0.34432,
+LIBERO-PRO,gpt-6-astra,codex,6,0,put the white mug on the plate and put the chocolate pudding to the right of the plate,1,environment_ended,49.63,398,10,164432,145167,2752,0.47542,
+LIBERO-PRO,gpt-6-astra,codex,7,0,put both the alphabet soup and the cream cheese box in the basket,1,environment_ended,51.64,436,12,199616,179917,2523,0.50306,
+LIBERO-PRO,gpt-6-astra,codex,8,0,put both moka pots on the stove,0,environment_ended,159.2,1000,21,438000,409669,8183,1.10213,
+LIBERO-PRO,gpt-6-astra,codex,9,0,put the yellow and white mug in the microwave and close it,0,environment_ended,146.4,1000,21,426159,397899,8215,1.09125,
+LIBERO-PRO,gpt-6-astra,live,0,0,put both the alphabet soup and the tomato sauce in the basket,1,environment_ended,63.1,398,5,8602,1253,3445,0.24699,
+LIBERO-PRO,gpt-6-astra,live,1,0,put both the cream cheese box and the butter in the basket,1,environment_ended,41.96,323,4,6253,1253,2358,0.16915,
+LIBERO-PRO,gpt-6-astra,live,2,0,turn on the stove and put the moka pot on it,1,environment_ended,184.89,962,18,29680,1061,11080,0.84125,
+LIBERO-PRO,gpt-6-astra,live,3,0,put the black bowl in the bottom drawer of the cabinet and close it,0,environment_ended,275.57,1000,16,31331,1286,17844,1.19394,
+LIBERO-PRO,gpt-6-astra,live,4,0,put the white mug on the left plate and put the yellow and white mug on the right plate,1,environment_ended,61.21,369,5,7916,1136,3765,0.25719,
+LIBERO-PRO,gpt-6-astra,live,5,0,pick up the book and place it in the back compartment of the caddy,1,environment_ended,36.43,214,3,3993,1113,2261,0.14296,
+LIBERO-PRO,gpt-6-astra,live,6,0,put the white mug on the plate and put the chocolate pudding to the right of the plate,0,model_finished,83.27,530,7,11323,0,4755,0.35098,
+LIBERO-PRO,gpt-6-astra,live,7,0,put both the alphabet soup and the cream cheese box in the basket,1,environment_ended,56.99,438,4,5604,0,2905,0.20129,
+LIBERO-PRO,gpt-6-astra,live,8,0,put both moka pots on the stove,0,environment_ended,172.04,1000,12,20046,0,10177,0.70931,
+LIBERO-PRO,gpt-6-astra,live,9,0,put the yellow and white mug in the microwave and close it,0,environment_ended,237.09,1000,17,27134,0,17075,1.12509,
+LIBERO-PRO,gpt-6-astra,sync,0,0,put both the alphabet soup and the tomato sauce in the basket,1,environment_ended,75.8,500,5,8378,1246,3905,0.26782,
+LIBERO-PRO,gpt-6-astra,sync,1,0,put both the cream cheese box and the butter in the basket,1,environment_ended,49.14,323,4,6301,1246,2609,0.18225,
+LIBERO-PRO,gpt-6-astra,sync,2,0,turn on the stove and put the moka pot on it,1,environment_ended,77.15,432,5,7354,0,4406,0.29384,
+LIBERO-PRO,gpt-6-astra,sync,3,0,put the black bowl in the bottom drawer of the cabinet and close it,0,environment_ended,185.48,1000,12,21726,1279,10456,0.72855,
+LIBERO-PRO,gpt-6-astra,sync,4,0,put the white mug on the left plate and put the yellow and white mug on the right plate,1,environment_ended,64.88,398,5,7594,1129,3603,0.24593,
+LIBERO-PRO,gpt-6-astra,sync,5,0,pick up the book and place it in the back compartment of the caddy,1,environment_ended,36.36,181,3,3897,1106,2278,0.14292,
+LIBERO-PRO,gpt-6-astra,sync,6,0,put the white mug on the plate and put the chocolate pudding to the right of the plate,1,environment_ended,60.71,352,5,7020,0,3459,0.24315,
+LIBERO-PRO,gpt-6-astra,sync,7,0,put both the alphabet soup and the cream cheese box in the basket,1,environment_ended,93.87,704,7,10954,0,4650,0.34204,
+LIBERO-PRO,gpt-6-astra,sync,8,0,put both moka pots on the stove,0,environment_ended,200.84,1000,13,19930,0,11266,0.7626,
+LIBERO-PRO,gpt-6-astra,sync,9,0,put the yellow and white mug in the microwave and close it,1,environment_ended,202.1,931,9,13986,0,12285,0.75411,
+LIBERO-PRO,gpt-6-astra,chat-thought,0,0,put both the alphabet soup and the tomato sauce in the basket,1,environment_ended,219.41,747,22,185933,170225,11491,0.90186,
+LIBERO-PRO,gpt-6-astra,chat-thought,1,0,put both the cream cheese box and the butter in the basket,1,environment_ended,43.01,326,7,23632,18064,1780,0.16274,
+LIBERO-PRO,gpt-6-astra,chat-thought,2,0,turn on the stove and put the moka pot on it,1,environment_ended,69.61,362,11,40068,32830,3484,0.27941,
+LIBERO-PRO,gpt-6-astra,chat-thought,3,0,put the black bowl in the bottom drawer of the cabinet and close it,0,environment_ended,286.2,1000,22,197706,180861,15436,1.12111,
+LIBERO-PRO,gpt-6-astra,chat-thought,4,0,put the white mug on the left plate and put the yellow and white mug on the right plate,1,environment_ended,58.28,399,10,37683,31243,2621,0.22669,
+LIBERO-PRO,gpt-6-astra,chat-thought,5,0,pick up the book and place it in the back compartment of the caddy,1,environment_ended,69.62,280,9,28931,23563,3522,0.25334,
+LIBERO-PRO,gpt-6-astra,chat-thought,6,0,put the white mug on the plate and put the chocolate pudding to the right of the plate,1,environment_ended,82.4,271,13,53127,45966,4173,0.32623,
+LIBERO-PRO,gpt-6-astra,chat-thought,7,0,put both the alphabet soup and the cream cheese box in the basket,1,environment_ended,67.74,437,12,48525,41518,2358,0.22949,
+LIBERO-PRO,gpt-6-astra,chat-thought,8,0,put both moka pots on the stove,0,environment_ended,252.85,1000,20,114443,103029,12327,0.83352,
+LIBERO-PRO,gpt-6-astra,chat-thought,9,0,put the yellow and white mug in the microwave and close it,0,environment_ended,205.26,1000,18,99987,89898,9798,0.68069,
+LIBERO-PRO,opus-5.5,chat,0,0,put both the alphabet soup and the tomato sauce in the basket,0,environment_ended,163.67,1000,13,98972,77221,9828,0.31144,
+LIBERO-PRO,opus-5.5,chat,1,0,put both the cream cheese box and the butter in the basket,1,environment_ended,59.9,329,7,30491,19818,3633,0.12498,
+LIBERO-PRO,opus-5.5,chat,2,0,turn on the stove and put the moka pot on it,1,environment_ended,203.6,462,12,65325,50842,15910,0.39477,
+LIBERO-PRO,opus-5.5,chat,3,0,put the black bowl in the bottom drawer of the cabinet and close it,0,model_finished,602.59,927,15,131373,105228,53365,1.20747,
+LIBERO-PRO,opus-5.5,chat,4,0,put the white mug on the left plate and put the yellow and white mug on the right plate,1,environment_ended,105.6,256,9,40985,29339,8288,0.22462,
+LIBERO-PRO,opus-5.5,chat,5,0,pick up the book and place it in the back compartment of the caddy,1,environment_ended,67.2,188,5,14350,7695,5298,0.1379,
+LIBERO-PRO,opus-5.5,chat,6,0,put the white mug on the plate and put the chocolate pudding to the right of the plate,1,environment_ended,72.91,283,7,24961,15888,5070,0.14625,
+LIBERO-PRO,opus-5.5,chat,7,0,put both the alphabet soup and the cream cheese box in the basket,1,environment_ended,131.32,732,13,76850,60412,7741,0.24196,
+LIBERO-PRO,opus-5.5,chat,8,0,put both moka pots on the stove,0,environment_ended,525.51,1000,17,120141,99880,44558,1.00404,
+LIBERO-PRO,opus-5.5,chat,9,0,put the yellow and white mug in the microwave and close it,0,time_limit,993.39,60,3,5700,0,94964,1.92616,
+LIBERO-PRO,opus-5.5,claude-code,0,0,put both the alphabet soup and the tomato sauce in the basket,1,environment_ended,329.89,874,24,816433,763440,417,0.92802,
+LIBERO-PRO,opus-5.5,claude-code,1,0,put both the cream cheese box and the butter in the basket,1,environment_ended,53.98,333,9,176588,153862,231,0.19808,
+LIBERO-PRO,opus-5.5,claude-code,2,0,turn on the stove and put the moka pot on it,1,environment_ended,226.89,555,34,971045,929846,596,0.68792,
+LIBERO-PRO,opus-5.5,claude-code,3,0,put the black bowl in the bottom drawer of the cabinet and close it,0,environment_ended,638.15,1000,33,1364622,1287600,256,1.75238,
+LIBERO-PRO,opus-5.5,claude-code,4,0,put the white mug on the left plate and put the yellow and white mug on the right plate,1,environment_ended,95.83,261,14,324435,306084,242,0.28844,
+LIBERO-PRO,opus-5.5,claude-code,5,0,pick up the book and place it in the back compartment of the caddy,1,environment_ended,78.54,178,10,216933,201671,81,0.23762,
+LIBERO-PRO,opus-5.5,claude-code,6,0,put the white mug on the plate and put the chocolate pudding to the right of the plate,1,environment_ended,100.22,301,17,389766,371446,383,0.30094,
+LIBERO-PRO,opus-5.5,claude-code,7,0,put both the alphabet soup and the cream cheese box in the basket,1,environment_ended,78.91,480,14,291868,276709,379,0.21433,
+LIBERO-PRO,opus-5.5,claude-code,8,0,put both moka pots on the stove,1,environment_ended,416.88,866,39,1432866,1384310,320,1.1442,
+LIBERO-PRO,opus-5.5,claude-code,9,0,put the yellow and white mug in the microwave and close it,0,environment_ended,522.18,1000,34,1462085,1394819,329,1.43113,
+LIBERO-PRO,opus-5.5,live,0,0,put both the alphabet soup and the tomato sauce in the basket,1,environment_ended,77.14,516,6,14123,0,5101,0.15851,
+LIBERO-PRO,opus-5.5,live,1,0,put both the cream cheese box and the butter in the basket,1,environment_ended,45.62,311,4,8243,0,2947,0.09191,
+LIBERO-PRO,opus-5.5,live,2,0,turn on the stove and put the moka pot on it,1,environment_ended,266.79,818,10,23436,0,22895,0.55164,
+LIBERO-PRO,opus-5.5,live,3,0,put the black bowl in the bottom drawer of the cabinet and close it,0,time_limit,928.83,947,19,52601,0,89950,2.0094,
+LIBERO-PRO,opus-5.5,live,4,0,put the white mug on the left plate and put the yellow and white mug on the right plate,1,environment_ended,98.15,320,5,10798,0,8477,0.21273,
+LIBERO-PRO,opus-5.5,live,5,0,pick up the book and place it in the back compartment of the caddy,1,environment_ended,64.42,181,2,3252,0,5399,0.12099,
+LIBERO-PRO,opus-5.5,live,6,0,put the white mug on the plate and put the chocolate pudding to the right of the plate,1,environment_ended,56.08,252,3,5574,0,4792,0.11814,
+LIBERO-PRO,opus-5.5,live,7,0,put both the alphabet soup and the cream cheese box in the basket,1,environment_ended,147.88,721,7,16197,0,12300,0.31079,
+LIBERO-PRO,opus-5.5,live,8,0,put both moka pots on the stove,0,model_finished,182.3,592,9,20746,0,15345,0.38988,
+LIBERO-PRO,opus-5.5,live,9,0,put the yellow and white mug in the microwave and close it,0,time_limit,1022.38,80,4,6113,0,98606,1.99657,
+LIBERO-PRO,opus-5.5,sync,0,0,put both the alphabet soup and the tomato sauce in the basket,0,environment_ended,214.47,1000,12,30449,0,15931,0.44042,
+LIBERO-PRO,opus-5.5,sync,1,0,put both the cream cheese box and the butter in the basket,1,environment_ended,50.43,317,4,8244,0,3246,0.0979,
+LIBERO-PRO,opus-5.5,sync,2,0,turn on the stove and put the moka pot on it,1,environment_ended,143.77,543,6,12220,0,10970,0.26828,
+LIBERO-PRO,opus-5.5,sync,3,0,put the black bowl in the bottom drawer of the cabinet and close it,0,time_limit,1052.82,702,8,19917,0,100309,2.08585,
+LIBERO-PRO,opus-5.5,sync,4,0,put the white mug on the left plate and put the yellow and white mug on the right plate,0,model_finished,101.65,348,6,12786,0,7818,0.2075,
+LIBERO-PRO,opus-5.5,sync,5,0,pick up the book and place it in the back compartment of the caddy,1,environment_ended,48.31,178,2,3236,0,3794,0.08882,
+LIBERO-PRO,opus-5.5,sync,6,0,put the white mug on the plate and put the chocolate pudding to the right of the plate,1,environment_ended,62.82,260,4,7561,0,4782,0.12588,
+LIBERO-PRO,opus-5.5,sync,7,0,put both the alphabet soup and the cream cheese box in the basket,1,environment_ended,55.38,385,4,7662,0,3427,0.09919,
+LIBERO-PRO,opus-5.5,sync,8,0,put both moka pots on the stove,1,environment_ended,379.56,680,8,17865,0,33464,0.74074,
+LIBERO-PRO,opus-5.5,sync,9,0,put the yellow and white mug in the microwave and close it,0,time_limit,954.54,492,5,9967,0,90062,1.84111,
+LIBERO-PRO,opus-5.5,chat-thought,0,0,put both the alphabet soup and the tomato sauce in the basket,0,environment_ended,253.43,1000,14,105363,82308,17825,0.47821,
+LIBERO-PRO,opus-5.5,chat-thought,1,0,put both the cream cheese box and the butter in the basket,1,environment_ended,52.54,333,5,16666,8599,2925,0.09698,
+LIBERO-PRO,opus-5.5,chat-thought,2,0,turn on the stove and put the moka pot on it,1,environment_ended,98.83,316,12,57252,44222,6209,0.19216,
+LIBERO-PRO,opus-5.5,chat-thought,3,0,put the black bowl in the bottom drawer of the cabinet and close it,0,time_limit,1043.94,965,19,196747,164126,93483,2.05092,
+LIBERO-PRO,opus-5.5,chat-thought,4,0,put the white mug on the left plate and put the yellow and white mug on the right plate,1,environment_ended,140.26,380,11,57815,42817,10677,0.29069,
+LIBERO-PRO,opus-5.5,chat-thought,5,0,pick up the book and place it in the back compartment of the caddy,1,environment_ended,75.13,287,6,19546,11498,5228,0.14365,
+LIBERO-PRO,opus-5.5,chat-thought,6,0,put the white mug on the plate and put the chocolate pudding to the right of the plate,1,environment_ended,93.32,277,8,30512,20549,6654,0.18279,
+LIBERO-PRO,opus-5.5,chat-thought,7,0,put both the alphabet soup and the cream cheese box in the basket,1,environment_ended,80.46,404,10,45172,33322,4428,0.14899,
+LIBERO-PRO,opus-5.5,chat-thought,8,0,put both moka pots on the stove,0,time_limit,913.17,742,22,184484,159330,79760,1.74201,
+LIBERO-PRO,opus-5.5,chat-thought,9,0,put the yellow and white mug in the microwave and close it,0,time_limit,962.02,92,7,22941,8021,91752,1.90749,
+LIBERO-Plus,gpt-6-astra,chat,118,0,put both moka pots on the stove,1,environment_ended,64.24,358,6,13679,10088,3405,0.21625,
+LIBERO-Plus,gpt-6-astra,chat,1218,0,make sure the black bowl is stored in the bottom drawer of the cabinet and that the drawer is closed,1,environment_ended,73.01,589,9,38103,30873,2963,0.25132,
+LIBERO-Plus,gpt-6-astra,chat,1325,0,place the white cup onto the dish and position the chocolate dessert to the right of the dish,1,environment_ended,68.02,463,8,23756,18872,3087,0.22206,
+LIBERO-Plus,gpt-6-astra,chat,1507,0,put both the alphabet soup and the tomato sauce in the basket,1,environment_ended,220.96,418,6,18098,13297,1782,0.15041,
+LIBERO-Plus,gpt-6-astra,chat,1978,0,put the black bowl in the bottom drawer of the cabinet and close it,0,environment_ended,170.5,1000,13,73502,63421,8165,0.57248,
+LIBERO-Plus,gpt-6-astra,chat,1980,0,put the black bowl in the bottom drawer of the cabinet and close it,0,environment_ended,139.38,1000,12,65570,56000,6112,0.4573,
+LIBERO-Plus,gpt-6-astra,chat,2340,0,put the yellow and white mug in the microwave and close it,0,environment_ended,190.74,1000,15,72821,64138,9720,0.63697,
+LIBERO-Plus,gpt-6-astra,chat,401,0,turn on the stove and put the moka pot on it,1,environment_ended,83.49,372,10,33413,27791,4008,0.28441,
+LIBERO-Plus,gpt-6-astra,chat,600,0,put both the alphabet soup and the cream cheese box in the basket,1,environment_ended,47.15,434,6,15441,11393,1780,0.14087,
+LIBERO-Plus,gpt-6-astra,chat,847,0,put the white mug on the left plate and put the yellow and white mug on the right plate,0,model_finished,41.9,366,6,16215,11933,1668,0.13815,
+LIBERO-Plus,gpt-6-astra,codex,118,0,put both moka pots on the stove,0,environment_ended,192.91,1000,27,599329,566965,10498,1.41551,
+LIBERO-Plus,gpt-6-astra,codex,1218,0,make sure the black bowl is stored in the bottom drawer of the cabinet and that the drawer is closed,1,environment_ended,157.99,1000,19,396462,366266,8191,1.07778,
+LIBERO-Plus,gpt-6-astra,codex,1325,0,place the white cup onto the dish and position the chocolate dessert to the right of the dish,1,environment_ended,58.34,420,12,203832,182984,3115,0.54721,
+LIBERO-Plus,gpt-6-astra,codex,1507,0,put both the alphabet soup and the tomato sauce in the basket,1,environment_ended,302.88,531,35,690929,663027,6508,1.26745,
+LIBERO-Plus,gpt-6-astra,codex,1978,0,put the black bowl in the bottom drawer of the cabinet and close it,0,environment_ended,138.95,1000,21,441415,411769,7243,1.07038,
+LIBERO-Plus,gpt-6-astra,codex,1980,0,put the black bowl in the bottom drawer of the cabinet and close it,0,environment_ended,128.52,1000,21,435560,406811,6367,1.01265,
+LIBERO-Plus,gpt-6-astra,codex,2340,0,put the yellow and white mug in the microwave and close it,1,environment_ended,104.53,883,18,339132,315085,4979,0.80451,
+LIBERO-Plus,gpt-6-astra,codex,401,0,turn on the stove and put the moka pot on it,1,environment_ended,55.22,362,13,216297,196153,2787,0.53694,
+LIBERO-Plus,gpt-6-astra,codex,600,0,put both the alphabet soup and the cream cheese box in the basket,1,environment_ended,54.44,418,11,183659,163615,2963,0.51221,
+LIBERO-Plus,gpt-6-astra,codex,847,0,put the white mug on the left plate and put the yellow and white mug on the right plate,1,environment_ended,54.45,430,11,184670,164500,2897,0.51105,
+LIBERO-Plus,gpt-6-astra,live,118,0,put both moka pots on the stove,0,model_finished,169.74,552,14,21744,0,11865,0.81069,
+LIBERO-Plus,gpt-6-astra,live,1218,0,make sure the black bowl is stored in the bottom drawer of the cabinet and that the drawer is closed,0,environment_ended,198.62,1000,20,37069,0,12371,0.98924,
+LIBERO-Plus,gpt-6-astra,live,1325,0,place the white cup onto the dish and position the chocolate dessert to the right of the dish,1,environment_ended,56.58,315,6,8527,0,3568,0.26367,
+LIBERO-Plus,gpt-6-astra,live,1507,0,put both the alphabet soup and the tomato sauce in the basket,1,environment_ended,239.15,409,6,10772,0,4502,0.33282,
+LIBERO-Plus,gpt-6-astra,live,1978,0,put the black bowl in the bottom drawer of the cabinet and close it,0,environment_ended,234.79,1000,18,32293,0,15068,1.07633,
+LIBERO-Plus,gpt-6-astra,live,1980,0,put the black bowl in the bottom drawer of the cabinet and close it,1,environment_ended,127.69,566,11,20240,0,8303,0.61755,
+LIBERO-Plus,gpt-6-astra,live,2340,0,put the yellow and white mug in the microwave and close it,0,environment_ended,269.15,1000,23,35369,0,18764,1.29189,
+LIBERO-Plus,gpt-6-astra,live,401,0,turn on the stove and put the moka pot on it,1,environment_ended,57.35,323,4,5518,0,3279,0.21913,
+LIBERO-Plus,gpt-6-astra,live,600,0,put both the alphabet soup and the cream cheese box in the basket,1,environment_ended,49.87,351,4,5700,0,2854,0.1997,
+LIBERO-Plus,gpt-6-astra,live,847,0,put the white mug on the left plate and put the yellow and white mug on the right plate,0,model_finished,62.95,376,7,11589,0,3927,0.31224,
+LIBERO-Plus,gpt-6-astra,sync,118,0,put both moka pots on the stove,0,environment_ended,169.28,1000,11,16277,0,8709,0.59822,
+LIBERO-Plus,gpt-6-astra,sync,1218,0,make sure the black bowl is stored in the bottom drawer of the cabinet and that the drawer is closed,0,environment_ended,233.14,1000,12,20754,0,13206,0.86784,
+LIBERO-Plus,gpt-6-astra,sync,1325,0,place the white cup onto the dish and position the chocolate dessert to the right of the dish,1,environment_ended,46.04,257,4,5328,0,2491,0.17783,
+LIBERO-Plus,gpt-6-astra,sync,1507,0,put both the alphabet soup and the tomato sauce in the basket,1,environment_ended,187.91,338,4,6309,0,2783,0.20224,
+LIBERO-Plus,gpt-6-astra,sync,1978,0,put the black bowl in the bottom drawer of the cabinet and close it,0,environment_ended,218.33,1000,13,23686,0,12759,0.87481,
+LIBERO-Plus,gpt-6-astra,sync,1980,0,put the black bowl in the bottom drawer of the cabinet and close it,0,environment_ended,186.6,1000,11,18346,0,9751,0.67101,
+LIBERO-Plus,gpt-6-astra,sync,2340,0,put the yellow and white mug in the microwave and close it,0,environment_ended,179.23,1000,11,16750,0,10157,0.67535,
+LIBERO-Plus,gpt-6-astra,sync,401,0,turn on the stove and put the moka pot on it,1,environment_ended,89.13,446,6,8915,0,5144,0.34635,
+LIBERO-Plus,gpt-6-astra,sync,600,0,put both the alphabet soup and the cream cheese box in the basket,1,environment_ended,49.39,332,4,5428,0,2750,0.19178,
+LIBERO-Plus,gpt-6-astra,sync,847,0,put the white mug on the left plate and put the yellow and white mug on the right plate,1,environment_ended,44.43,235,4,5708,0,2623,0.18823,
+LIBERO-Plus,gpt-6-astra,chat-thought,118,0,put both moka pots on the stove,1,environment_ended,152.83,500,15,66446,57555,8039,0.54841,
+LIBERO-Plus,gpt-6-astra,chat-thought,1218,0,make sure the black bowl is stored in the bottom drawer of the cabinet and that the drawer is closed,1,environment_ended,183.87,928,21,178205,162514,8803,0.75957,
+LIBERO-Plus,gpt-6-astra,chat-thought,1325,0,place the white cup onto the dish and position the chocolate dessert to the right of the dish,1,environment_ended,76.07,402,15,68771,60634,2815,0.28275,
+LIBERO-Plus,gpt-6-astra,chat-thought,1507,0,put both the alphabet soup and the tomato sauce in the basket,1,environment_ended,237.37,379,11,51264,43145,4246,0.33664,
+LIBERO-Plus,gpt-6-astra,chat-thought,1978,0,put the black bowl in the bottom drawer of the cabinet and close it,0,environment_ended,205.7,1000,17,119804,106830,10041,0.73862,
+LIBERO-Plus,gpt-6-astra,chat-thought,1980,0,put the black bowl in the bottom drawer of the cabinet and close it,1,environment_ended,171.95,736,18,132949,119350,8456,0.67814,
+LIBERO-Plus,gpt-6-astra,chat-thought,2340,0,put the yellow and white mug in the microwave and close it,0,environment_ended,337.38,1000,23,158058,145231,19284,1.2377,
+LIBERO-Plus,gpt-6-astra,chat-thought,401,0,turn on the stove and put the moka pot on it,1,environment_ended,84.03,326,13,52307,44245,4188,0.33426,
+LIBERO-Plus,gpt-6-astra,chat-thought,600,0,put both the alphabet soup and the cream cheese box in the basket,1,environment_ended,80.43,516,13,56512,48895,3269,0.28852,
+LIBERO-Plus,gpt-6-astra,chat-thought,847,0,put the white mug on the left plate and put the yellow and white mug on the right plate,1,environment_ended,77.75,344,16,84534,75040,3045,0.32223,
+LIBERO-Plus,opus-5.5,chat,118,0,put both moka pots on the stove,0,model_finished,178.09,418,13,75330,59880,13345,0.34968,
+LIBERO-Plus,opus-5.5,chat,1218,0,make sure the black bowl is stored in the bottom drawer of the cabinet and that the drawer is closed,0,time_limit,1032.24,974,19,208653,174054,92892,2.05093,
+LIBERO-Plus,opus-5.5,chat,1325,0,place the white cup onto the dish and position the chocolate dessert to the right of the dish,1,environment_ended,77.71,241,5,14299,7866,6066,0.15242,
+LIBERO-Plus,opus-5.5,chat,1507,0,put both the alphabet soup and the tomato sauce in the basket,1,environment_ended,344.15,513,8,40112,26580,9719,0.26163,
+LIBERO-Plus,opus-5.5,chat,1978,0,put the black bowl in the bottom drawer of the cabinet and close it,0,time_limit,922.64,568,13,99287,58835,85062,1.90531,
+LIBERO-Plus,opus-5.5,chat,1980,0,put the black bowl in the bottom drawer of the cabinet and close it,0,time_limit,992.02,983,13,102121,78343,90638,1.93735,
+LIBERO-Plus,opus-5.5,chat,2340,0,put the yellow and white mug in the microwave and close it,1,environment_ended,702.04,351,8,32967,22138,64792,1.35013,
+LIBERO-Plus,opus-5.5,chat,401,0,turn on the stove and put the moka pot on it,1,environment_ended,146.09,306,11,53336,40636,11284,0.2918,
+LIBERO-Plus,opus-5.5,chat,600,0,put both the alphabet soup and the cream cheese box in the basket,1,environment_ended,50.46,337,5,15263,9128,3014,0.09003,
+LIBERO-Plus,opus-5.5,chat,847,0,put the white mug on the left plate and put the yellow and white mug on the right plate,1,environment_ended,82.33,255,5,15565,8323,6163,0.15822,
+LIBERO-Plus,opus-5.5,claude-code,118,0,put both moka pots on the stove,1,environment_ended,225.59,459,20,571142,542072,415,0.5997,
+LIBERO-Plus,opus-5.5,claude-code,1218,0,make sure the black bowl is stored in the bottom drawer of the cabinet and that the drawer is closed,0,environment_ended,627.62,1000,36,1595091,1521564,255,1.72016,
+LIBERO-Plus,opus-5.5,claude-code,1325,0,place the white cup onto the dish and position the chocolate dessert to the right of the dish,1,environment_ended,108.3,239,15,330584,312393,435,0.3085,
+LIBERO-Plus,opus-5.5,claude-code,1507,0,put both the alphabet soup and the tomato sauce in the basket,1,environment_ended,239.59,382,11,231536,205486,235,0.27695,
+LIBERO-Plus,opus-5.5,claude-code,1978,0,put the black bowl in the bottom drawer of the cabinet and close it,0,environment_ended,661.92,1000,44,1999373,1908467,326,1.94132,
+LIBERO-Plus,opus-5.5,claude-code,1980,0,put the black bowl in the bottom drawer of the cabinet and close it,0,environment_ended,672.12,1000,40,1839941,1760939,320,1.8645,
+LIBERO-Plus,opus-5.5,claude-code,2340,0,put the yellow and white mug in the microwave and close it,0,environment_ended,599.26,1000,26,1297479,1232530,206,1.58744,
+LIBERO-Plus,opus-5.5,claude-code,401,0,turn on the stove and put the moka pot on it,1,environment_ended,190.28,567,29,777102,748575,565,0.53791,
+LIBERO-Plus,opus-5.5,claude-code,600,0,put both the alphabet soup and the cream cheese box in the basket,1,environment_ended,61.21,336,12,239950,226688,341,0.17384,
+LIBERO-Plus,opus-5.5,claude-code,847,0,put the white mug on the left plate and put the yellow and white mug on the right plate,1,environment_ended,87.7,241,13,291184,274175,269,0.26595,
+LIBERO-Plus,opus-5.5,live,118,0,put both moka pots on the stove,0,model_finished,312.73,496,10,22745,0,28014,0.65126,
+LIBERO-Plus,opus-5.5,live,1218,0,make sure the black bowl is stored in the bottom drawer of the cabinet and that the drawer is closed,0,environment_ended,843.62,1000,15,41054,0,80659,1.7774,
+LIBERO-Plus,opus-5.5,live,1325,0,place the white cup onto the dish and position the chocolate dessert to the right of the dish,1,environment_ended,105.0,265,4,8054,0,9287,0.21796,
+LIBERO-Plus,opus-5.5,live,1507,0,put both the alphabet soup and the tomato sauce in the basket,1,environment_ended,178.47,331,5,11411,0,3589,0.11742,
+LIBERO-Plus,opus-5.5,live,1978,0,put the black bowl in the bottom drawer of the cabinet and close it,0,time_limit,1080.05,704,13,31060,0,80833,1.7409,
+LIBERO-Plus,opus-5.5,live,1980,0,put the black bowl in the bottom drawer of the cabinet and close it,0,time_limit,904.35,852,17,40962,0,87137,1.90659,
+LIBERO-Plus,opus-5.5,live,2340,0,put the yellow and white mug in the microwave and close it,1,environment_ended,422.0,306,5,10664,0,39392,0.8305,
+LIBERO-Plus,opus-5.5,live,401,0,turn on the stove and put the moka pot on it,0,environment_ended,350.17,1000,12,29377,0,31296,0.74343,
+LIBERO-Plus,opus-5.5,live,600,0,put both the alphabet soup and the cream cheese box in the basket,1,environment_ended,60.96,321,4,7814,0,4331,0.11788,
+LIBERO-Plus,opus-5.5,live,847,0,put the white mug on the left plate and put the yellow and white mug on the right plate,1,environment_ended,59.43,226,4,8074,0,4854,0.12938,
+LIBERO-Plus,opus-5.5,sync,118,0,put both moka pots on the stove,0,model_finished,139.34,397,6,12236,0,10800,0.26494,
+LIBERO-Plus,opus-5.5,sync,1218,0,make sure the black bowl is stored in the bottom drawer of the cabinet and that the drawer is closed,0,time_limit,1006.91,629,8,19759,0,96394,2.00692,
+LIBERO-Plus,opus-5.5,sync,1325,0,place the white cup onto the dish and position the chocolate dessert to the right of the dish,1,environment_ended,66.65,206,3,5238,0,5482,0.13059,
+LIBERO-Plus,opus-5.5,sync,1507,0,put both the alphabet soup and the tomato sauce in the basket,1,environment_ended,192.32,343,4,8216,0,3205,0.09696,
+LIBERO-Plus,opus-5.5,sync,1978,0,put the black bowl in the bottom drawer of the cabinet and close it,0,time_limit,984.0,587,7,16315,0,93289,1.93104,
+LIBERO-Plus,opus-5.5,sync,1980,0,put the black bowl in the bottom drawer of the cabinet and close it,0,environment_ended,870.72,1000,11,27482,0,80616,1.72225,
+LIBERO-Plus,opus-5.5,sync,2340,0,put the yellow and white mug in the microwave and close it,0,time_limit,960.08,500,7,15308,0,90584,1.87291,
+LIBERO-Plus,opus-5.5,sync,401,0,turn on the stove and put the moka pot on it,0,environment_ended,353.64,1000,9,19665,0,28807,0.6548,
+LIBERO-Plus,opus-5.5,sync,600,0,put both the alphabet soup and the cream cheese box in the basket,1,environment_ended,58.09,326,4,7581,0,4067,0.11166,
+LIBERO-Plus,opus-5.5,sync,847,0,put the white mug on the left plate and put the yellow and white mug on the right plate,1,environment_ended,109.1,373,6,12720,0,8252,0.21592,
+LIBERO-Plus,opus-5.5,chat-thought,118,0,put both moka pots on the stove,0,model_finished,123.72,406,10,44519,33161,8872,0.2359,
+LIBERO-Plus,opus-5.5,chat-thought,1218,0,make sure the black bowl is stored in the bottom drawer of the cabinet and that the drawer is closed,0,time_limit,1060.6,697,15,127457,87457,99116,2.18817,
+LIBERO-Plus,opus-5.5,chat-thought,1325,0,place the white cup onto the dish and position the chocolate dessert to the right of the dish,1,environment_ended,179.8,369,12,64111,48978,14079,0.36073,
+LIBERO-Plus,opus-5.5,chat-thought,1507,0,put both the alphabet soup and the tomato sauce in the basket,1,environment_ended,297.29,448,12,74902,55981,7161,0.24045,
+LIBERO-Plus,opus-5.5,chat-thought,1978,0,put the black bowl in the bottom drawer of the cabinet and close it,1,environment_ended,532.22,890,15,123760,97752,45326,1.0446,
+LIBERO-Plus,opus-5.5,chat-thought,1980,0,put the black bowl in the bottom drawer of the cabinet and close it,0,time_limit,1031.87,948,16,143631,115234,93646,2.02568,
+LIBERO-Plus,opus-5.5,chat-thought,2340,0,put the yellow and white mug in the microwave and close it,0,environment_ended,774.01,1000,16,109012,88367,65835,1.42903,
+LIBERO-Plus,opus-5.5,chat-thought,401,0,turn on the stove and put the moka pot on it,1,environment_ended,213.81,392,14,76725,61053,16415,0.41186,
+LIBERO-Plus,opus-5.5,chat-thought,600,0,put both the alphabet soup and the cream cheese box in the basket,1,environment_ended,57.13,344,7,24172,16102,3014,0.10001,
+LIBERO-Plus,opus-5.5,chat-thought,847,0,put the white mug on the left plate and put the yellow and white mug on the right plate,0,model_finished,100.22,277,9,40309,28784,7384,0.20582,
+LIBERO-MAX,gpt-6-astra,chat,1133,0,place both the liquid dish featuring letters and the red pasta topping into the woven storage container,1,environment_ended,42.03,341,5,12294,7386,1706,0.14177,distractor_burst@13
+LIBERO-MAX,gpt-6-astra,chat,1434,0,place both italian style coffee makers on the cooking appliance,0,environment_ended,172.93,1000,13,53836,46438,8518,0.54632,target_relocation@322
+LIBERO-MAX,gpt-6-astra,chat,1788,0,put the white mug on the plate and put the chocolate pudding to the right of the plate,1,environment_ended,82.41,583,10,34789,28839,3617,0.26919,receptacle_relocation@45
+LIBERO-MAX,gpt-6-astra,chat,235,0,put the white mug on the left plate and put the yellow and white mug on the right plate,1,environment_ended,40.11,301,6,15637,11510,1816,0.14358,target_relocation@16
+LIBERO-MAX,gpt-6-astra,chat,302,0,put both the alphabet soup and the tomato sauce in the basket,1,environment_ended,49.11,413,5,12703,7617,2012,0.15908,distractor_burst@15
+LIBERO-MAX,gpt-6-astra,chat,594,0,put both the alphabet soup and the cream cheese box in the basket,1,environment_ended,43.49,406,5,11678,8077,1737,0.13094,receptacle_relocation@10
+LIBERO-MAX,gpt-6-astra,chat,671,0,put the yellow and white mug in the microwave and close it,0,environment_ended,189.6,1000,15,69569,60303,9334,0.61966,obstacle_insertion@40
+LIBERO-MAX,gpt-6-astra,chat,876,0,pick up the book and place it in the back compartment of the caddy,1,environment_ended,29.73,198,3,4911,2682,1569,0.10342,obstacle_insertion@27
+LIBERO-MAX,gpt-6-astra,chat,88,0,put the yellow and white mug in the microwave and close it,1,environment_ended,131.07,812,8,24196,18133,6601,0.40881,obstacle_insertion@44
+LIBERO-MAX,gpt-6-astra,chat,955,0,put the white mug on the plate and put the chocolate pudding to the right of the plate,1,environment_ended,68.92,402,10,33816,28075,3078,0.23938,target_relocation@18
+LIBERO-MAX,gpt-6-astra,codex,1133,0,place both the liquid dish featuring letters and the red pasta topping into the woven storage container,1,environment_ended,51.44,370,9,149021,129232,2773,0.46577,distractor_burst@13
+LIBERO-MAX,gpt-6-astra,codex,1434,0,place both italian style coffee makers on the cooking appliance,1,environment_ended,76.75,514,13,224271,202656,4287,0.63316,target_relocation@335
+LIBERO-MAX,gpt-6-astra,codex,1788,0,put the white mug on the plate and put the chocolate pudding to the right of the plate,1,environment_ended,99.64,723,17,315553,291021,5195,0.79609,receptacle_relocation@45
+LIBERO-MAX,gpt-6-astra,codex,235,0,put the white mug on the left plate and put the yellow and white mug on the right plate,1,environment_ended,49.42,319,12,206171,185622,2850,0.53361,target_relocation@45
+LIBERO-MAX,gpt-6-astra,codex,302,0,put both the alphabet soup and the tomato sauce in the basket,1,environment_ended,49.61,408,11,187302,167080,2532,0.4959,distractor_burst@17
+LIBERO-MAX,gpt-6-astra,codex,594,0,put both the alphabet soup and the cream cheese box in the basket,1,environment_ended,43.25,320,10,164442,145434,2587,0.46486,receptacle_relocation@11
+LIBERO-MAX,gpt-6-astra,codex,671,0,put the yellow and white mug in the microwave and close it,0,environment_ended,152.48,1000,24,501332,472294,8202,1.17277,obstacle_insertion@36
+LIBERO-MAX,gpt-6-astra,codex,876,0,pick up the book and place it in the back compartment of the caddy,1,environment_ended,32.61,172,8,126241,108495,1966,0.38426,obstacle_insertion@27
+LIBERO-MAX,gpt-6-astra,codex,88,0,put the yellow and white mug in the microwave and close it,0,environment_ended,140.14,1000,18,356875,330726,6902,0.93732,obstacle_insertion@26
+LIBERO-MAX,gpt-6-astra,codex,955,0,put the white mug on the plate and put the chocolate pudding to the right of the plate,1,environment_ended,62.04,428,12,205736,184678,3681,0.57931,target_relocation@44
+LIBERO-MAX,gpt-6-astra,live,1133,0,place both the liquid dish featuring letters and the red pasta topping into the woven storage container,1,environment_ended,48.76,346,4,6110,0,2846,0.2034,distractor_burst@13
+LIBERO-MAX,gpt-6-astra,live,1434,0,place both italian style coffee makers on the cooking appliance,0,environment_ended,207.5,1000,19,29949,0,12915,0.94524,target_relocation@336
+LIBERO-MAX,gpt-6-astra,live,1788,0,put the white mug on the plate and put the chocolate pudding to the right of the plate,1,environment_ended,87.25,443,7,11290,0,5624,0.3941,receptacle_relocation@46
+LIBERO-MAX,gpt-6-astra,live,235,0,put the white mug on the left plate and put the yellow and white mug on the right plate,1,environment_ended,62.17,466,6,10012,0,3592,0.27972,target_relocation@45
+LIBERO-MAX,gpt-6-astra,live,302,0,put both the alphabet soup and the tomato sauce in the basket,1,environment_ended,65.07,388,5,7901,0,3655,0.26176,distractor_burst@15
+LIBERO-MAX,gpt-6-astra,live,594,0,put both the alphabet soup and the cream cheese box in the basket,1,environment_ended,47.43,341,4,5833,0,2689,0.19278,receptacle_relocation@11
+LIBERO-MAX,gpt-6-astra,live,671,0,put the yellow and white mug in the microwave and close it,0,environment_ended,249.35,1000,16,25701,0,15712,1.04261,obstacle_insertion@40
+LIBERO-MAX,gpt-6-astra,live,876,0,pick up the book and place it in the back compartment of the caddy,1,environment_ended,55.78,296,4,5813,0,3538,0.23503,obstacle_insertion@27
+LIBERO-MAX,gpt-6-astra,live,88,0,put the yellow and white mug in the microwave and close it,1,environment_ended,155.13,601,13,20294,0,10762,0.74104,obstacle_insertion@41
+LIBERO-MAX,gpt-6-astra,live,955,0,put the white mug on the plate and put the chocolate pudding to the right of the plate,1,environment_ended,50.9,337,6,8758,0,3030,0.23908,target_relocation@45
+LIBERO-MAX,gpt-6-astra,sync,1133,0,place both the liquid dish featuring letters and the red pasta topping into the woven storage container,1,environment_ended,77.02,400,5,8168,0,4320,0.29768,distractor_burst@12
+LIBERO-MAX,gpt-6-astra,sync,1434,0,place both italian style coffee makers on the cooking appliance,1,environment_ended,124.57,649,8,11727,0,7001,0.46732,target_relocation@337
+LIBERO-MAX,gpt-6-astra,sync,1788,0,put the white mug on the plate and put the chocolate pudding to the right of the plate,1,environment_ended,38.56,240,3,3703,0,2103,0.14218,receptacle_relocation@17
+LIBERO-MAX,gpt-6-astra,sync,235,0,put the white mug on the left plate and put the yellow and white mug on the right plate,1,environment_ended,72.35,437,6,9135,0,3911,0.2869,target_relocation@44
+LIBERO-MAX,gpt-6-astra,sync,302,0,put both the alphabet soup and the tomato sauce in the basket,1,environment_ended,69.46,427,5,8174,0,3975,0.28049,distractor_burst@15
+LIBERO-MAX,gpt-6-astra,sync,594,0,put both the alphabet soup and the cream cheese box in the basket,0,environment_ended,196.27,1000,12,19754,0,10719,0.73349,receptacle_relocation@230
+LIBERO-MAX,gpt-6-astra,sync,671,0,put the yellow and white mug in the microwave and close it,0,environment_ended,199.24,1000,12,19716,0,11670,0.78066,obstacle_insertion@39
+LIBERO-MAX,gpt-6-astra,sync,876,0,pick up the book and place it in the back compartment of the caddy,1,environment_ended,47.09,195,3,3657,0,3024,0.18777,obstacle_insertion@27
+LIBERO-MAX,gpt-6-astra,sync,88,0,put the yellow and white mug in the microwave and close it,0,environment_ended,199.2,1000,10,14552,0,10840,0.68752,obstacle_insertion@42
+LIBERO-MAX,gpt-6-astra,sync,955,0,put the white mug on the plate and put the chocolate pudding to the right of the plate,1,environment_ended,67.24,336,5,6840,0,3927,0.26475,target_relocation@45
+LIBERO-MAX,gpt-6-astra,chat-thought,1133,0,place both the liquid dish featuring letters and the red pasta topping into the woven storage container,1,environment_ended,77.89,368,11,49200,40236,3451,0.30243,distractor_burst@13
+LIBERO-MAX,gpt-6-astra,chat-thought,1434,0,place both italian style coffee makers on the cooking appliance,1,environment_ended,209.6,525,21,123858,112020,11207,0.79075,target_relocation@282
+LIBERO-MAX,gpt-6-astra,chat-thought,1788,0,put the white mug on the plate and put the chocolate pudding to the right of the plate,1,environment_ended,114.3,426,17,87616,78370,5569,0.44928,receptacle_relocation@43
+LIBERO-MAX,gpt-6-astra,chat-thought,235,0,put the white mug on the left plate and put the yellow and white mug on the right plate,1,environment_ended,81.45,299,16,85083,75539,3576,0.34978,target_relocation@45
+LIBERO-MAX,gpt-6-astra,chat-thought,302,0,put both the alphabet soup and the tomato sauce in the basket,1,environment_ended,119.64,473,18,121530,107986,5016,0.49423,distractor_burst@17
+LIBERO-MAX,gpt-6-astra,chat-thought,594,0,put both the alphabet soup and the cream cheese box in the basket,1,environment_ended,180.04,919,22,152529,139672,7459,0.64119,receptacle_relocation@336
+LIBERO-MAX,gpt-6-astra,chat-thought,671,0,put the yellow and white mug in the microwave and close it,0,environment_ended,225.71,1000,16,78433,68604,11626,0.74819,obstacle_insertion@48
+LIBERO-MAX,gpt-6-astra,chat-thought,876,0,pick up the book and place it in the back compartment of the caddy,1,environment_ended,41.01,174,6,13877,9210,2057,0.15873,obstacle_insertion@27
+LIBERO-MAX,gpt-6-astra,chat-thought,88,0,put the yellow and white mug in the microwave and close it,0,environment_ended,439.99,1000,29,236709,220162,24489,1.61008,obstacle_insertion@45
+LIBERO-MAX,gpt-6-astra,chat-thought,955,0,put the white mug on the plate and put the chocolate pudding to the right of the plate,1,environment_ended,91.14,396,17,87264,78035,3529,0.34677,target_relocation@45
+LIBERO-MAX,opus-5.5,chat,1133,0,place both the liquid dish featuring letters and the red pasta topping into the woven storage container,1,environment_ended,125.43,429,9,44085,30038,9096,0.25197,distractor_burst@12
+LIBERO-MAX,opus-5.5,chat,1434,0,place both italian style coffee makers on the cooking appliance,1,environment_ended,220.03,488,11,56766,42693,17930,0.43205,target_relocation@302
+LIBERO-MAX,opus-5.5,chat,1788,0,put the white mug on the plate and put the chocolate pudding to the right of the plate,1,environment_ended,429.94,627,12,70009,54579,37274,0.82723,receptacle_relocation@46
+LIBERO-MAX,opus-5.5,chat,235,0,put the white mug on the left plate and put the yellow and white mug on the right plate,1,environment_ended,168.98,314,11,59237,44002,13605,0.35068,target_relocation@28
+LIBERO-MAX,opus-5.5,chat,302,0,put both the alphabet soup and the tomato sauce in the basket,1,environment_ended,113.94,427,7,26786,16496,8055,0.21155,distractor_burst@237
+LIBERO-MAX,opus-5.5,chat,594,0,put both the alphabet soup and the cream cheese box in the basket,1,environment_ended,157.68,469,9,42282,30818,11998,0.29852,receptacle_relocation@213
+LIBERO-MAX,opus-5.5,chat,671,0,put the yellow and white mug in the microwave and close it,0,environment_ended,872.58,1000,16,120314,98522,76674,1.65362,obstacle_insertion@35
+LIBERO-MAX,opus-5.5,chat,876,0,pick up the book and place it in the back compartment of the caddy,1,environment_ended,66.81,200,4,10138,4717,5404,0.13389,obstacle_insertion@21
+LIBERO-MAX,opus-5.5,chat,88,0,put the yellow and white mug in the microwave and close it,1,environment_ended,563.39,439,8,33100,22271,50815,1.07068,obstacle_insertion@37
+LIBERO-MAX,opus-5.5,chat,955,0,put the white mug on the plate and put the chocolate pudding to the right of the plate,1,environment_ended,195.88,488,14,89903,71508,15412,0.40713,target_relocation@46
+LIBERO-MAX,opus-5.5,claude-code,1133,0,place both the liquid dish featuring letters and the red pasta topping into the woven storage container,1,environment_ended,56.89,325,9,176016,163511,285,0.15687,distractor_burst@12
+LIBERO-MAX,opus-5.5,claude-code,1434,0,place both italian style coffee makers on the cooking appliance,1,environment_ended,341.08,411,32,1196170,1153546,647,0.99221,target_relocation@247
+LIBERO-MAX,opus-5.5,claude-code,1788,0,put the white mug on the plate and put the chocolate pudding to the right of the plate,1,environment_ended,102.18,230,13,285335,266845,418,0.30281,receptacle_relocation@162
+LIBERO-MAX,opus-5.5,claude-code,235,0,put the white mug on the left plate and put the yellow and white mug on the right plate,1,environment_ended,130.19,298,19,477547,455729,374,0.38332,target_relocation@28
+LIBERO-MAX,opus-5.5,claude-code,302,0,put both the alphabet soup and the tomato sauce in the basket,0,environment_ended,200.28,1000,21,561347,534867,178,0.48845,distractor_burst@464
+LIBERO-MAX,opus-5.5,claude-code,594,0,put both the alphabet soup and the cream cheese box in the basket,0,environment_ended,332.85,1000,27,839922,799315,184,0.87364,receptacle_relocation@212
+LIBERO-MAX,opus-5.5,claude-code,671,0,put the yellow and white mug in the microwave and close it,0,environment_ended,653.64,1000,29,1447932,1378503,210,1.71707,obstacle_insertion@312
+LIBERO-MAX,opus-5.5,claude-code,876,0,pick up the book and place it in the back compartment of the caddy,1,environment_ended,83.03,174,9,193993,178478,346,0.24923,obstacle_insertion@21
+LIBERO-MAX,opus-5.5,claude-code,88,0,put the yellow and white mug in the microwave and close it,1,environment_ended,505.41,568,28,1300580,1242037,699,1.40761,obstacle_insertion@78
+LIBERO-MAX,opus-5.5,claude-code,955,0,put the white mug on the plate and put the chocolate pudding to the right of the plate,1,environment_ended,194.67,398,26,751986,721932,481,0.58284,target_relocation@47
+LIBERO-MAX,opus-5.5,live,1133,0,place both the liquid dish featuring letters and the red pasta topping into the woven storage container,1,environment_ended,158.21,382,6,14234,0,13986,0.33666,distractor_burst@12
+LIBERO-MAX,opus-5.5,live,1434,0,place both italian style coffee makers on the cooking appliance,0,model_finished,235.41,565,8,18704,0,20278,0.48038,target_relocation@283
+LIBERO-MAX,opus-5.5,live,1788,0,put the white mug on the plate and put the chocolate pudding to the right of the plate,1,environment_ended,148.42,469,6,13120,0,12622,0.30492,receptacle_relocation@46
+LIBERO-MAX,opus-5.5,live,235,0,put the white mug on the left plate and put the yellow and white mug on the right plate,0,model_finished,120.46,420,8,18897,0,9975,0.27509,target_relocation@46
+LIBERO-MAX,opus-5.5,live,302,0,put both the alphabet soup and the tomato sauce in the basket,1,environment_ended,114.89,572,7,16983,0,8531,0.23855,distractor_burst@221
+LIBERO-MAX,opus-5.5,live,594,0,put both the alphabet soup and the cream cheese box in the basket,1,environment_ended,328.5,763,9,21482,0,28670,0.65933,receptacle_relocation@210
+LIBERO-MAX,opus-5.5,live,671,0,put the yellow and white mug in the microwave and close it,1,environment_ended,414.14,468,7,16024,0,38492,0.83394,obstacle_insertion@36
+LIBERO-MAX,opus-5.5,live,876,0,pick up the book and place it in the back compartment of the caddy,1,environment_ended,175.92,390,6,12978,0,15864,0.36919,obstacle_insertion@23
+LIBERO-MAX,opus-5.5,live,88,0,put the yellow and white mug in the microwave and close it,0,time_limit,1080.03,453,7,15726,0,81341,1.68972,obstacle_insertion@24
+LIBERO-MAX,opus-5.5,live,955,0,put the white mug on the plate and put the chocolate pudding to the right of the plate,1,environment_ended,144.2,508,7,15938,0,11996,0.30367,target_relocation@46
+LIBERO-MAX,opus-5.5,sync,1133,0,place both the liquid dish featuring letters and the red pasta topping into the woven storage container,1,environment_ended,56.51,306,4,7964,0,3997,0.1118,distractor_burst@12
+LIBERO-MAX,opus-5.5,sync,1434,0,place both italian style coffee makers on the cooking appliance,1,environment_ended,175.5,473,6,12635,0,14394,0.33842,target_relocation@290
+LIBERO-MAX,opus-5.5,sync,1788,0,put the white mug on the plate and put the chocolate pudding to the right of the plate,1,environment_ended,69.13,266,4,7531,0,5632,0.14276,receptacle_relocation@46
+LIBERO-MAX,opus-5.5,sync,235,0,put the white mug on the left plate and put the yellow and white mug on the right plate,1,environment_ended,90.67,376,5,10367,0,6972,0.18091,target_relocation@16
+LIBERO-MAX,opus-5.5,sync,302,0,put both the alphabet soup and the tomato sauce in the basket,1,environment_ended,52.87,329,4,7944,0,3286,0.0975,distractor_burst@15
+LIBERO-MAX,opus-5.5,sync,594,0,put both the alphabet soup and the cream cheese box in the basket,1,environment_ended,466.13,819,10,22997,0,41383,0.91965,receptacle_relocation@312
+LIBERO-MAX,opus-5.5,sync,671,0,put the yellow and white mug in the microwave and close it,1,environment_ended,499.37,553,6,12737,0,45568,0.96231,obstacle_insertion@34
+LIBERO-MAX,opus-5.5,sync,876,0,pick up the book and place it in the back compartment of the caddy,1,environment_ended,97.89,254,4,7619,0,8268,0.19584,obstacle_insertion@21
+LIBERO-MAX,opus-5.5,sync,88,0,put the yellow and white mug in the microwave and close it,0,time_limit,1105.84,727,10,22180,0,103115,2.15102,obstacle_insertion@38
+LIBERO-MAX,opus-5.5,sync,955,0,put the white mug on the plate and put the chocolate pudding to the right of the plate,1,environment_ended,134.14,419,6,12942,0,11030,0.27237,target_relocation@26
+LIBERO-MAX,opus-5.5,chat-thought,1133,0,place both the liquid dish featuring letters and the red pasta topping into the woven storage container,1,environment_ended,267.98,727,13,86213,66214,21002,0.52422,distractor_burst@12
+LIBERO-MAX,opus-5.5,chat-thought,1434,0,place both italian style coffee makers on the cooking appliance,0,time_limit,921.16,656,18,130667,108696,82875,1.78016,
+LIBERO-MAX,opus-5.5,chat-thought,1788,0,put the white mug on the plate and put the chocolate pudding to the right of the plate,0,model_finished,246.58,434,12,66683,50925,20375,0.49016,receptacle_relocation@46
+LIBERO-MAX,opus-5.5,chat-thought,235,0,put the white mug on the left plate and put the yellow and white mug on the right plate,1,environment_ended,145.38,312,14,88269,70255,10821,0.3124,target_relocation@46
+LIBERO-MAX,opus-5.5,chat-thought,302,0,put both the alphabet soup and the tomato sauce in the basket,1,environment_ended,107.67,390,10,50784,35647,6938,0.21468,distractor_burst@15
+LIBERO-MAX,opus-5.5,chat-thought,594,0,put both the alphabet soup and the cream cheese box in the basket,1,environment_ended,138.76,676,14,84953,67808,8450,0.26062,receptacle_relocation@218
+LIBERO-MAX,opus-5.5,chat-thought,671,0,put the yellow and white mug in the microwave and close it,1,environment_ended,442.14,694,13,74217,57557,37672,0.84137,obstacle_insertion@35
+LIBERO-MAX,opus-5.5,chat-thought,876,0,pick up the book and place it in the back compartment of the caddy,1,environment_ended,69.53,178,5,13921,7458,5373,0.13846,obstacle_insertion@21
+LIBERO-MAX,opus-5.5,chat-thought,88,0,put the yellow and white mug in the microwave and close it,1,environment_ended,464.32,439,9,39351,27419,41229,0.88497,obstacle_insertion@39
+LIBERO-MAX,opus-5.5,chat-thought,955,0,put the white mug on the plate and put the chocolate pudding to the right of the plate,1,environment_ended,261.02,484,18,130614,108393,19954,0.5224,target_relocation@46

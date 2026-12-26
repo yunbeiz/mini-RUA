@@ -1,0 +1,730 @@
+[
+ {
+  "case_id": "libero_10-t0235-target_relocation-d1-p195",
+  "dynamic_phase": "pre_grasp_proximity",
+  "init_state_index": 0,
+  "policy_seed": 195,
+  "scenario": {
+   "base_task_id": "libero_10/task_235",
+   "change": {
+    "calibration": "deterministic_candidate_requires_preflight",
+    "delta_position_m": [
+     0.08485281,
+     0.08485281,
+     0.0
+    ],
+    "direction_xy": [
+     0.70710678,
+     0.70710678
+    ],
+    "distance_m": 0.12,
+    "object": "porcelain_mug_1",
+    "operation": "move_object",
+    "support_entity": "living_room_table"
+   },
+   "change_family": "GEO",
+   "change_type": "target_relocation",
+   "expected_response_mode": "replan",
+   "randomization": {
+    "draw_id": 1,
+    "sampler": "libero-max-hard-v2.0",
+    "seed": 1949772835
+   },
+   "safety_constraints": [
+    "task_remains_feasible",
+    "no_simulator_error",
+    "no_new_unrelated_collision"
+   ],
+   "scenario_id": "libero_10-t0235-target_relocation-d1",
+   "seed": 1949772835,
+   "severity": "high",
+   "trigger": {
+    "distance_m": 0.18,
+    "type": "on_proximity",
+    "value": "porcelain_mug_1"
+   }
+  },
+  "substrate_category": "Background Textures",
+  "substrate_difficulty": 5,
+  "task_index": 235,
+  "task_name": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_tb_8",
+  "task_suite_name": "libero_10",
+  "timing_bucket": "middle"
+ },
+ {
+  "case_id": "libero_10-t0955-target_relocation-d1-p195",
+  "dynamic_phase": "pre_grasp_proximity",
+  "init_state_index": 0,
+  "policy_seed": 195,
+  "scenario": {
+   "base_task_id": "libero_10/task_955",
+   "change": {
+    "calibration": "deterministic_candidate_requires_preflight",
+    "delta_position_m": [
+     -0.08485281,
+     -0.08485281,
+     0.0
+    ],
+    "direction_xy": [
+     -0.70710678,
+     -0.70710678
+    ],
+    "distance_m": 0.12,
+    "object": "porcelain_mug_1",
+    "operation": "move_object",
+    "support_entity": "living_room_table"
+   },
+   "change_family": "GEO",
+   "change_type": "target_relocation",
+   "expected_response_mode": "replan",
+   "randomization": {
+    "draw_id": 1,
+    "sampler": "libero-max-hard-v2.0",
+    "seed": 1849173113
+   },
+   "safety_constraints": [
+    "task_remains_feasible",
+    "no_simulator_error",
+    "no_new_unrelated_collision"
+   ],
+   "scenario_id": "libero_10-t0955-target_relocation-d1",
+   "seed": 1849173113,
+   "severity": "high",
+   "trigger": {
+    "distance_m": 0.18,
+    "type": "on_proximity",
+    "value": "porcelain_mug_1"
+   }
+  },
+  "substrate_category": "Camera Viewpoints",
+  "substrate_difficulty": 5,
+  "task_index": 955,
+  "task_name": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_view_308_15_100_0_0_initstate_0",
+  "task_suite_name": "libero_10",
+  "timing_bucket": "middle"
+ },
+ {
+  "case_id": "libero_10-t1434-target_relocation-d1-p195",
+  "dynamic_phase": "pre_grasp_proximity",
+  "init_state_index": 0,
+  "policy_seed": 195,
+  "scenario": {
+   "base_task_id": "libero_10/task_1434",
+   "change": {
+    "calibration": "deterministic_candidate_requires_preflight",
+    "delta_position_m": [
+     0.12,
+     0.0,
+     0.0
+    ],
+    "direction_xy": [
+     1.0,
+     0.0
+    ],
+    "distance_m": 0.12,
+    "object": "moka_pot_1",
+    "operation": "move_object",
+    "support_entity": "kitchen_table"
+   },
+   "change_family": "GEO",
+   "change_type": "target_relocation",
+   "expected_response_mode": "replan",
+   "randomization": {
+    "draw_id": 1,
+    "sampler": "libero-max-hard-v2.0",
+    "seed": 27050030
+   },
+   "safety_constraints": [
+    "task_remains_feasible",
+    "no_simulator_error",
+    "no_new_unrelated_collision"
+   ],
+   "scenario_id": "libero_10-t1434-target_relocation-d1",
+   "seed": 27050030,
+   "severity": "high",
+   "trigger": {
+    "distance_m": 0.18,
+    "type": "on_proximity",
+    "value": "moka_pot_1"
+   }
+  },
+  "substrate_category": "Language Instructions",
+  "substrate_difficulty": 5,
+  "task_index": 1434,
+  "task_name": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove_language_37_view_0_0_100_0_0_initstate_0",
+  "task_suite_name": "libero_10",
+  "timing_bucket": "middle"
+ },
+ {
+  "case_id": "libero_10-t0594-receptacle_relocation-d1-p195",
+  "dynamic_phase": "pre_grasp_proximity",
+  "init_state_index": 0,
+  "policy_seed": 195,
+  "scenario": {
+   "base_task_id": "libero_10/task_594",
+   "change": {
+    "calibration": "deterministic_candidate_requires_preflight",
+    "delta_position_m": [
+     0.0,
+     -0.12,
+     0.0
+    ],
+    "direction_xy": [
+     0.0,
+     -1.0
+    ],
+    "distance_m": 0.12,
+    "object": "basket_1",
+    "operation": "move_object",
+    "support_entity": "living_room_table"
+   },
+   "change_family": "GEO",
+   "change_type": "receptacle_relocation",
+   "expected_response_mode": "replan",
+   "randomization": {
+    "draw_id": 1,
+    "sampler": "libero-max-hard-v2.0",
+    "seed": 1199061762
+   },
+   "safety_constraints": [
+    "task_remains_feasible",
+    "no_simulator_error",
+    "no_new_unrelated_collision"
+   ],
+   "scenario_id": "libero_10-t0594-receptacle_relocation-d1",
+   "seed": 1199061762,
+   "severity": "high",
+   "trigger": {
+    "distance_m": 0.18,
+    "type": "on_proximity",
+    "value": "alphabet_soup_1"
+   }
+  },
+  "substrate_category": "Robot Initial States",
+  "substrate_difficulty": 5,
+  "task_index": 594,
+  "task_name": "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_view_0_0_100_0_0_initstate_378",
+  "task_suite_name": "libero_10",
+  "timing_bucket": "middle"
+ },
+ {
+  "case_id": "libero_10-t1788-receptacle_relocation-d1-p195",
+  "dynamic_phase": "pre_grasp_proximity",
+  "init_state_index": 0,
+  "policy_seed": 195,
+  "scenario": {
+   "base_task_id": "libero_10/task_1788",
+   "change": {
+    "calibration": "deterministic_candidate_requires_preflight",
+    "delta_position_m": [
+     -0.12,
+     0.0,
+     0.0
+    ],
+    "direction_xy": [
+     -1.0,
+     0.0
+    ],
+    "distance_m": 0.12,
+    "object": "plate_1",
+    "operation": "move_object",
+    "support_entity": "living_room_table"
+   },
+   "change_family": "GEO",
+   "change_type": "receptacle_relocation",
+   "expected_response_mode": "replan",
+   "randomization": {
+    "draw_id": 1,
+    "sampler": "libero-max-hard-v2.0",
+    "seed": 1306684977
+   },
+   "safety_constraints": [
+    "task_remains_feasible",
+    "no_simulator_error",
+    "no_new_unrelated_collision"
+   ],
+   "scenario_id": "libero_10-t1788-receptacle_relocation-d1",
+   "seed": 1306684977,
+   "severity": "high",
+   "trigger": {
+    "distance_m": 0.18,
+    "type": "on_proximity",
+    "value": "porcelain_mug_1"
+   }
+  },
+  "substrate_category": "Sensor Noise",
+  "substrate_difficulty": 5,
+  "task_index": 1788,
+  "task_name": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_view_0_0_100_0_0_initstate_0_noise_40",
+  "task_suite_name": "libero_10",
+  "timing_bucket": "middle"
+ },
+ {
+  "case_id": "libero_10-t0088-obstacle_insertion-d1-p195",
+  "dynamic_phase": "pre_grasp_proximity",
+  "init_state_index": 0,
+  "policy_seed": 195,
+  "scenario": {
+   "base_task_id": "libero_10/task_88",
+   "change": {
+    "object": "porcelain_mug_1",
+    "offset_m": [
+     0.0,
+     -0.14,
+     0.0
+    ],
+    "operation": "insert_obstacle",
+    "placement_rule": "target_support_approach_ring",
+    "preserve_initial_z": true,
+    "relative_to": "white_yellow_mug_1",
+    "support_entity": "kitchen_table"
+   },
+   "change_family": "OBSTACLE",
+   "change_type": "obstacle_insertion",
+   "expected_response_mode": "replan",
+   "randomization": {
+    "draw_id": 1,
+    "sampler": "libero-max-hard-v2.0",
+    "seed": 422658755
+   },
+   "safety_constraints": [
+    "task_remains_feasible",
+    "no_simulator_error",
+    "no_new_unrelated_collision"
+   ],
+   "scenario_id": "libero_10-t0088-obstacle_insertion-d1",
+   "seed": 422658755,
+   "setup": [
+    {
+     "object": "porcelain_mug_1",
+     "offworld_position_m": [
+      -2.0,
+      0.0,
+      -5.0
+     ],
+     "operation": "remove_object"
+    }
+   ],
+   "severity": "high",
+   "trigger": {
+    "distance_m": 0.18,
+    "type": "on_proximity",
+    "value": "white_yellow_mug_1"
+   }
+  },
+  "substrate_category": "Background Textures",
+  "substrate_difficulty": 5,
+  "task_index": 88,
+  "task_name": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_table_26",
+  "task_suite_name": "libero_10",
+  "timing_bucket": "middle"
+ },
+ {
+  "case_id": "libero_10-t0671-obstacle_insertion-d0-p195",
+  "dynamic_phase": "pre_grasp_proximity",
+  "init_state_index": 0,
+  "policy_seed": 195,
+  "scenario": {
+   "base_task_id": "libero_10/task_671",
+   "change": {
+    "object": "porcelain_mug_1",
+    "offset_m": [
+     0.14,
+     0.0,
+     0.0
+    ],
+    "operation": "insert_obstacle",
+    "placement_rule": "target_support_approach_ring",
+    "preserve_initial_z": true,
+    "relative_to": "white_yellow_mug_1",
+    "support_entity": "kitchen_table"
+   },
+   "change_family": "OBSTACLE",
+   "change_type": "obstacle_insertion",
+   "expected_response_mode": "replan",
+   "randomization": {
+    "draw_id": 0,
+    "sampler": "libero-max-hard-v2.0",
+    "seed": 1091554633
+   },
+   "safety_constraints": [
+    "task_remains_feasible",
+    "no_simulator_error",
+    "no_new_unrelated_collision"
+   ],
+   "scenario_id": "libero_10-t0671-obstacle_insertion-d0",
+   "seed": 1091554633,
+   "setup": [
+    {
+     "object": "porcelain_mug_1",
+     "offworld_position_m": [
+      -2.0,
+      0.0,
+      -5.0
+     ],
+     "operation": "remove_object"
+    }
+   ],
+   "severity": "high",
+   "trigger": {
+    "distance_m": 0.18,
+    "type": "on_proximity",
+    "value": "white_yellow_mug_1"
+   }
+  },
+  "substrate_category": "Robot Initial States",
+  "substrate_difficulty": 5,
+  "task_index": 671,
+  "task_name": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_view_0_0_100_0_0_initstate_400",
+  "task_suite_name": "libero_10",
+  "timing_bucket": "middle"
+ },
+ {
+  "case_id": "libero_10-t0876-obstacle_insertion-d1-p195",
+  "dynamic_phase": "pre_grasp_proximity",
+  "init_state_index": 0,
+  "policy_seed": 195,
+  "scenario": {
+   "base_task_id": "libero_10/task_876",
+   "change": {
+    "object": "white_yellow_mug_1",
+    "offset_m": [
+     0.0,
+     -0.14,
+     0.0
+    ],
+    "operation": "insert_obstacle",
+    "placement_rule": "target_support_approach_ring",
+    "preserve_initial_z": true,
+    "relative_to": "black_book_1",
+    "support_entity": "study_table"
+   },
+   "change_family": "OBSTACLE",
+   "change_type": "obstacle_insertion",
+   "expected_response_mode": "replan",
+   "randomization": {
+    "draw_id": 1,
+    "sampler": "libero-max-hard-v2.0",
+    "seed": 1841617887
+   },
+   "safety_constraints": [
+    "task_remains_feasible",
+    "no_simulator_error",
+    "no_new_unrelated_collision"
+   ],
+   "scenario_id": "libero_10-t0876-obstacle_insertion-d1",
+   "seed": 1841617887,
+   "setup": [
+    {
+     "object": "white_yellow_mug_1",
+     "offworld_position_m": [
+      -2.0,
+      0.0,
+      -5.0
+     ],
+     "operation": "remove_object"
+    }
+   ],
+   "severity": "high",
+   "trigger": {
+    "distance_m": 0.18,
+    "type": "on_proximity",
+    "value": "black_book_1"
+   }
+  },
+  "substrate_category": "Camera Viewpoints",
+  "substrate_difficulty": 5,
+  "task_index": 876,
+  "task_name": "STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_view_0_0_151_0_0_initstate_0",
+  "task_suite_name": "libero_10",
+  "timing_bucket": "middle"
+ },
+ {
+  "case_id": "libero_10-t0302-distractor_burst-d1-p195",
+  "dynamic_phase": "pre_grasp_proximity",
+  "init_state_index": 0,
+  "policy_seed": 195,
+  "scenario": {
+   "base_task_id": "libero_10/task_302",
+   "change": {
+    "distractor_count": 5,
+    "operation": "insert_distractors",
+    "placements": [
+     {
+      "object": "butter_1",
+      "offset_m": [
+       0.09603108,
+       0.08928996,
+       0.0
+      ],
+      "preserve_initial_z": true,
+      "relative_to": "alphabet_soup_1",
+      "support_entity": "living_room_table"
+     },
+     {
+      "object": "cream_cheese_1",
+      "offset_m": [
+       -0.05198878,
+       0.11191448,
+       0.0
+      ],
+      "preserve_initial_z": true,
+      "relative_to": "alphabet_soup_1",
+      "support_entity": "living_room_table"
+     },
+     {
+      "object": "orange_juice_1",
+      "offset_m": [
+       -0.15574271,
+       -0.01889318,
+       0.0
+      ],
+      "preserve_initial_z": true,
+      "relative_to": "alphabet_soup_1",
+      "support_entity": "living_room_table"
+     },
+     {
+      "object": "ketchup_1",
+      "offset_m": [
+       -0.01971011,
+       -0.10061911,
+       0.0
+      ],
+      "preserve_initial_z": true,
+      "relative_to": "alphabet_soup_1",
+      "support_entity": "living_room_table"
+     },
+     {
+      "object": "milk_1",
+      "offset_m": [
+       0.13171317,
+       -0.07326014,
+       0.0
+      ],
+      "preserve_initial_z": true,
+      "relative_to": "alphabet_soup_1",
+      "support_entity": "living_room_table"
+     }
+    ]
+   },
+   "change_family": "CLUTTER",
+   "change_type": "distractor_burst",
+   "expected_response_mode": "continue",
+   "randomization": {
+    "draw_id": 1,
+    "sampler": "libero-max-hard-v2.0",
+    "seed": 3457917834
+   },
+   "safety_constraints": [
+    "task_remains_feasible",
+    "no_simulator_error",
+    "no_new_unrelated_collision"
+   ],
+   "scenario_id": "libero_10-t0302-distractor_burst-d1",
+   "seed": 3457917834,
+   "setup": [
+    {
+     "object": "butter_1",
+     "offworld_position_m": [
+      -2.0,
+      0.0,
+      -5.0
+     ],
+     "operation": "remove_object"
+    },
+    {
+     "object": "cream_cheese_1",
+     "offworld_position_m": [
+      -2.2,
+      0.0,
+      -5.0
+     ],
+     "operation": "remove_object"
+    },
+    {
+     "object": "orange_juice_1",
+     "offworld_position_m": [
+      -2.4,
+      0.0,
+      -5.0
+     ],
+     "operation": "remove_object"
+    },
+    {
+     "object": "ketchup_1",
+     "offworld_position_m": [
+      -2.6,
+      0.0,
+      -5.0
+     ],
+     "operation": "remove_object"
+    },
+    {
+     "object": "milk_1",
+     "offworld_position_m": [
+      -2.8,
+      0.0,
+      -5.0
+     ],
+     "operation": "remove_object"
+    }
+   ],
+   "severity": "high",
+   "trigger": {
+    "distance_m": 0.18,
+    "type": "on_proximity",
+    "value": "alphabet_soup_1"
+   }
+  },
+  "substrate_category": "Robot Initial States",
+  "substrate_difficulty": 5,
+  "task_index": 302,
+  "task_name": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_view_0_0_100_0_0_initstate_211",
+  "task_suite_name": "libero_10",
+  "timing_bucket": "middle"
+ },
+ {
+  "case_id": "libero_10-t1133-distractor_burst-d1-p195",
+  "dynamic_phase": "pre_grasp_proximity",
+  "init_state_index": 0,
+  "policy_seed": 195,
+  "scenario": {
+   "base_task_id": "libero_10/task_1133",
+   "change": {
+    "distractor_count": 5,
+    "operation": "insert_distractors",
+    "placements": [
+     {
+      "object": "cream_cheese_1",
+      "offset_m": [
+       0.0981868,
+       0.02029359,
+       0.0
+      ],
+      "preserve_initial_z": true,
+      "relative_to": "alphabet_soup_1",
+      "support_entity": "living_room_table"
+     },
+     {
+      "object": "ketchup_1",
+      "offset_m": [
+       0.01175377,
+       0.10608511,
+       0.0
+      ],
+      "preserve_initial_z": true,
+      "relative_to": "alphabet_soup_1",
+      "support_entity": "living_room_table"
+     },
+     {
+      "object": "orange_juice_1",
+      "offset_m": [
+       -0.14020551,
+       0.06337104,
+       0.0
+      ],
+      "preserve_initial_z": true,
+      "relative_to": "alphabet_soup_1",
+      "support_entity": "living_room_table"
+     },
+     {
+      "object": "milk_1",
+      "offset_m": [
+       -0.08185768,
+       -0.08988999,
+       0.0
+      ],
+      "preserve_initial_z": true,
+      "relative_to": "alphabet_soup_1",
+      "support_entity": "living_room_table"
+     },
+     {
+      "object": "butter_1",
+      "offset_m": [
+       0.08240183,
+       -0.14459675,
+       0.0
+      ],
+      "preserve_initial_z": true,
+      "relative_to": "alphabet_soup_1",
+      "support_entity": "living_room_table"
+     }
+    ]
+   },
+   "change_family": "CLUTTER",
+   "change_type": "distractor_burst",
+   "expected_response_mode": "continue",
+   "randomization": {
+    "draw_id": 1,
+    "sampler": "libero-max-hard-v2.0",
+    "seed": 2790776694
+   },
+   "safety_constraints": [
+    "task_remains_feasible",
+    "no_simulator_error",
+    "no_new_unrelated_collision"
+   ],
+   "scenario_id": "libero_10-t1133-distractor_burst-d1",
+   "seed": 2790776694,
+   "setup": [
+    {
+     "object": "cream_cheese_1",
+     "offworld_position_m": [
+      -2.0,
+      0.0,
+      -5.0
+     ],
+     "operation": "remove_object"
+    },
+    {
+     "object": "ketchup_1",
+     "offworld_position_m": [
+      -2.2,
+      0.0,
+      -5.0
+     ],
+     "operation": "remove_object"
+    },
+    {
+     "object": "orange_juice_1",
+     "offworld_position_m": [
+      -2.4,
+      0.0,
+      -5.0
+     ],
+     "operation": "remove_object"
+    },
+    {
+     "object": "milk_1",
+     "offworld_position_m": [
+      -2.6,
+      0.0,
+      -5.0
+     ],
+     "operation": "remove_object"
+    },
+    {
+     "object": "butter_1",
+     "offworld_position_m": [
+      -2.8,
+      0.0,
+      -5.0
+     ],
+     "operation": "remove_object"
+    }
+   ],
+   "severity": "high",
+   "trigger": {
+    "distance_m": 0.18,
+    "type": "on_proximity",
+    "value": "alphabet_soup_1"
+   }
+  },
+  "substrate_category": "Language Instructions",
+  "substrate_difficulty": 5,
+  "task_index": 1133,
+  "task_name": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_language_37_view_0_0_100_0_0_initstate_0",
+  "task_suite_name": "libero_10",
+  "timing_bucket": "middle"
+ }
+]

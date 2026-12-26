@@ -1,0 +1,5 @@
+setting,model,harness,episodes,solved by RoboTwin's rule,still solved at the end,solved %,solved lo,solved hi,said finish,finish right,robot time used up,budget,stopped without finish,time limit,$/episode,input k,cached %,output tokens,median s,mean s,turns,finishes refused,total $
+randomized,GPT-6 Astra,mini-RUA,49,23,19,46.9,33.7,60.6,27,17,12,10,0,0,1.93,481,70.2,3161,313,453,37.8,79.0,94.57
+randomized,GPT-6 Astra,Codex,49,24,23,49.0,35.6,62.5,35,24,1,0,13,0,1.529,1021,96.6,3975,192,253,38.4,,74.92
+randomized,Opus 5.5,mini-RUA,49,15,13,30.6,19.5,44.5,22,11,27,0,0,0,1.222,547,64.8,12323,540,494,37.7,22.0,59.89
+randomized,Opus 5.5,Claude Code,49,12,10,24.5,14.6,38.1,36,12,10,0,3,0,0.623,1277,97.0,9268,291,369,36.7,,30.5

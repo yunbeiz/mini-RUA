@@ -1,0 +1,66 @@
+task,task name,family,mini-RUA solved,Codex solved,mini-RUA ended by,Codex ended by,mini-RUA $,Codex $,mini-RUA s,Codex s,mini-RUA (Opus 5.5) solved,mini-RUA (Opus 5.5) ended by,mini-RUA (Opus 5.5) $,mini-RUA (Opus 5.5) s,Claude Code (Opus 5.5) solved,Claude Code (Opus 5.5) ended by,Claude Code (Opus 5.5) $,Claude Code (Opus 5.5) s
+0,AdjustToasterOvenTemperature,set a knob or lever,False,True,said finish,said finish,0.34427,1.1443,73.73,131.03,True,said finish,0.70735,218.01,True,said finish,0.91668,383.66
+1,AdjustWaterTemperature,set a knob or lever,True,True,$4 budget,CLI stopped without finish,4.04746,2.2555,491.69,353.55,False,robot time used up,2.7475,681.89,False,CLI stopped without finish,2.48153,1105.41
+2,CheesyBread,"other (coffee, dessert, bread)",True,True,said finish,said finish,1.24212,0.60183,220.18,57.25,True,said finish,0.74997,188.82,False,said finish,0.78311,340.35
+3,CloseBlenderLid,"close a door, drawer or lid",False,False,robot time used up,CLI stopped without finish,4.07788,3.69693,592.57,558.63,False,robot time used up,3.18287,772.26,False,CLI stopped without finish,2.44728,1057.84
+4,CloseCabinet,"close a door, drawer or lid",True,True,said finish,said finish,0.52724,1.07124,135.63,161.2,False,robot time used up,0.77568,411.09,False,said finish,0.38408,233.0
+5,CloseDishwasher,"close a door, drawer or lid",True,True,said finish,said finish,0.4596,1.14487,86.06,169.59,False,robot time used up,1.41101,522.04,False,robot time used up,0.54641,375.84
+6,CloseDrawer,"close a door, drawer or lid",True,False,said finish,said finish,0.24607,0.5044,53.22,43.66,True,said finish,0.29136,111.1,True,said finish,0.17248,74.7
+7,CloseElectricKettleLid,"close a door, drawer or lid",True,True,said finish,said finish,0.28583,0.6816,40.84,66.76,True,said finish,0.17861,61.73,True,said finish,0.58819,379.03
+8,CloseFridge,"close a door, drawer or lid",False,True,said finish,said finish,0.72414,0.80292,136.09,109.39,False,robot time used up,1.18193,492.65,False,robot time used up,0.57822,418.69
+9,CloseFridgeDrawer,"close a door, drawer or lid",True,True,said finish,said finish,0.22249,0.57584,40.87,45.99,True,said finish,0.32058,132.32,True,said finish,0.18581,78.93
+10,CloseMicrowave,"close a door, drawer or lid",True,True,said finish,said finish,0.88053,0.73627,186.53,105.67,True,said finish,0.6293,283.48,True,said finish,0.17903,78.25
+11,CloseOven,"close a door, drawer or lid",True,True,said finish,said finish,0.64032,1.98504,134.52,324.28,True,said finish,0.52798,167.65,False,said finish,0.34362,175.37
+12,CloseStandMixerHead,"close a door, drawer or lid",True,True,said finish,said finish,1.94921,1.08977,361.57,139.6,True,said finish,0.1354,53.45,True,said finish,0.19294,90.05
+13,CloseToasterOvenDoor,"close a door, drawer or lid",True,False,said finish,said finish,0.914,2.04968,165.41,259.04,False,robot time used up,2.01113,632.01,False,said finish,1.1061,481.23
+14,CoffeeServeMug,"other (coffee, dessert, bread)",False,True,said finish,said finish,0.70452,0.81571,114.96,93.77,False,robot time used up,2.76285,692.75,False,robot time used up,1.55801,695.66
+15,CoffeeSetupMug,"other (coffee, dessert, bread)",False,False,said finish,CLI stopped without finish,0.54931,1.00558,99.63,152.74,True,said finish,2.7972,649.92,False,said finish,0.23466,76.33
+16,LowerHeat,set a knob or lever,True,False,robot time used up,CLI stopped without finish,3.17759,1.83029,469.5,306.81,False,robot time used up,3.29135,772.02,False,said finish,0.23453,69.78
+17,MakeIcedCoffee,"other (coffee, dessert, bread)",False,False,$4 budget,CLI stopped without finish,4.07842,3.03445,545.18,434.15,True,said finish,1.20243,289.17,False,CLI stopped without finish,0.95382,438.9
+18,NavigateKitchen,drive to a place,False,False,said finish,said finish,0.21192,0.47182,33.08,29.52,False,said finish,0.32303,83.44,False,said finish,0.23293,105.17
+19,OpenBlenderLid,"open a door, drawer or lid",False,False,robot time used up,CLI stopped without finish,3.60016,3.09401,497.3,455.5,True,said finish,0.68877,196.11,True,said finish,0.4721,186.95
+20,OpenCabinet,"open a door, drawer or lid",False,False,$4 budget,CLI stopped without finish,4.06257,3.69411,509.15,445.34,False,robot time used up,3.16835,748.23,False,robot time used up,2.26736,964.83
+21,OpenDishwasher,"open a door, drawer or lid",True,False,robot time used up,CLI stopped without finish,2.99413,4.9466,461.69,780.43,True,said finish,2.26579,596.53,False,robot time used up,2.76189,1130.72
+22,OpenDrawer,"open a door, drawer or lid",True,False,robot time used up,robot time used up,4.00252,3.70922,598.67,626.45,False,robot time used up,1.94503,578.78,False,said finish,0.64791,308.27
+23,OpenElectricKettleLid,"open a door, drawer or lid",True,True,said finish,said finish,0.26251,0.71737,46.0,58.95,False,said finish,0.23882,72.82,True,said finish,0.23013,75.58
+24,OpenFridge,"open a door, drawer or lid",False,False,$4 budget,CLI stopped without finish,4.19377,1.95522,593.29,333.49,False,robot time used up,3.06688,755.98,False,said finish,2.48713,990.05
+25,OpenFridgeDrawer,"open a door, drawer or lid",True,True,said finish,said finish,0.50604,1.13947,99.19,130.14,True,said finish,0.30333,83.83,True,said finish,0.13634,38.69
+26,OpenMicrowave,"open a door, drawer or lid",False,False,said finish,said finish,3.76773,2.46878,511.79,384.36,False,said finish,0.65679,164.53,False,said finish,0.34006,153.8
+27,OpenOven,"open a door, drawer or lid",True,True,said finish,said finish,0.38458,2.09547,61.8,371.16,False,said finish,1.12556,298.05,False,said finish,0.18895,74.81
+28,OpenStandMixerHead,"open a door, drawer or lid",False,False,said finish,said finish,1.32912,1.17509,192.57,135.97,True,said finish,1.1969,329.75,True,said finish,0.42786,160.4
+29,OpenToasterOvenDoor,"open a door, drawer or lid",False,False,said finish,said finish,0.25022,0.62033,45.78,61.87,False,said finish,0.4422,116.89,False,said finish,0.80019,315.71
+30,PackDessert,"other (coffee, dessert, bread)",False,True,said finish,said finish,1.91787,0.70918,263.72,77.0,False,said finish,0.35877,101.01,False,CLI stopped without finish,0.60527,274.86
+31,PickPlaceCabinetToCounter,pick and place,True,True,said finish,said finish,0.89845,1.62141,188.15,180.93,False,robot time used up,1.65964,508.38,False,CLI stopped without finish,1.27817,513.79
+32,PickPlaceCounterToBlender,pick and place,False,True,said finish,said finish,1.87961,1.66643,268.67,200.38,True,said finish,1.63227,353.28,True,said finish,0.29364,96.96
+33,PickPlaceCounterToCabinet,pick and place,True,False,said finish,CLI stopped without finish,1.84233,1.32361,314.25,224.63,False,robot time used up,3.50476,751.17,False,said finish,0.69404,274.02
+34,PickPlaceCounterToDrawer,pick and place,True,True,said finish,said finish,0.44318,0.59082,81.33,60.4,True,said finish,0.54311,159.84,True,said finish,0.40497,130.16
+35,PickPlaceCounterToMicrowave,pick and place,True,True,said finish,said finish,0.50779,0.77697,95.19,79.53,False,robot time used up,3.57139,777.82,True,said finish,0.55926,246.62
+36,PickPlaceCounterToOven,pick and place,False,False,robot time used up,said finish,3.62991,0.90271,564.3,133.31,False,said finish,1.35702,361.19,False,CLI stopped without finish,0.51909,279.08
+37,PickPlaceCounterToSink,pick and place,True,True,said finish,said finish,0.40918,1.14162,65.04,128.03,True,said finish,0.52145,130.17,False,said finish,0.36841,173.21
+38,PickPlaceCounterToStandMixer,pick and place,False,False,robot time used up,CLI stopped without finish,3.35492,3.46404,524.2,570.83,False,robot time used up,2.70062,629.61,False,robot time used up,2.06834,753.89
+39,PickPlaceCounterToStove,pick and place,False,False,said finish,said finish,1.19235,1.75704,177.06,220.69,False,said finish,1.24745,268.24,False,said finish,0.26765,96.87
+40,PickPlaceCounterToToasterOven,pick and place,False,True,robot time used up,said finish,3.72598,0.74926,586.47,79.28,False,robot time used up,3.26386,777.07,False,said finish,0.4536,183.59
+41,PickPlaceDrawerToCounter,pick and place,True,True,said finish,said finish,1.17003,0.91103,221.53,104.72,True,said finish,1.96452,543.67,True,said finish,0.25762,98.01
+42,PickPlaceFridgeDrawerToShelf,pick and place,False,True,$4 budget,said finish,4.12336,1.7182,459.41,195.34,True,said finish,0.41664,84.95,False,CLI stopped without finish,1.31833,517.86
+43,PickPlaceFridgeShelfToDrawer,pick and place,True,False,said finish,CLI stopped without finish,1.20264,3.97127,183.41,576.2,True,said finish,0.99394,229.27,False,robot time used up,1.46593,609.21
+44,PickPlaceMicrowaveToCounter,pick and place,False,False,robot time used up,CLI stopped without finish,2.44782,3.40958,466.71,488.55,False,said finish,0.93179,220.15,False,said finish,0.82225,401.48
+45,PickPlaceSinkToCounter,pick and place,True,True,said finish,said finish,1.26825,0.60216,209.02,55.61,False,said finish,0.94517,253.76,False,said finish,0.28423,87.67
+46,PickPlaceStoveToCounter,pick and place,True,True,said finish,said finish,1.92094,0.85267,320.66,89.94,False,said finish,2.2882,596.6,False,CLI stopped without finish,1.67535,704.9
+47,PickPlaceToasterOvenToCounter,pick and place,True,False,said finish,CLI stopped without finish,0.77426,2.00957,120.04,308.53,False,robot time used up,3.71847,792.89,False,CLI stopped without finish,0.48652,191.07
+48,PickPlaceToasterToCounter,pick and place,True,False,said finish,CLI stopped without finish,2.472,5.36963,423.09,876.03,True,said finish,0.53509,171.11,False,said finish,0.34633,102.29
+49,PreheatOven,set a knob or lever,False,True,said finish,said finish,0.74837,2.97111,120.76,431.14,False,robot time used up,1.9413,524.97,False,robot time used up,1.64926,655.74
+50,SlideDishwasherRack,slide a rack,True,False,robot time used up,robot time used up,2.2136,2.7923,415.91,449.72,False,robot time used up,1.71887,469.65,False,robot time used up,1.51344,663.23
+51,SlideOvenRack,slide a rack,True,True,said finish,said finish,0.43833,0.63448,68.56,56.87,False,said finish,0.30851,80.87,True,said finish,0.1436,41.75
+52,SlideToasterOvenRack,slide a rack,False,False,robot time used up,CLI stopped without finish,3.92665,2.13847,517.86,340.25,False,robot time used up,2.24764,559.53,True,said finish,0.40099,126.22
+53,StartCoffeeMachine,turn on or off,True,True,robot time used up,said finish,0.56168,0.67606,296.8,68.53,True,said finish,0.39072,136.17,False,said finish,0.18097,31.12
+54,TurnOffMicrowave,turn on or off,False,True,$4 budget,said finish,4.13621,1.36282,555.92,219.64,False,robot time used up,2.84758,698.74,False,said finish,0.14049,40.55
+55,TurnOffSinkFaucet,turn on or off,True,True,said finish,said finish,0.43371,3.59838,75.36,542.93,False,robot time used up,2.80525,676.27,True,said finish,0.29513,100.88
+56,TurnOffStove,turn on or off,False,False,robot time used up,robot time used up,2.27448,4.40787,416.39,678.32,True,said finish,1.65876,422.82,True,said finish,0.42305,148.6
+57,TurnOnBlender,turn on or off,True,True,$4 budget,robot time used up,4.16587,5.84788,521.46,928.63,False,robot time used up,1.91067,535.93,False,said finish,0.24223,80.39
+58,TurnOnElectricKettle,turn on or off,True,False,$4 budget,CLI stopped without finish,4.12322,4.19893,465.81,682.38,True,robot time used up,3.88708,811.35,False,said finish,0.32473,106.38
+59,TurnOnMicrowave,turn on or off,False,True,said finish,CLI stopped without finish,1.04446,3.33299,153.69,488.39,False,robot time used up,2.49963,609.01,False,said finish,0.20132,74.74
+60,TurnOnSinkFaucet,turn on or off,True,False,said finish,CLI stopped without finish,3.6392,3.39978,492.02,486.33,False,robot time used up,2.79588,672.14,False,robot time used up,1.32539,613.68
+61,TurnOnStove,turn on or off,True,False,said finish,CLI stopped without finish,1.44951,3.4205,246.78,499.74,False,robot time used up,3.59144,761.6,False,robot time used up,1.74351,749.01
+62,TurnOnToaster,turn on or off,True,True,said finish,said finish,0.30016,0.97932,49.4,115.16,True,said finish,0.23464,62.08,True,said finish,0.205,56.56
+63,TurnOnToasterOven,turn on or off,True,True,said finish,CLI stopped without finish,0.48348,2.54271,108.69,393.9,True,robot time used up,3.75045,886.68,True,said finish,0.5344,171.54
+64,TurnSinkSpout,set a knob or lever,True,True,said finish,said finish,0.29472,0.52121,57.68,39.75,True,said finish,0.42218,171.58,True,said finish,0.13827,39.6

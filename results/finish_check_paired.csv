@@ -1,0 +1,15 @@
+model,comparison,episodes,solved before,solved after,points,points lo,points hi,wrong finishes before,wrong finishes after,time used up before,time used up after,wrong finish -> solved,wrong finish -> wrong finish,wrong finish -> time used up,solved -> not solved,median s before,median s after
+GPT-6 Astra,loop alone -> + finish check,400,218,241,5.75,0.5,11.0,118,85,64,74,52,42,24,46,79.8,91.5
+GPT-6 Astra,finish check -> + goal step (released),400,241,267,6.5,1.0,12.0,85,45,74,88,52,15,18,47,91.5,134.7
+GPT-6 Astra,loop alone -> released,400,218,267,12.25,7.0,17.5,118,45,64,88,67,23,28,33,79.8,134.7
+GPT-6.2 Astra,loop alone -> + finish check,400,280,257,-5.75,-10.5,-1.0,104,102,16,41,33,57,14,59,45.4,49.7
+GPT-6.2 Astra,loop alone -> + goal step,400,280,315,8.75,4.0,13.75,104,57,16,28,64,32,8,36,45.4,48.9
+GPT-6.2 Astra,goal step -> + finish check (released),400,315,323,2.0,-2.5,6.5,57,32,28,45,33,12,12,38,48.9,73.7
+GPT-6.2 Astra,loop alone -> released,400,280,323,10.75,5.75,15.75,104,32,16,45,72,18,14,33,45.4,73.7
+Opus 5.5,loop alone -> + finish check,400,164,179,3.75,-1.25,9.0,104,86,132,135,28,44,32,48,290.2,311.3
+Opus 5.5,finish check -> + goal step (released),400,179,193,3.5,-1.75,9.0,86,81,135,126,33,35,18,56,311.3,304.5
+Opus 5.5,loop alone -> released,400,164,193,7.25,2.0,12.75,104,81,132,126,35,42,27,49,290.2,304.5
+Opus 5.6,loop alone -> + finish check,400,346,348,0.5,-2.75,3.75,36,33,18,19,17,19,0,20,64.2,65.6
+Opus 5.6,loop alone -> + goal step,400,346,366,5.0,1.75,8.25,36,15,18,19,25,11,0,12,64.2,91.9
+Opus 5.6,goal step -> + finish check (released),400,366,368,0.5,-1.75,2.75,15,14,19,18,6,8,1,10,91.9,99.5
+Opus 5.6,loop alone -> released,400,346,368,5.5,2.25,9.0,36,14,18,18,27,9,0,13,64.2,99.5

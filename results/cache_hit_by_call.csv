@@ -1,0 +1,145 @@
+setting,loop call,calls,right after a drop,median input tokens,median cached tokens,median cached share %
+"GPT-6 Astra, default",1,400,False,2316.0,0.0,0.0
+"GPT-6 Astra, default",2,400,False,3799.0,2314.0,60.9
+"GPT-6 Astra, default",3,400,False,5282.0,3797.0,71.9
+"GPT-6 Astra, default",4,400,False,6774.0,5280.0,78.0
+"GPT-6 Astra, default",5,400,False,8278.0,6772.0,81.9
+"GPT-6 Astra, default",6,400,False,9781.0,8276.0,84.6
+"GPT-6 Astra, default",7,396,False,11284.0,9779.0,86.6
+"GPT-6 Astra, default",8,387,True,7263.0,0.0,0.0
+"GPT-6 Astra, default",9,371,False,8765.0,7263.0,82.9
+"GPT-6 Astra, default",10,348,False,10280.0,8771.5,85.4
+"GPT-6 Astra, default",11,333,False,11785.0,10281.0,87.2
+"GPT-6 Astra, default",12,312,True,7771.0,0.0,0.0
+"GPT-6 Astra, default",13,294,False,9279.0,7773.0,83.7
+"GPT-6 Astra, default",14,273,False,10799.0,9281.0,86.0
+"GPT-6 Astra, default",15,254,False,12300.5,10798.5,87.7
+"GPT-6 Astra, default",16,239,True,8286.0,0.0,0.0
+"GPT-6 Astra, default",17,218,False,9807.5,8284.0,84.6
+"GPT-6 Astra, default",18,206,False,11324.0,9808.0,86.6
+"GPT-6 Astra, default",19,191,False,12838.0,11325.0,88.2
+"GPT-6 Astra, default",20,178,True,8840.0,0.0,0.0
+"GPT-6 Astra, default",21,163,False,10368.0,8856.0,85.3
+"GPT-6 Astra, default",22,155,False,11882.0,10384.0,87.3
+"GPT-6 Astra, default",23,143,False,13401.0,11888.0,88.7
+"GPT-6 Astra, default",24,142,True,9386.0,0.0,0.0
+"GPT-6.2 Astra, default",1,360,False,2309.0,0.0,0.0
+"GPT-6.2 Astra, default",2,360,False,3790.0,1564.0,41.3
+"GPT-6.2 Astra, default",3,360,False,5288.5,3045.0,57.7
+"GPT-6.2 Astra, default",4,360,False,6788.0,4543.5,66.9
+"GPT-6.2 Astra, default",5,352,False,8283.0,6042.0,72.9
+"GPT-6.2 Astra, default",6,319,False,9785.0,7539.0,77.0
+"GPT-6.2 Astra, default",7,271,False,11293.0,9041.0,80.1
+"GPT-6.2 Astra, default",8,232,True,7279.5,0.0,0.0
+"GPT-6.2 Astra, default",9,202,False,8792.5,6540.0,74.4
+"GPT-6.2 Astra, default",10,172,False,10300.5,8053.5,78.1
+"GPT-6.2 Astra, default",11,150,False,11821.5,9565.5,80.9
+"GPT-6.2 Astra, default",12,138,True,7815.0,0.0,0.0
+"GPT-6.2 Astra, default",13,127,False,9328.0,7073.0,75.8
+"GPT-6.2 Astra, default",14,115,False,10857.0,8591.0,79.2
+"GPT-6.2 Astra, default",15,103,False,12380.0,10116.0,81.7
+"GPT-6.2 Astra, default",16,95,True,8383.0,0.0,0.0
+"GPT-6.2 Astra, default",17,92,False,9902.0,7638.0,77.1
+"GPT-6.2 Astra, default",18,87,False,11413.0,9157.0,80.2
+"GPT-6.2 Astra, default",19,78,False,12943.0,10668.5,82.5
+"GPT-6.2 Astra, default",20,73,True,8933.0,0.0,0.0
+"GPT-6.2 Astra, default",21,70,False,10447.5,8194.0,78.4
+"GPT-6.2 Astra, default",22,68,False,11959.0,9704.5,81.2
+"GPT-6.2 Astra, default",23,66,False,13503.5,11219.5,83.2
+"GPT-6.2 Astra, default",24,65,True,9503.0,0.0,0.0
+"GPT-6.2 Astra, images kept 16-32 turns",1,360,False,2308.5,0.0,0.0
+"GPT-6.2 Astra, images kept 16-32 turns",2,360,False,3788.0,1563.5,41.3
+"GPT-6.2 Astra, images kept 16-32 turns",3,360,False,5289.5,3043.0,57.7
+"GPT-6.2 Astra, images kept 16-32 turns",4,360,False,6784.0,4544.5,67.0
+"GPT-6.2 Astra, images kept 16-32 turns",5,350,False,8281.0,6038.0,72.9
+"GPT-6.2 Astra, images kept 16-32 turns",6,330,False,9778.0,7536.0,77.1
+"GPT-6.2 Astra, images kept 16-32 turns",7,280,False,11275.5,9035.0,80.1
+"GPT-6.2 Astra, images kept 16-32 turns",8,224,False,12790.0,10543.0,82.4
+"GPT-6.2 Astra, images kept 16-32 turns",9,186,False,14311.0,12052.5,84.2
+"GPT-6.2 Astra, images kept 16-32 turns",10,160,False,15833.0,13579.0,85.8
+"GPT-6.2 Astra, images kept 16-32 turns",11,137,False,17344.0,15094.0,87.0
+"GPT-6.2 Astra, images kept 16-32 turns",12,119,False,18852.0,16601.0,88.0
+"GPT-6.2 Astra, images kept 16-32 turns",13,109,False,20377.0,18110.0,88.9
+"GPT-6.2 Astra, images kept 16-32 turns",14,97,False,21883.0,19631.0,89.7
+"GPT-6.2 Astra, images kept 16-32 turns",15,89,False,23398.0,21138.0,90.4
+"GPT-6.2 Astra, images kept 16-32 turns",16,83,False,24924.0,22658.0,90.9
+"GPT-6.2 Astra, images kept 16-32 turns",17,76,False,26443.5,24184.5,91.5
+"GPT-6.2 Astra, images kept 16-32 turns",18,74,False,27970.0,25711.0,91.9
+"GPT-6.2 Astra, images kept 16-32 turns",19,69,False,29493.0,27238.0,92.3
+"GPT-6.2 Astra, images kept 16-32 turns",20,65,False,31011.0,28748.0,92.7
+"GPT-6.2 Astra, images kept 16-32 turns",21,64,False,32546.5,30266.0,93.0
+"GPT-6.2 Astra, images kept 16-32 turns",22,63,False,34073.0,31805.0,93.4
+"GPT-6.2 Astra, images kept 16-32 turns",23,61,False,35585.0,33328.0,93.6
+"GPT-6.2 Astra, images kept 16-32 turns",24,59,False,37105.0,34840.0,93.9
+"Opus 5.5, default",1,400,False,2852.5,975.0,34.1
+"Opus 5.5, default",2,400,False,4556.0,975.0,21.4
+"Opus 5.5, default",3,400,False,6273.0,2902.0,46.3
+"Opus 5.5, default",4,400,False,8017.5,4617.0,57.6
+"Opus 5.5, default",5,397,False,9758.0,6352.0,65.1
+"Opus 5.5, default",6,391,False,11503.0,8094.0,70.4
+"Opus 5.5, default",7,380,False,13248.0,9838.0,74.3
+"Opus 5.5, default",8,367,True,8693.0,975.0,11.2
+"Opus 5.5, default",9,350,False,10445.0,7032.0,67.3
+"Opus 5.5, default",10,343,False,12208.0,8775.0,72.0
+"Opus 5.5, default",11,331,False,13957.0,10538.0,75.5
+"Opus 5.5, default",12,319,True,9418.0,975.0,10.4
+"Opus 5.5, default",13,312,False,11182.0,7751.5,69.3
+"Opus 5.5, default",14,305,False,12940.0,9511.0,73.6
+"Opus 5.5, default",15,294,False,14701.0,11279.5,76.7
+"Opus 5.5, default",16,281,True,10155.0,975.0,9.6
+"Opus 5.5, default",17,273,False,11925.0,8484.0,71.2
+"Opus 5.5, default",18,264,False,13664.0,10237.5,74.9
+"Opus 5.5, default",19,257,False,15428.0,11994.0,77.8
+"Opus 5.5, default",20,252,True,10877.0,975.0,9.0
+"Opus 5.5, default",21,245,False,12644.0,9214.0,72.9
+"Opus 5.5, default",22,237,False,14398.0,10969.0,76.2
+"Opus 5.5, default",23,232,False,16173.5,12737.5,78.8
+"Opus 5.5, default",24,226,True,11636.0,975.0,8.4
+"Opus 5.6, default",1,360,False,2913.5,975.0,33.4
+"Opus 5.6, default",2,360,False,4616.5,975.0,21.1
+"Opus 5.6, default",3,360,False,6305.0,2955.5,46.9
+"Opus 5.6, default",4,360,False,8019.0,4648.5,58.1
+"Opus 5.6, default",5,360,False,9734.0,6355.5,65.3
+"Opus 5.6, default",6,358,False,11439.0,8075.5,70.6
+"Opus 5.6, default",7,337,False,13148.0,9789.0,74.4
+"Opus 5.6, default",8,299,True,8561.0,975.0,11.4
+"Opus 5.6, default",9,252,False,10282.0,6901.5,67.1
+"Opus 5.6, default",10,218,False,12014.5,8628.0,71.9
+"Opus 5.6, default",11,187,False,13737.0,10343.0,75.4
+"Opus 5.6, default",12,159,True,9161.0,975.0,10.6
+"Opus 5.6, default",13,135,False,10910.0,7484.0,68.8
+"Opus 5.6, default",14,117,False,12669.0,9253.0,73.1
+"Opus 5.6, default",15,103,False,14448.0,11006.0,76.3
+"Opus 5.6, default",16,91,True,9872.0,975.0,9.9
+"Opus 5.6, default",17,82,False,11620.0,8185.0,70.5
+"Opus 5.6, default",18,73,False,13468.0,9966.0,74.4
+"Opus 5.6, default",19,66,False,15351.5,11827.5,77.3
+"Opus 5.6, default",20,60,True,10750.5,975.0,9.1
+"Opus 5.6, default",21,56,False,12608.5,9134.5,72.2
+"Opus 5.6, default",22,52,False,14554.5,10949.5,75.9
+"Opus 5.6, default",23,49,False,16386.0,12762.0,78.5
+"Opus 5.6, default",24,43,True,11878.0,975.0,8.2
+"Opus 5.6, images kept 16-32 turns",1,359,False,2914.0,975.0,33.4
+"Opus 5.6, images kept 16-32 turns",2,359,False,4620.0,975.0,21.1
+"Opus 5.6, images kept 16-32 turns",3,359,False,6307.0,2957.0,46.9
+"Opus 5.6, images kept 16-32 turns",4,359,False,8020.0,4653.0,58.1
+"Opus 5.6, images kept 16-32 turns",5,359,False,9735.0,6359.0,65.3
+"Opus 5.6, images kept 16-32 turns",6,357,False,11444.0,8078.0,70.6
+"Opus 5.6, images kept 16-32 turns",7,342,False,13148.5,9789.0,74.4
+"Opus 5.6, images kept 16-32 turns",8,303,False,14866.0,11494.0,77.3
+"Opus 5.6, images kept 16-32 turns",9,268,False,16603.5,13213.5,79.6
+"Opus 5.6, images kept 16-32 turns",10,221,False,18326.0,14943.0,81.6
+"Opus 5.6, images kept 16-32 turns",11,188,False,20053.0,16669.0,83.1
+"Opus 5.6, images kept 16-32 turns",12,156,False,21789.0,18397.5,84.4
+"Opus 5.6, images kept 16-32 turns",13,138,False,23555.5,20122.5,85.5
+"Opus 5.6, images kept 16-32 turns",14,115,False,25346.0,21889.0,86.6
+"Opus 5.6, images kept 16-32 turns",15,103,False,27181.0,23675.0,87.4
+"Opus 5.6, images kept 16-32 turns",16,91,False,29300.0,25526.0,88.1
+"Opus 5.6, images kept 16-32 turns",17,86,False,31025.5,27315.0,88.9
+"Opus 5.6, images kept 16-32 turns",18,79,False,32774.0,29325.0,89.4
+"Opus 5.6, images kept 16-32 turns",19,73,False,34681.0,31076.0,90.0
+"Opus 5.6, images kept 16-32 turns",20,67,False,36471.0,32789.0,90.5
+"Opus 5.6, images kept 16-32 turns",21,66,False,38165.0,34639.0,90.9
+"Opus 5.6, images kept 16-32 turns",22,61,False,40020.0,36586.0,91.4
+"Opus 5.6, images kept 16-32 turns",23,55,False,41804.0,38364.0,91.7
+"Opus 5.6, images kept 16-32 turns",24,51,False,43594.0,40082.0,92.0

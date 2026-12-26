@@ -1,0 +1,1 @@
+Grasp and release only where you have looked: the sideways position (x, y and yaw) at which you close or open the gripper must be one whose images you have already seen. So line up over the thing, end the reply there, check the wrist image, and in the next reply go straight down and close. If the fingers close fully on nothing (width near 0), look again before another try.

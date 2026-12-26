@@ -1,0 +1,651 @@
+run,system,model,task,language,success,exit,wall,steps,turns,commands,doubts,input,cached,output,cost
+v61/c2/codex,Codex,GPT-6 Astra,0,Decrease the toaster oven temperature.,True,finished,118.86,647,29,21,,684130,652794,1902,1.06125
+v61/c3/codex,Codex,GPT-6 Astra,0,Decrease the toaster oven temperature.,True,finished,119.96,811,20,34,,518460,481934,2711,0.98274
+v61/c2/astra-spec,mini-RUA,GPT-6 Astra,0,Decrease the toaster oven temperature.,True,finished,337.14,2570,36,71,0.0,518618,351761,2594,2.15003
+v61/c3/astra-spec,mini-RUA,GPT-6 Astra,0,Decrease the toaster oven temperature.,False,finished,136.21,894,17,32,0.0,209875,140494,1470,0.9078
+v61/n1/codex-6.2,Codex,GPT-6.2 Astra,0,Decrease the toaster oven temperature.,False,agent_exited_0,352.21,2086,38,68,,1190606,1141624,2499,0.94847
+v61/n1/gpt-6.2-astra-spec,mini-RUA,GPT-6.2 Astra,0,Decrease the toaster oven temperature.,True,finished,198.51,854,17,26,0.0,207897,128451,1724,0.75591
+v61/c2/claude-code,Claude Code,Opus 5.5,0,Decrease the toaster oven temperature.,True,ended,669.82,3000,60,143,,3203425,3111187,24470,1.57271
+v61/c2/opus-spec,mini-RUA,Opus 5.5,0,Decrease the toaster oven temperature.,True,ended,618.26,3000,46,136,1.0,894936,538069,21107,2.18529
+v62/n1/claude-code-5.6,Claude Code,Opus 5.6,0,Decrease the toaster oven temperature.,True,finished,142.78,818,15,36,,506834,468277,8767,0.46175040000000006
+v61/n1/opus-5.6-spec,mini-RUA,Opus 5.6,0,Decrease the toaster oven temperature.,True,finished,205.65,373,15,38,0.0,262308,147765,13639,0.8225760000000001
+v61/c2/codex,Codex,GPT-6 Astra,1,The water running in the sink is hot. Adjust the faucet handle to run the water cold. Make sure to keep the water on.,False,agent_exited_0,1041.67,2878,127,97,,6978581,6881788,13637,8.53157
+v61/c3/codex,Codex,GPT-6 Astra,1,The water running in the sink is hot. Adjust the faucet handle to run the water cold. Make sure to keep the water on.,False,ended,663.16,3000,92,93,,4055146,3982495,10177,5.21786
+v61/c2/astra-spec,mini-RUA,GPT-6 Astra,1,The water running in the sink is hot. Adjust the faucet handle to run the water cold. Make sure to keep the water on.,False,ended,404.4,3000,47,68,0.0,708605,497115,2594,2.74172
+v61/c3/astra-spec,mini-RUA,GPT-6 Astra,1,The water running in the sink is hot. Adjust the faucet handle to run the water cold. Make sure to keep the water on.,False,budget,467.12,2744,64,94,0.0,1045637,723157,4180,4.15696
+v61/n1/codex-6.2,Codex,GPT-6.2 Astra,1,The water running in the sink is hot. Adjust the faucet handle to run the water cold. Make sure to keep the water on.,True,finished,408.92,1404,45,47,,1852725,1781654,2674,1.38819
+v61/n1/gpt-6.2-astra-spec,mini-RUA,GPT-6.2 Astra,1,The water running in the sink is hot. Adjust the faucet handle to run the water cold. Make sure to keep the water on.,True,finished,309.96,1087,19,39,1.0,249934,160435,5414,0.99673
+v61/c2/claude-code,Claude Code,Opus 5.5,1,The water running in the sink is hot. Adjust the faucet handle to run the water cold. Make sure to keep the water on.,False,ended,760.1,3000,66,139,,4287212,4172287,26569,1.94033
+v61/c2/opus-spec,mini-RUA,Opus 5.5,1,The water running in the sink is hot. Adjust the faucet handle to run the water cold. Make sure to keep the water on.,False,ended,508.51,3000,37,95,0.0,641708,379526,17822,1.64756
+v62/n1/claude-code-5.6,Claude Code,Opus 5.6,1,The water running in the sink is hot. Adjust the faucet handle to run the water cold. Make sure to keep the water on.,True,finished,173.73,409,19,30,,734934,686123,14076,0.6627615999999998
+v61/n1/opus-5.6-spec,mini-RUA,Opus 5.6,1,The water running in the sink is hot. Adjust the faucet handle to run the water cold. Make sure to keep the water on.,False,ended,802.52,3000,50,192,0.0,1167585,710303,49856,3.2677966
+v61/c2/codex,Codex,GPT-6 Astra,2,Pick up the wedge of cheese and place it on the slice of bread to prepare a simple cheese on bread dish.,True,finished,295.55,795,54,44,,1660575,1613375,4666,2.31867
+v61/c3/codex,Codex,GPT-6 Astra,2,Pick up the wedge of cheese and place it on the slice of bread to prepare a simple cheese on bread dish.,True,finished,145.02,609,23,31,,612777,573609,3091,1.11984
+v61/c2/astra-spec,mini-RUA,GPT-6 Astra,2,Pick up the wedge of cheese and place it on the slice of bread to prepare a simple cheese on bread dish.,True,finished,82.13,289,10,18,0.0,110456,74570,1171,0.49198
+v61/c3/astra-spec,mini-RUA,GPT-6 Astra,2,Pick up the wedge of cheese and place it on the slice of bread to prepare a simple cheese on bread dish.,True,finished,117.79,407,15,25,1.0,186976,128900,1664,0.79286
+v61/n1/codex-6.2,Codex,GPT-6.2 Astra,2,Pick up the wedge of cheese and place it on the slice of bread to prepare a simple cheese on bread dish.,False,finished,50.66,205,12,10,,245180,220230,619,0.31245
+v61/n1/gpt-6.2-astra-spec,mini-RUA,GPT-6.2 Astra,2,Pick up the wedge of cheese and place it on the slice of bread to prepare a simple cheese on bread dish.,False,finished,92.47,347,8,9,0.0,82962,46765,470,0.32708
+v61/c2/claude-code,Claude Code,Opus 5.5,2,Pick up the wedge of cheese and place it on the slice of bread to prepare a simple cheese on bread dish.,False,finished,76.57,239,14,18,,350900,318413,3719,0.30047
+v61/c2/opus-spec,mini-RUA,Opus 5.5,2,Pick up the wedge of cheese and place it on the slice of bread to prepare a simple cheese on bread dish.,True,finished,317.92,1189,29,95,1.0,474417,272249,10035,1.18523
+v62/n1/claude-code-5.6,Claude Code,Opus 5.6,2,Pick up the wedge of cheese and place it on the slice of bread to prepare a simple cheese on bread dish.,True,finished,111.65,266,17,21,,583572,546755,8409,0.46158200000000005
+v61/n1/opus-5.6-spec,mini-RUA,Opus 5.6,2,Pick up the wedge of cheese and place it on the slice of bread to prepare a simple cheese on bread dish.,False,finished,140.97,200,15,24,0.0,219155,122865,8073,0.6220559999999999
+v61/c2/codex,Codex,GPT-6 Astra,3,Close the lid blender by securely placing the lid on top.,False,agent_exited_0,320.89,2100,37,39,,1344664,1283120,4368,2.11696
+v61/c3/codex,Codex,GPT-6 Astra,3,Close the lid blender by securely placing the lid on top.,False,agent_exited_0,269.14,1882,49,35,,1391730,1349364,3412,1.94362
+v61/c2/astra-spec,mini-RUA,GPT-6 Astra,3,Close the lid blender by securely placing the lid on top.,False,ended,435.24,3000,48,61,0.0,724199,497101,3073,2.92173
+v61/c3/astra-spec,mini-RUA,GPT-6 Astra,3,Close the lid blender by securely placing the lid on top.,False,ended,401.68,3000,40,68,0.0,591206,404297,3259,2.43634
+v61/n1/codex-6.2,Codex,GPT-6.2 Astra,3,Close the lid blender by securely placing the lid on top.,True,finished,129.46,702,19,23,,561437,518852,1018,0.58894
+v61/n1/gpt-6.2-astra-spec,mini-RUA,GPT-6.2 Astra,3,Close the lid blender by securely placing the lid on top.,False,finished,74.76,292,8,11,0.0,83114,46882,285,0.32001
+v61/c2/claude-code,Claude Code,Opus 5.5,3,Close the lid blender by securely placing the lid on top.,False,agent_exited_1,978.53,2891,101,123,,6012690,5911482,29253,2.2732
+v61/c2/opus-spec,mini-RUA,Opus 5.5,3,Close the lid blender by securely placing the lid on top.,False,ended,766.52,3000,68,146,0.0,1368313,841560,27059,3.17143
+v62/n1/claude-code-5.6,Claude Code,Opus 5.6,3,Close the lid blender by securely placing the lid on top.,True,finished,189.96,525,20,30,,863524,812587,14480,0.7067623999999999
+v61/n1/opus-5.6-spec,mini-RUA,Opus 5.6,3,Close the lid blender by securely placing the lid on top.,False,finished,567.39,2218,57,170,0.0,1252501,750471,27370,3.0316022000000005
+v61/c2/codex,Codex,GPT-6 Astra,4,Close the cabinet doors.,True,finished,153.79,1198,32,19,,808443,773409,1659,1.2067
+v61/c3/codex,Codex,GPT-6 Astra,4,Close the cabinet doors.,True,finished,137.84,1133,28,15,,612854,582871,2061,0.98575
+v61/c2/astra-spec,mini-RUA,GPT-6 Astra,4,Close the cabinet doors.,False,finished,129.5,985,12,16,0.0,138012,89131,984,0.62714
+v61/c3/astra-spec,mini-RUA,GPT-6 Astra,4,Close the cabinet doors.,True,finished,123.59,1004,10,22,0.0,110653,74675,1696,0.51926
+v61/n1/codex-6.2,Codex,GPT-6.2 Astra,4,Close the cabinet doors.,True,finished,72.35,455,13,13,,273117,247172,637,0.33191
+v61/n1/gpt-6.2-astra-spec,mini-RUA,GPT-6.2 Astra,4,Close the cabinet doors.,True,finished,293.76,2038,13,47,0.0,154740,94148,969,0.56116
+v61/c2/claude-code,Claude Code,Opus 5.5,4,Close the cabinet doors.,False,ended,360.86,3000,25,81,,837667,786348,10704,0.62789
+v61/c2/opus-spec,mini-RUA,Opus 5.5,4,Close the cabinet doors.,False,finished,195.66,1543,12,30,0.0,164599,85707,4830,0.47267
+v62/n1/claude-code-5.6,Claude Code,Opus 5.6,4,Close the cabinet doors.,True,finished,168.62,1122,15,42,,515047,478321,9168,0.46262420000000004
+v61/n1/opus-5.6-spec,mini-RUA,Opus 5.6,4,Close the cabinet doors.,True,finished,175.25,1419,12,30,0.0,165112,86667,5610,0.48518639999999996
+v61/c2/codex,Codex,GPT-6 Astra,5,Close the dishwasher door.,True,finished,81.89,465,24,12,,512816,484937,1615,0.84448
+v61/c3/codex,Codex,GPT-6 Astra,5,Close the dishwasher door.,True,finished,300.33,1941,61,40,,1944619,1895055,5436,2.66249
+v61/c2/astra-spec,mini-RUA,GPT-6 Astra,5,Close the dishwasher door.,False,finished,162.78,1165,17,22,0.0,208810,139712,1125,0.88694
+v61/c3/astra-spec,mini-RUA,GPT-6 Astra,5,Close the dishwasher door.,True,finished,281.27,1880,32,38,0.0,445350,301047,1464,1.81728
+v61/n1/codex-6.2,Codex,GPT-6.2 Astra,5,Close the dishwasher door.,True,finished,76.86,411,11,8,,237452,211195,457,0.31281
+v61/n1/gpt-6.2-astra-spec,mini-RUA,GPT-6.2 Astra,5,Close the dishwasher door.,True,finished,256.43,1029,24,37,0.0,316644,197058,1099,1.07947
+v61/c2/claude-code,Claude Code,Opus 5.5,5,Close the dishwasher door.,False,ended,376.6,3000,33,58,,1160270,1116868,10895,0.65822
+v61/c2/opus-spec,mini-RUA,Opus 5.5,5,Close the dishwasher door.,False,ended,339.58,3000,20,55,0.0,308777,174470,7737,0.80825
+v62/n1/claude-code-5.6,Claude Code,Opus 5.6,5,Close the dishwasher door.,True,finished,51.93,230,10,16,,278924,254449,3476,0.2427648
+v61/n1/opus-5.6-spec,mini-RUA,Opus 5.6,5,Close the dishwasher door.,True,finished,85.31,382,10,15,0.0,129461,69751,3524,0.3523872
+v61/c2/codex,Codex,GPT-6 Astra,6,Close the right drawer.,False,finished,27.42,112,12,4,,222823,200487,786,0.46315
+v61/c3/codex,Codex,GPT-6 Astra,6,Close the right drawer.,False,finished,70.63,472,19,10,,371975,347547,1299,0.65678
+v61/c2/astra-spec,mini-RUA,GPT-6 Astra,6,Close the right drawer.,True,finished,38.44,214,5,4,0.0,42133,25550,382,0.21048
+v61/c3/astra-spec,mini-RUA,GPT-6 Astra,6,Close the right drawer.,True,finished,38.32,249,4,3,0.0,30251,15863,387,0.17909
+v61/n1/codex-6.2,Codex,GPT-6.2 Astra,6,Close the right drawer.,True,finished,45.85,181,14,4,,262958,241237,454,0.28842
+v61/n1/gpt-6.2-astra-spec,mini-RUA,GPT-6.2 Astra,6,Close the right drawer.,True,finished,51.1,198,4,3,0.0,30136,13354,125,0.1446
+v61/c2/claude-code,Claude Code,Opus 5.5,6,Close the right drawer.,False,finished,40.43,271,7,5,,136162,124539,1252,0.10805
+v61/c2/opus-spec,mini-RUA,Opus 5.5,6,Close the right drawer.,False,finished,43.24,186,4,6,0.0,35679,11236,1209,0.13308
+v62/n1/claude-code-5.6,Claude Code,Opus 5.6,6,Close the right drawer.,True,finished,45.91,201,9,15,,241249,206877,2898,0.2711774
+v61/n1/opus-5.6-spec,mini-RUA,Opus 5.6,6,Close the right drawer.,True,finished,41.37,138,6,10,0.0,65762,32431,1405,0.1806842
+v61/c2/codex,Codex,GPT-6 Astra,7,Close the lid of the electric kettle.,True,finished,56.0,205,16,11,,360786,330564,1875,0.72653
+v61/c3/codex,Codex,GPT-6 Astra,7,Close the lid of the electric kettle.,True,finished,52.61,227,16,12,,338895,310511,1544,0.67155
+v61/c2/astra-spec,mini-RUA,GPT-6 Astra,7,Close the lid of the electric kettle.,True,finished,46.92,149,8,7,0.0,82911,51693,616,0.39467
+v61/c3/astra-spec,mini-RUA,GPT-6 Astra,7,Close the lid of the electric kettle.,True,finished,35.05,128,6,5,0.0,56434,37599,541,0.253
+v61/n1/codex-6.2,Codex,GPT-6.2 Astra,7,Close the lid of the electric kettle.,True,finished,44.17,283,8,4,,164679,140439,355,0.2643
+v61/n1/gpt-6.2-astra-spec,mini-RUA,GPT-6.2 Astra,7,Close the lid of the electric kettle.,False,finished,47.09,111,6,5,0.0,56307,33431,193,0.2041
+v61/c2/claude-code,Claude Code,Opus 5.5,7,Close the lid of the electric kettle.,True,finished,118.71,665,16,28,,421785,386646,4843,0.34985
+v61/c2/opus-spec,mini-RUA,Opus 5.5,7,Close the lid of the electric kettle.,True,finished,95.51,503,7,24,0.0,86051,46244,3553,0.25625
+v62/n1/claude-code-5.6,Claude Code,Opus 5.6,7,Close the lid of the electric kettle.,True,finished,59.49,196,12,13,,339309,312293,4124,0.2799946000000001
+v61/n1/opus-5.6-spec,mini-RUA,Opus 5.6,7,Close the lid of the electric kettle.,True,finished,75.95,205,9,15,0.0,111674,56115,3960,0.340067
+v61/c2/codex,Codex,GPT-6 Astra,8,Close the fridge doors.,True,finished,102.19,730,25,15,,537757,509102,1766,0.88395
+v61/c3/codex,Codex,GPT-6 Astra,8,Close the fridge doors.,False,finished,99.38,724,25,15,,528544,500620,1560,0.85786
+v61/c2/astra-spec,mini-RUA,GPT-6 Astra,8,Close the fridge doors.,True,finished,122.34,917,11,13,0.0,126981,89038,667,0.50182
+v61/c3/astra-spec,mini-RUA,GPT-6 Astra,8,Close the fridge doors.,True,finished,94.87,659,9,11,0.0,95491,61930,661,0.43059
+v61/n1/codex-6.2,Codex,GPT-6.2 Astra,8,Close the fridge doors.,True,finished,98.49,653,15,21,,328468,300576,722,0.37225
+v61/n1/gpt-6.2-astra-spec,mini-RUA,GPT-6.2 Astra,8,Close the fridge doors.,True,finished,104.97,752,5,15,0.0,42509,22449,358,0.18378
+v61/c2/claude-code,Claude Code,Opus 5.5,8,Close the fridge doors.,False,ended,365.92,3000,28,49,,979617,928492,10555,0.65237
+v61/c2/opus-spec,mini-RUA,Opus 5.5,8,Close the fridge doors.,False,ended,389.88,3000,23,52,0.0,367285,219013,7970,0.88417
+v62/n1/claude-code-5.6,Claude Code,Opus 5.6,8,Close the fridge doors.,True,finished,167.21,1022,22,44,,869815,820206,8889,0.5898221999999999
+v61/n1/opus-5.6-spec,mini-RUA,Opus 5.6,8,Close the fridge doors.,True,finished,107.01,558,13,22,0.0,176420,95136,3180,0.45092820000000006
+v61/c2/codex,Codex,GPT-6 Astra,9,Fully close the fridge drawer.,True,finished,27.43,125,12,4,,220553,198885,829,0.45702
+v61/c3/codex,Codex,GPT-6 Astra,9,Fully close the fridge drawer.,True,finished,48.04,294,16,7,,313602,289935,734,0.5633
+v61/c2/astra-spec,mini-RUA,GPT-6 Astra,9,Fully close the fridge drawer.,True,finished,45.45,163,7,6,0.0,72581,51608,690,0.29584
+v61/c3/astra-spec,mini-RUA,GPT-6 Astra,9,Fully close the fridge drawer.,True,finished,53.71,346,6,5,0.0,56328,37513,700,0.26066
+v61/n1/codex-6.2,Codex,GPT-6.2 Astra,9,Fully close the fridge drawer.,True,finished,68.98,468,15,13,,289046,266609,562,0.30862
+v61/n1/gpt-6.2-astra-spec,mini-RUA,GPT-6.2 Astra,9,Fully close the fridge drawer.,True,finished,29.42,155,3,2,0.0,20541,6721,104,0.11741
+v61/c2/claude-code,Claude Code,Opus 5.5,9,Fully close the fridge drawer.,True,finished,201.24,1340,34,34,,933365,906565,4883,0.41291
+v61/c2/opus-spec,mini-RUA,Opus 5.5,9,Fully close the fridge drawer.,True,finished,55.8,331,5,7,0.0,49789,21298,1598,0.16055
+v62/n1/claude-code-5.6,Claude Code,Opus 5.6,9,Fully close the fridge drawer.,True,finished,61.28,275,13,13,,375968,347596,3721,0.2857732
+v61/n1/opus-5.6-spec,mini-RUA,Opus 5.6,9,Fully close the fridge drawer.,True,finished,45.65,223,6,12,0.0,67087,33236,1815,0.19142520000000002
+v61/c2/codex,Codex,GPT-6 Astra,10,Close the microwave door.,True,finished,99.69,867,22,13,,467909,441024,1420,0.78087
+v61/c3/codex,Codex,GPT-6 Astra,10,Close the microwave door.,True,finished,58.92,438,15,7,,291479,266600,1223,0.57654
+v61/c2/astra-spec,mini-RUA,GPT-6 Astra,10,Close the microwave door.,True,finished,116.47,1190,8,13,0.0,83471,51892,645,0.39993
+v61/c3/astra-spec,mini-RUA,GPT-6 Astra,10,Close the microwave door.,True,finished,100.12,794,9,10,0.0,95475,61911,636,0.42935
+v61/n1/codex-6.2,Codex,GPT-6.2 Astra,10,Close the microwave door.,True,finished,51.07,371,10,9,,199210,175760,473,0.27682
+v61/n1/gpt-6.2-astra-spec,mini-RUA,GPT-6.2 Astra,10,Close the microwave door.,True,finished,48.24,182,6,6,0.0,56181,33294,215,0.20501
+v61/c2/claude-code,Claude Code,Opus 5.5,10,Close the microwave door.,False,finished,63.21,372,10,11,,222322,205632,2400,0.17256
+v61/c2/opus-spec,mini-RUA,Opus 5.5,10,Close the microwave door.,False,finished,109.05,900,6,16,0.0,66597,32960,2512,0.20447
+v62/n1/claude-code-5.6,Claude Code,Opus 5.6,10,Close the microwave door.,True,finished,100.89,618,15,24,,502487,468633,4948,0.36192660000000004
+v61/n1/opus-5.6-spec,mini-RUA,Opus 5.6,10,Close the microwave door.,True,finished,58.43,211,7,14,0.0,85010,46540,2686,0.232274
+v61/c2/codex,Codex,GPT-6 Astra,11,Close the oven door.,True,finished,136.35,983,31,21,,690630,660712,1877,1.05374
+v61/c3/codex,Codex,GPT-6 Astra,11,Close the oven door.,False,finished,195.62,1054,35,27,,948603,910132,2117,1.40069
+v61/c2/astra-spec,mini-RUA,GPT-6 Astra,11,Close the oven door.,True,finished,133.06,721,16,17,0.0,194703,128065,763,0.83259
+v61/c3/astra-spec,mini-RUA,GPT-6 Astra,11,Close the oven door.,False,ended,412.44,3000,33,53,0.0,461284,316137,1962,1.86571
+v61/n1/codex-6.2,Codex,GPT-6.2 Astra,11,Close the oven door.,True,finished,77.06,472,12,12,,291543,259804,464,0.37639
+v61/n1/gpt-6.2-astra-spec,mini-RUA,GPT-6.2 Astra,11,Close the oven door.,True,finished,98.6,525,8,12,0.0,82633,46453,276,0.31906
+v61/c2/claude-code,Claude Code,Opus 5.5,11,Close the oven door.,False,finished,103.09,749,12,17,,278898,260236,2849,0.20231
+v61/c2/opus-spec,mini-RUA,Opus 5.5,11,Close the oven door.,False,finished,308.06,1296,14,26,0.0,195779,108863,3486,0.48557
+v62/n1/claude-code-5.6,Claude Code,Opus 5.6,11,Close the oven door.,False,ended,368.3,3000,26,84,,1246707,1176688,13222,0.8498205999999999
+v61/n1/opus-5.6-spec,mini-RUA,Opus 5.6,11,Close the oven door.,True,finished,215.78,958,13,19,0.0,183818,99353,10427,0.6109965999999999
+v61/c2/codex,Codex,GPT-6 Astra,12,Close the stand mixer head.,True,finished,141.94,1037,32,18,,766921,733873,2180,1.17335
+v61/c3/codex,Codex,GPT-6 Astra,12,Close the stand mixer head.,True,finished,164.49,1281,33,17,,793556,761117,2279,1.19946
+v61/c2/astra-spec,mini-RUA,GPT-6 Astra,12,Close the stand mixer head.,True,finished,98.85,849,10,10,0.0,110378,74584,699,0.46747
+v61/c3/astra-spec,mini-RUA,GPT-6 Astra,12,Close the stand mixer head.,True,finished,111.81,879,12,12,0.0,137808,89080,665,0.60961
+v61/n1/codex-6.2,Codex,GPT-6.2 Astra,12,Close the stand mixer head.,True,finished,26.78,204,6,5,,117886,95341,370,0.2333
+v61/n1/gpt-6.2-astra-spec,mini-RUA,GPT-6.2 Astra,12,Close the stand mixer head.,True,finished,89.65,588,7,6,0.0,72466,46560,218,0.23459
+v61/c2/claude-code,Claude Code,Opus 5.5,12,Close the stand mixer head.,True,finished,136.49,1290,14,22,,347991,326165,3526,0.24486
+v61/c2/opus-spec,mini-RUA,Opus 5.5,12,Close the stand mixer head.,True,finished,44.98,293,3,8,0.0,24588,6018,1469,0.11024
+v62/n1/claude-code-5.6,Claude Code,Opus 5.6,12,Close the stand mixer head.,True,finished,69.73,276,11,17,,317503,292314,4857,0.2815258
+v61/n1/opus-5.6-spec,mini-RUA,Opus 5.6,12,Close the stand mixer head.,True,finished,65.49,364,8,14,0.0,97397,47802,2054,0.2729764
+v61/c2/codex,Codex,GPT-6 Astra,13,Close the toaster oven door.,True,finished,140.48,1070,22,21,,580097,541845,3143,1.08152
+v61/c3/codex,Codex,GPT-6 Astra,13,Close the toaster oven door.,True,finished,65.67,364,14,12,,325540,295126,1371,0.66782
+v61/c2/astra-spec,mini-RUA,GPT-6 Astra,13,Close the toaster oven door.,False,finished,120.06,684,15,20,0.0,183027,127756,909,0.72592
+v61/c3/astra-spec,mini-RUA,GPT-6 Astra,13,Close the toaster oven door.,True,finished,69.96,393,9,8,0.0,95276,61859,547,0.42338
+v61/n1/codex-6.2,Codex,GPT-6.2 Astra,13,Close the toaster oven door.,False,finished,78.04,524,16,15,,343605,316007,610,0.37159
+v61/n1/gpt-6.2-astra-spec,mini-RUA,GPT-6.2 Astra,13,Close the toaster oven door.,True,finished,234.45,1426,18,55,0.0,228263,144302,1338,0.78293
+v61/c2/claude-code,Claude Code,Opus 5.5,13,Close the toaster oven door.,False,finished,666.05,2428,57,139,,3012740,2932325,26206,1.51255
+v61/c2/opus-spec,mini-RUA,Opus 5.5,13,Close the toaster oven door.,True,finished,157.48,1112,10,46,0.0,133131,70938,5055,0.39568
+v62/n1/claude-code-5.6,Claude Code,Opus 5.6,13,Close the toaster oven door.,True,finished,112.9,607,14,16,,484367,449200,6865,0.40294700000000006
+v61/n1/opus-5.6-spec,mini-RUA,Opus 5.6,13,Close the toaster oven door.,True,finished,464.19,1721,32,108,0.0,576791,332545,26634,1.7277710000000002
+v61/c2/codex,Codex,GPT-6 Astra,14,Pick the mug from under the coffee machine dispenser and place it on the counter.,True,finished,160.91,777,35,17,,980587,939466,3167,1.50903
+v61/c3/codex,Codex,GPT-6 Astra,14,Pick the mug from under the coffee machine dispenser and place it on the counter.,True,finished,50.12,269,13,13,,269006,241919,1538,0.58969
+v61/c2/astra-spec,mini-RUA,GPT-6 Astra,14,Pick the mug from under the coffee machine dispenser and place it on the counter.,False,finished,189.59,1229,26,46,0.0,348274,239070,1629,1.41256
+v61/c3/astra-spec,mini-RUA,GPT-6 Astra,14,Pick the mug from under the coffee machine dispenser and place it on the counter.,True,finished,66.51,229,11,12,0.0,127188,89219,857,0.51176
+v61/n1/codex-6.2,Codex,GPT-6.2 Astra,14,Pick the mug from under the coffee machine dispenser and place it on the counter.,False,finished,48.45,333,9,10,,197425,170744,452,0.29983
+v61/n1/gpt-6.2-astra-spec,mini-RUA,GPT-6.2 Astra,14,Pick the mug from under the coffee machine dispenser and place it on the counter.,False,finished,208.74,1061,21,41,0.0,270002,168860,945,0.91448
+v61/c2/claude-code,Claude Code,Opus 5.5,14,Pick the mug from under the coffee machine dispenser and place it on the counter.,False,finished,90.51,460,16,18,,397789,366755,3412,0.29673
+v61/c2/opus-spec,mini-RUA,Opus 5.5,14,Pick the mug from under the coffee machine dispenser and place it on the counter.,False,finished,376.02,1745,35,80,0.0,602587,362961,12536,1.42855
+v62/n1/claude-code-5.6,Claude Code,Opus 5.6,14,Pick the mug from under the coffee machine dispenser and place it on the counter.,True,finished,149.12,443,21,38,,874649,825752,10588,0.6213534000000002
+v61/n1/opus-5.6-spec,mini-RUA,Opus 5.6,14,Pick the mug from under the coffee machine dispenser and place it on the counter.,False,finished,147.94,391,14,32,0.0,219938,122953,8351,0.6318416000000001
+v61/c2/codex,Codex,GPT-6 Astra,15,Pick the mug from the counter and place it under the coffee machine dispenser.,False,agent_exited_0,160.71,989,35,17,,904984,866677,2928,1.39615
+v61/c3/codex,Codex,GPT-6 Astra,15,Pick the mug from the counter and place it under the coffee machine dispenser.,False,agent_exited_0,271.91,1383,50,29,,1538726,1491881,4084,2.16453
+v61/c2/astra-spec,mini-RUA,GPT-6 Astra,15,Pick the mug from the counter and place it under the coffee machine dispenser.,False,finished,92.53,469,11,12,0.0,126987,89060,1294,0.53303
+v61/c3/astra-spec,mini-RUA,GPT-6 Astra,15,Pick the mug from the counter and place it under the coffee machine dispenser.,True,finished,84.53,383,10,14,0.0,110822,74861,1614,0.51517
+v61/n1/codex-6.2,Codex,GPT-6.2 Astra,15,Pick the mug from the counter and place it under the coffee machine dispenser.,False,finished,244.92,1511,26,38,,851663,802174,1540,0.77838
+v61/n1/gpt-6.2-astra-spec,mini-RUA,GPT-6.2 Astra,15,Pick the mug from the counter and place it under the coffee machine dispenser.,False,finished,119.21,505,12,24,0.0,138578,82163,571,0.50703
+v61/c2/claude-code,Claude Code,Opus 5.5,15,Pick the mug from the counter and place it under the coffee machine dispenser.,True,finished,323.5,1883,31,61,,1108826,1064559,11765,0.66948
+v61/c2/opus-spec,mini-RUA,Opus 5.5,15,Pick the mug from the counter and place it under the coffee machine dispenser.,False,finished,284.48,1097,29,46,0.0,464074,268748,9575,1.1441
+v62/n1/claude-code-5.6,Claude Code,Opus 5.6,15,Pick the mug from the counter and place it under the coffee machine dispenser.,True,finished,249.74,628,27,46,,1301702,1238002,18352,0.9330864000000001
+v61/n1/opus-5.6-spec,mini-RUA,Opus 5.6,15,Pick the mug from the counter and place it under the coffee machine dispenser.,True,finished,208.54,414,14,24,0.0,194317,108027,14723,0.7068854
+v61/c2/codex,Codex,GPT-6 Astra,16,Lower the heat of the kettle.,False,ended,372.65,3000,61,80,,1876631,1829904,6119,2.60312
+v61/c3/codex,Codex,GPT-6 Astra,16,Lower the heat of the kettle.,False,agent_exited_0,281.31,2249,46,42,,1287376,1246629,4059,1.85705
+v61/c2/astra-spec,mini-RUA,GPT-6 Astra,16,Lower the heat of the kettle.,False,ended,343.94,3000,34,63,0.0,484395,335655,2779,1.962
+v61/c3/astra-spec,mini-RUA,GPT-6 Astra,16,Lower the heat of the kettle.,False,ended,394.56,3000,42,69,0.0,619553,430243,3280,2.48734
+v61/n1/codex-6.2,Codex,GPT-6.2 Astra,16,Lower the heat of the kettle.,False,finished,81.63,589,12,17,,291563,260499,894,0.38847
+v61/n1/gpt-6.2-astra-spec,mini-RUA,GPT-6.2 Astra,16,Lower the heat of the kettle.,False,finished,155.03,609,17,31,0.0,208536,128802,1475,0.74839
+v61/c2/claude-code,Claude Code,Opus 5.5,16,Lower the heat of the kettle.,False,finished,223.33,1041,29,61,,974908,934774,9483,0.57723
+v61/c2/opus-spec,mini-RUA,Opus 5.5,16,Lower the heat of the kettle.,False,ended,523.88,3000,42,104,0.0,838566,501302,16280,1.98892
+v62/n1/claude-code-5.6,Claude Code,Opus 5.6,16,Lower the heat of the kettle.,True,finished,444.68,1673,37,107,,2342819,2249202,28713,1.4921113999999998
+v61/n1/opus-5.6-spec,mini-RUA,Opus 5.6,16,Lower the heat of the kettle.,False,ended,929.36,3000,65,275,1.0,1642683,1004610,55621,4.293126999999999
+v61/c2/codex,Codex,GPT-6 Astra,17,Pick up an ice cube and place it in the glass of coffee.,False,agent_exited_0,362.77,1350,50,63,,1968643,1900319,7486,2.95786
+v61/c3/codex,Codex,GPT-6 Astra,17,Pick up an ice cube and place it in the glass of coffee.,True,finished,64.71,273,14,13,,311922,280198,1638,0.67934
+v61/c2/astra-spec,mini-RUA,GPT-6 Astra,17,Pick up an ice cube and place it in the glass of coffee.,False,budget,471.65,2070,64,113,0.0,1038264,718011,3762,4.10864
+v61/c3/astra-spec,mini-RUA,GPT-6 Astra,17,Pick up an ice cube and place it in the glass of coffee.,False,budget,416.08,1521,64,84,1.0,1034799,713770,3847,4.11641
+v61/n1/codex-6.2,Codex,GPT-6.2 Astra,17,Pick up an ice cube and place it in the glass of coffee.,False,agent_exited_0,124.67,569,22,19,,554234,518717,908,0.52794
+v61/n1/gpt-6.2-astra-spec,mini-RUA,GPT-6.2 Astra,17,Pick up an ice cube and place it in the glass of coffee.,True,finished,79.17,246,11,14,0.0,126780,81537,432,0.41184
+v61/c2/claude-code,Claude Code,Opus 5.5,17,Pick up an ice cube and place it in the glass of coffee.,False,agent_exited_0,391.94,2119,41,57,,1633339,1578479,11948,0.82887
+v61/c2/opus-spec,mini-RUA,Opus 5.5,17,Pick up an ice cube and place it in the glass of coffee.,False,ended,649.34,3000,68,110,0.0,1374802,846123,17377,2.98798
+v62/n1/claude-code-5.6,Claude Code,Opus 5.6,17,Pick up an ice cube and place it in the glass of coffee.,True,finished,118.51,248,15,18,,497435,461929,9508,0.4600458000000001
+v61/n1/opus-5.6-spec,mini-RUA,Opus 5.6,17,Pick up an ice cube and place it in the glass of coffee.,True,finished,134.11,209,13,32,0.0,212000,111677,8105,0.6399694
+v61/c2/codex,Codex,GPT-6 Astra,18,Navigate to the fridge.,False,finished,37.4,106,17,7,,329827,305299,1006,0.60088
+v61/c3/codex,Codex,GPT-6 Astra,18,Navigate to the fridge.,False,finished,32.98,101,15,6,,279434,256699,868,0.52745
+v61/c2/astra-spec,mini-RUA,GPT-6 Astra,18,Navigate to the fridge.,False,finished,29.94,81,5,4,0.0,41929,25413,386,0.20987
+v61/c3/astra-spec,mini-RUA,GPT-6 Astra,18,Navigate to the fridge.,False,finished,27.57,82,5,4,0.0,41942,25426,257,0.20344
+v61/n1/codex-6.2,Codex,GPT-6.2 Astra,18,Navigate to the fridge.,False,finished,42.55,345,10,6,,191332,168801,430,0.26497
+v61/n1/gpt-6.2-astra-spec,mini-RUA,GPT-6.2 Astra,18,Navigate to the fridge.,False,finished,33.07,103,4,3,0.0,30071,13309,120,0.14422
+v61/c2/claude-code,Claude Code,Opus 5.5,18,Navigate to the fridge.,False,finished,100.75,684,21,11,,481889,452807,2560,0.28713
+v61/c2/opus-spec,mini-RUA,Opus 5.5,18,Navigate to the fridge.,False,finished,58.57,161,6,9,0.0,66104,32712,1432,0.18165
+v62/n1/claude-code-5.6,Claude Code,Opus 5.6,18,Navigate to the fridge.,True,finished,68.21,248,12,17,,345378,318338,4734,0.29352359999999994
+v61/n1/opus-5.6-spec,mini-RUA,Opus 5.6,18,Navigate to the fridge.,True,finished,60.91,211,10,14,0.0,128563,68132,1963,0.3244864
+v61/c2/codex,Codex,GPT-6 Astra,19,Open the blender by taking off the lid and placing it on the counter.,True,finished,168.22,829,39,30,,1077787,1039117,3293,1.59047
+v61/c3/codex,Codex,GPT-6 Astra,19,Open the blender by taking off the lid and placing it on the counter.,True,finished,78.45,560,19,11,,417920,389403,1087,0.72892
+v61/c2/astra-spec,mini-RUA,GPT-6 Astra,19,Open the blender by taking off the lid and placing it on the counter.,False,ended,363.68,3000,39,81,0.0,568185,398407,2814,2.23689
+v61/c3/astra-spec,mini-RUA,GPT-6 Astra,19,Open the blender by taking off the lid and placing it on the counter.,False,ended,460.62,3000,52,98,0.0,800095,550126,4082,3.25392
+v61/n1/codex-6.2,Codex,GPT-6.2 Astra,19,Open the blender by taking off the lid and placing it on the counter.,True,finished,45.78,278,11,10,,235353,209147,488,0.31283
+v61/n1/gpt-6.2-astra-spec,mini-RUA,GPT-6.2 Astra,19,Open the blender by taking off the lid and placing it on the counter.,False,ended,509.11,3000,54,94,0.0,848496,558216,2191,2.63317
+v61/c2/claude-code,Claude Code,Opus 5.5,19,Open the blender by taking off the lid and placing it on the counter.,True,finished,281.08,1197,33,47,,1315357,1266404,10178,0.70154
+v61/c2/opus-spec,mini-RUA,Opus 5.5,19,Open the blender by taking off the lid and placing it on the counter.,False,ended,554.24,3000,47,132,0.0,875253,536721,18352,2.04636
+v62/n1/claude-code-5.6,Claude Code,Opus 5.6,19,Open the blender by taking off the lid and placing it on the counter.,True,finished,173.67,735,23,46,,976002,909371,10929,0.7335632000000001
+v61/n1/opus-5.6-spec,mini-RUA,Opus 5.6,19,Open the blender by taking off the lid and placing it on the counter.,True,finished,96.85,271,13,24,0.0,194248,105172,4529,0.5148744
+v61/c2/codex,Codex,GPT-6 Astra,20,Open the cabinet doors.,False,ended,706.87,3000,97,91,,4255806,4181976,11339,5.48723
+v61/c3/codex,Codex,GPT-6 Astra,20,Open the cabinet doors.,False,ended,663.31,3000,109,110,,4515821,4447399,9617,5.61247
+v61/c2/astra-spec,mini-RUA,GPT-6 Astra,20,Open the cabinet doors.,False,budget,481.56,2695,61,93,0.0,1010346,702484,5136,4.0379
+v61/c3/astra-spec,mini-RUA,GPT-6 Astra,20,Open the cabinet doors.,False,budget,477.36,2894,63,108,0.0,1042529,734047,5156,4.07667
+v61/n1/codex-6.2,Codex,GPT-6.2 Astra,20,Open the cabinet doors.,False,agent_exited_0,264.54,1518,29,49,,964906,912764,2472,0.88112
+v61/n1/gpt-6.2-astra-spec,mini-RUA,GPT-6.2 Astra,20,Open the cabinet doors.,True,finished,376.7,2624,31,86,0.0,438981,286400,2386,1.43065
+v61/c2/claude-code,Claude Code,Opus 5.5,20,Open the cabinet doors.,False,ended,641.05,3000,72,148,,3568380,3491569,22559,1.5334
+v61/c2/opus-spec,mini-RUA,Opus 5.5,20,Open the cabinet doors.,False,finished,322.52,1908,28,58,0.0,450854,258765,9218,1.12126
+v62/n1/claude-code-5.6,Claude Code,Opus 5.6,20,Open the cabinet doors.,False,agent_exited_1,463.95,2167,38,66,,2425951,2325480,25039,1.468157
+v61/n1/opus-5.6-spec,mini-RUA,Opus 5.6,20,Open the cabinet doors.,False,ended,545.04,3000,51,147,0.0,1002932,623818,23457,2.3597175999999993
+v61/c2/codex,Codex,GPT-6 Astra,21,Open the dishwasher door.,False,agent_exited_0,524.81,2736,80,59,,3014994,2954549,6350,3.8765
+v61/c3/codex,Codex,GPT-6 Astra,21,Open the dishwasher door.,False,ended,551.39,3000,80,105,,2809964,2753433,9616,3.79954
+v61/c2/astra-spec,mini-RUA,GPT-6 Astra,21,Open the dishwasher door.,True,ended,327.59,3000,32,43,0.0,441805,300028,1380,1.7868
+v61/c3/astra-spec,mini-RUA,GPT-6 Astra,21,Open the dishwasher door.,False,ended,398.6,3000,44,76,0.0,654231,448100,2317,2.62526
+v61/n1/codex-6.2,Codex,GPT-6.2 Astra,21,Open the dishwasher door.,True,finished,80.1,463,15,21,,364893,332125,722,0.42387
+v61/n1/gpt-6.2-astra-spec,mini-RUA,GPT-6.2 Astra,21,Open the dishwasher door.,True,ended,543.74,3000,62,97,0.0,998843,659257,2449,3.07835
+v61/c2/claude-code,Claude Code,Opus 5.5,21,Open the dishwasher door.,False,ended,759.65,3000,73,152,,4359822,4275392,22687,1.73082
+v61/c2/opus-spec,mini-RUA,Opus 5.5,21,Open the dishwasher door.,False,ended,451.02,3000,33,106,0.0,566560,334398,13102,1.40468
+v62/n1/claude-code-5.6,Claude Code,Opus 5.6,21,Open the dishwasher door.,True,ended,497.51,3000,40,99,,2788433,2678584,27164,1.6281618
+v61/n1/opus-5.6-spec,mini-RUA,Opus 5.6,21,Open the dishwasher door.,True,ended,616.76,3000,44,148,0.0,879649,522912,31427,2.3923254000000003
+v61/c2/codex,Codex,GPT-6 Astra,22,Open the right drawer.,False,finished,88.64,366,22,12,,517420,486266,1838,0.88971
+v61/c3/codex,Codex,GPT-6 Astra,22,Open the right drawer.,False,ended,673.98,3000,99,101,,3938601,3874983,9840,5.00316
+v61/c2/astra-spec,mini-RUA,GPT-6 Astra,22,Open the right drawer.,False,ended,481.58,3000,52,70,0.0,803772,552870,3288,3.22629
+v61/c3/astra-spec,mini-RUA,GPT-6 Astra,22,Open the right drawer.,False,ended,494.73,3000,57,77,0.0,903772,626742,4036,3.59884
+v61/n1/codex-6.2,Codex,GPT-6.2 Astra,22,Open the right drawer.,False,finished,532.26,1987,48,62,,2334342,2250259,2921,1.68961
+v61/n1/gpt-6.2-astra-spec,mini-RUA,GPT-6.2 Astra,22,Open the right drawer.,False,ended,493.14,3000,45,117,0.0,684325,444488,3350,2.23049
+v61/c2/claude-code,Claude Code,Opus 5.5,22,Open the right drawer.,False,finished,302.52,1032,41,71,,1618718,1568226,12713,0.82028
+v61/c2/opus-spec,mini-RUA,Opus 5.5,22,Open the right drawer.,False,ended,517.12,3000,40,69,0.0,697294,413356,13350,1.66694
+v62/n1/claude-code-5.6,Claude Code,Opus 5.6,22,Open the right drawer.,True,finished,129.13,290,12,17,,403647,367639,10560,0.4647438
+v61/n1/opus-5.6-spec,mini-RUA,Opus 5.6,22,Open the right drawer.,True,finished,754.4,1287,38,100,0.0,760543,451888,54148,2.6011215999999995
+v61/c2/codex,Codex,GPT-6 Astra,23,Press the button to open the lid of the electric kettle.,True,finished,37.17,159,11,7,,217062,191672,1382,0.51467
+v61/c3/codex,Codex,GPT-6 Astra,23,Press the button to open the lid of the electric kettle.,True,finished,43.18,229,14,4,,278326,253302,1167,0.56189
+v61/c2/astra-spec,mini-RUA,GPT-6 Astra,23,Press the button to open the lid of the electric kettle.,False,finished,58.75,159,8,7,0.0,83097,51824,1043,0.4167
+v61/c3/astra-spec,mini-RUA,GPT-6 Astra,23,Press the button to open the lid of the electric kettle.,True,finished,49.99,215,6,6,0.0,56743,37806,921,0.27323
+v61/n1/codex-6.2,Codex,GPT-6.2 Astra,23,Press the button to open the lid of the electric kettle.,False,finished,24.27,76,9,4,,174441,151405,341,0.25849
+v61/n1/gpt-6.2-astra-spec,mini-RUA,GPT-6.2 Astra,23,Press the button to open the lid of the electric kettle.,False,finished,38.39,159,5,4,0.0,42313,22404,428,0.18535
+v61/c2/claude-code,Claude Code,Opus 5.5,23,Press the button to open the lid of the electric kettle.,False,finished,30.56,108,7,7,,140974,128185,1426,0.11809
+v61/c2/opus-spec,mini-RUA,Opus 5.5,23,Press the button to open the lid of the electric kettle.,False,finished,54.5,190,5,7,0.0,49756,20193,2086,0.17542
+v62/n1/claude-code-5.6,Claude Code,Opus 5.6,23,Press the button to open the lid of the electric kettle.,False,finished,50.06,137,9,9,,234422,212508,3544,0.2229336
+v61/n1/opus-5.6-spec,mini-RUA,Opus 5.6,23,Press the button to open the lid of the electric kettle.,True,finished,83.56,424,9,19,0.0,115645,57261,3247,0.3384752
+v61/c2/codex,Codex,GPT-6 Astra,24,Open the fridge doors.,False,ended,623.64,3000,96,81,,3587854,3524386,8700,4.59407
+v61/c3/codex,Codex,GPT-6 Astra,24,Open the fridge doors.,False,ended,605.14,3000,83,85,,3060310,3001254,8052,3.99441
+v61/c2/astra-spec,mini-RUA,GPT-6 Astra,24,Open the fridge doors.,False,ended,459.22,3000,44,79,0.0,661640,453268,3482,2.71109
+v61/c3/astra-spec,mini-RUA,GPT-6 Astra,24,Open the fridge doors.,False,ended,428.46,3000,36,81,0.0,522041,355639,2752,2.15726
+v61/n1/codex-6.2,Codex,GPT-6.2 Astra,24,Open the fridge doors.,False,agent_exited_1,799.92,2741,54,90,,2898586,2806770,4844,2.051
+v61/n1/gpt-6.2-astra-spec,mini-RUA,GPT-6.2 Astra,24,Open the fridge doors.,False,finished,378.49,2434,31,68,0.0,435239,283746,1946,1.40328
+v61/c2/claude-code,Claude Code,Opus 5.5,24,Open the fridge doors.,False,ended,643.24,3000,56,127,,2642563,2559921,20909,1.34326
+v61/c2/opus-spec,mini-RUA,Opus 5.5,24,Open the fridge doors.,False,ended,704.84,3000,56,152,0.0,1100069,671031,23522,2.60783
+v62/n1/claude-code-5.6,Claude Code,Opus 5.6,24,Open the fridge doors.,True,finished,301.14,1540,34,67,,1879714,1801755,15804,1.0661580000000004
+v61/n1/opus-5.6-spec,mini-RUA,Opus 5.6,24,Open the fridge doors.,False,ended,475.96,3000,35,104,0.0,610605,370744,18214,1.5477908
+v61/c2/codex,Codex,GPT-6 Astra,25,Fully open the fridge drawer.,True,finished,71.83,429,20,12,,444717,415967,1813,0.79412
+v61/c3/codex,Codex,GPT-6 Astra,25,Fully open the fridge drawer.,True,finished,116.1,917,19,19,,522821,482908,1816,0.97284
+v61/c2/astra-spec,mini-RUA,GPT-6 Astra,25,Fully open the fridge drawer.,True,finished,176.47,1066,20,41,1.0,257041,169090,2167,1.15695
+v61/c3/astra-spec,mini-RUA,GPT-6 Astra,25,Fully open the fridge drawer.,False,ended,333.93,3000,32,79,0.0,450278,305688,2655,1.88434
+v61/n1/codex-6.2,Codex,GPT-6.2 Astra,25,Fully open the fridge drawer.,True,finished,29.44,211,6,3,,117609,95128,280,0.2291
+v61/n1/gpt-6.2-astra-spec,mini-RUA,GPT-6.2 Astra,25,Fully open the fridge drawer.,True,finished,55.87,388,6,12,0.0,56419,33465,413,0.21354
+v61/c2/claude-code,Claude Code,Opus 5.5,25,Fully open the fridge drawer.,True,finished,103.12,640,20,18,,481719,460899,3364,0.26352
+v61/c2/opus-spec,mini-RUA,Opus 5.5,25,Fully open the fridge drawer.,True,finished,107.27,473,11,19,0.0,150633,84246,4023,0.39598
+v62/n1/claude-code-5.6,Claude Code,Opus 5.6,25,Fully open the fridge drawer.,True,finished,87.05,319,13,19,,383591,353754,5904,0.3379898
+v61/n1/opus-5.6-spec,mini-RUA,Opus 5.6,25,Fully open the fridge drawer.,True,finished,133.3,400,12,22,0.0,182358,93075,7898,0.582413
+v61/c2/codex,Codex,GPT-6 Astra,26,Open the microwave door.,False,finished,113.14,595,30,23,,734895,701257,1711,1.12319
+v61/c3/codex,Codex,GPT-6 Astra,26,Open the microwave door.,False,finished,244.96,1819,27,29,,835411,786881,4546,1.49948
+v61/c2/astra-spec,mini-RUA,GPT-6 Astra,26,Open the microwave door.,False,finished,208.82,1381,28,41,0.0,378425,254484,1560,1.57189
+v61/c3/astra-spec,mini-RUA,GPT-6 Astra,26,Open the microwave door.,False,finished,102.43,572,16,26,0.0,195545,128522,989,0.8482
+v61/n1/codex-6.2,Codex,GPT-6.2 Astra,26,Open the microwave door.,False,finished,293.46,1434,34,32,,1322086,1260389,1986,1.07717
+v61/n1/gpt-6.2-astra-spec,mini-RUA,GPT-6.2 Astra,26,Open the microwave door.,True,finished,93.49,655,10,25,0.0,110585,68112,508,0.38735
+v61/c2/claude-code,Claude Code,Opus 5.5,26,Open the microwave door.,False,ended,465.24,3000,51,88,,2121270,2070912,12693,0.91973
+v61/c2/opus-spec,mini-RUA,Opus 5.5,26,Open the microwave door.,False,ended,647.7,3000,55,187,0.0,1104816,687869,22975,2.54115
+v62/n1/claude-code-5.6,Claude Code,Opus 5.6,26,Open the microwave door.,False,ended,577.1,3000,41,83,,2628003,2527591,31872,1.6449361999999996
+v61/n1/opus-5.6-spec,mini-RUA,Opus 5.6,26,Open the microwave door.,True,finished,312.37,1402,31,63,0.0,599335,370168,15388,1.4449116
+v61/c2/codex,Codex,GPT-6 Astra,27,Open the oven door.,True,finished,68.08,408,19,9,,392591,366612,1258,0.6893
+v61/c3/codex,Codex,GPT-6 Astra,27,Open the oven door.,False,agent_exited_0,413.28,2312,66,55,,2179002,2129752,5008,2.87265
+v61/c2/astra-spec,mini-RUA,GPT-6 Astra,27,Open the oven door.,True,finished,85.62,579,10,10,0.0,109619,74026,374,0.44866
+v61/c3/astra-spec,mini-RUA,GPT-6 Astra,27,Open the oven door.,True,finished,83.33,431,11,13,0.0,126830,88944,510,0.4933
+v61/n1/codex-6.2,Codex,GPT-6.2 Astra,27,Open the oven door.,True,finished,44.21,212,12,6,,239859,215352,423,0.29912
+v61/n1/gpt-6.2-astra-spec,mini-RUA,GPT-6.2 Astra,27,Open the oven door.,True,finished,67.77,281,9,8,0.0,94761,55782,227,0.34322
+v61/c2/claude-code,Claude Code,Opus 5.5,27,Open the oven door.,False,finished,120.21,725,15,31,,380267,357757,4115,0.26637
+v61/c2/opus-spec,mini-RUA,Opus 5.5,27,Open the oven door.,True,finished,254.48,1333,23,55,0.0,360387,212036,6651,0.85431
+v62/n1/claude-code-5.6,Claude Code,Opus 5.6,27,Open the oven door.,True,finished,258.3,1270,24,57,,1169130,1104915,13817,0.8183499999999999
+v61/n1/opus-5.6-spec,mini-RUA,Opus 5.6,27,Open the oven door.,True,finished,668.9,2977,46,120,3.0,922034,548766,32461,2.4849582000000003
+v61/c2/codex,Codex,GPT-6 Astra,28,Open the stand mixer head.,True,finished,175.26,914,39,21,,1010085,972738,2855,1.48896
+v61/c3/codex,Codex,GPT-6 Astra,28,Open the stand mixer head.,False,finished,64.86,355,18,12,,386616,359509,1088,0.68498
+v61/c2/astra-spec,mini-RUA,GPT-6 Astra,28,Open the stand mixer head.,False,finished,332.04,2928,29,59,0.0,397869,270545,2415,1.66454
+v61/c3/astra-spec,mini-RUA,GPT-6 Astra,28,Open the stand mixer head.,False,finished,90.29,489,12,13,0.0,137237,88740,1006,0.62401
+v61/n1/codex-6.2,Codex,GPT-6.2 Astra,28,Open the stand mixer head.,False,finished,49.34,342,9,9,,198091,170898,480,0.3051
+v61/n1/gpt-6.2-astra-spec,mini-RUA,GPT-6.2 Astra,28,Open the stand mixer head.,False,finished,89.71,436,11,26,0.0,127389,81945,693,0.42405
+v61/c2/claude-code,Claude Code,Opus 5.5,28,Open the stand mixer head.,False,finished,430.64,1790,52,118,,2464846,2391126,15215,1.15102
+v61/c2/opus-spec,mini-RUA,Opus 5.5,28,Open the stand mixer head.,False,finished,260.31,1176,22,103,0.0,352046,204490,9295,0.90413
+v62/n1/claude-code-5.6,Claude Code,Opus 5.6,28,Open the stand mixer head.,True,finished,115.59,335,17,33,,612643,574905,8360,0.470837
+v61/n1/opus-5.6-spec,mini-RUA,Opus 5.6,28,Open the stand mixer head.,True,finished,145.08,740,16,46,0.0,230560,125877,5580,0.6146853999999999
+v61/c2/codex,Codex,GPT-6 Astra,29,Open the toaster oven door.,False,finished,123.1,934,24,16,,576221,542752,2121,0.98349
+v61/c3/codex,Codex,GPT-6 Astra,29,Open the toaster oven door.,False,finished,169.28,829,46,36,,1187555,1150613,3021,1.67108
+v61/c2/astra-spec,mini-RUA,GPT-6 Astra,29,Open the toaster oven door.,False,finished,65.01,492,8,12,0.0,83185,51752,719,0.40203
+v61/c3/astra-spec,mini-RUA,GPT-6 Astra,29,Open the toaster oven door.,False,finished,68.82,291,9,10,0.0,95155,61742,1330,0.46237
+v61/n1/codex-6.2,Codex,GPT-6.2 Astra,29,Open the toaster oven door.,False,finished,53.76,375,11,9,,240847,214571,426,0.31308
+v61/n1/gpt-6.2-astra-spec,mini-RUA,GPT-6.2 Astra,29,Open the toaster oven door.,True,finished,120.5,762,14,29,0.0,166738,104297,622,0.56613
+v61/c2/claude-code,Claude Code,Opus 5.5,29,Open the toaster oven door.,False,finished,125.42,725,19,26,,524583,497395,4910,0.33358
+v61/c2/opus-spec,mini-RUA,Opus 5.5,29,Open the toaster oven door.,False,finished,93.15,351,10,15,0.0,129371,69608,2845,0.33911
+v62/n1/claude-code-5.6,Claude Code,Opus 5.6,29,Open the toaster oven door.,True,finished,121.34,588,17,31,,593668,554864,7551,0.4559788
+v61/n1/opus-5.6-spec,mini-RUA,Opus 5.6,29,Open the toaster oven door.,True,finished,156.09,542,17,40,0.0,248541,137730,7554,0.6838829999999999
+v61/c2/codex,Codex,GPT-6 Astra,30,Add the marshmallow to the tupperware that contains the kebab skewer.,False,finished,168.51,555,38,25,,1021883,982161,2773,1.51803
+v61/c3/codex,Codex,GPT-6 Astra,30,Add the marshmallow to the tupperware that contains the kebab skewer.,False,finished,125.18,549,22,27,,609472,568936,2611,1.10485
+v61/c2/astra-spec,mini-RUA,GPT-6 Astra,30,Add the marshmallow to the tupperware that contains the kebab skewer.,True,finished,262.58,1469,29,67,0.0,398194,270773,2528,1.67138
+v61/c3/astra-spec,mini-RUA,GPT-6 Astra,30,Add the marshmallow to the tupperware that contains the kebab skewer.,False,finished,198.13,1048,20,33,0.0,257549,171050,2143,1.14319
+v61/n1/codex-6.2,Codex,GPT-6.2 Astra,30,Add the marshmallow to the tupperware that contains the kebab skewer.,True,finished,99.75,681,14,14,,375938,338983,741,0.46087
+v61/n1/gpt-6.2-astra-spec,mini-RUA,GPT-6.2 Astra,30,Add the marshmallow to the tupperware that contains the kebab skewer.,False,finished,87.39,481,10,18,0.0,110654,68190,428,0.38411
+v61/c2/claude-code,Claude Code,Opus 5.5,30,Add the marshmallow to the tupperware that contains the kebab skewer.,False,finished,177.12,592,33,31,,921455,893914,5329,0.423
+v61/c2/opus-spec,mini-RUA,Opus 5.5,30,Add the marshmallow to the tupperware that contains the kebab skewer.,False,ended,754.35,3000,50,174,0.0,956801,587358,31203,2.46146
+v62/n1/claude-code-5.6,Claude Code,Opus 5.6,30,Add the marshmallow to the tupperware that contains the kebab skewer.,True,finished,102.71,293,14,15,,435409,403926,7445,0.38707220000000003
+v61/n1/opus-5.6-spec,mini-RUA,Opus 5.6,30,Add the marshmallow to the tupperware that contains the kebab skewer.,False,finished,119.46,209,12,16,0.0,161500,85328,6988,0.5020136000000001
+v61/c2/codex,Codex,GPT-6 Astra,31,Pick the wine from the cabinet and place it on the counter.,False,ended,533.18,3000,108,48,,4473861,4403358,7960,5.50639
+v61/c3/codex,Codex,GPT-6 Astra,31,Pick the wine from the cabinet and place it on the counter.,False,ended,488.61,3000,73,51,,2693931,2635954,4787,3.45507
+v61/c2/astra-spec,mini-RUA,GPT-6 Astra,31,Pick the wine from the cabinet and place it on the counter.,False,ended,378.76,3000,42,53,0.0,624899,434274,2541,2.46757
+v61/c3/astra-spec,mini-RUA,GPT-6 Astra,31,Pick the wine from the cabinet and place it on the counter.,False,ended,407.88,3000,44,54,0.0,654250,448231,2485,2.63267
+v61/n1/codex-6.2,Codex,GPT-6.2 Astra,31,Pick the wine from the cabinet and place it on the counter.,True,finished,75.56,495,14,8,,322863,292640,605,0.38304
+v61/n1/gpt-6.2-astra-spec,mini-RUA,GPT-6.2 Astra,31,Pick the wine from the cabinet and place it on the counter.,False,finished,389.07,2459,42,80,1.0,627285,406485,2034,2.01035
+v61/c2/claude-code,Claude Code,Opus 5.5,31,Pick the wine from the cabinet and place it on the counter.,True,finished,282.27,1657,37,47,,1354951,1300874,9492,0.72033
+v61/c2/opus-spec,mini-RUA,Opus 5.5,31,Pick the wine from the cabinet and place it on the counter.,False,finished,350.17,1628,33,69,0.0,551465,322055,11253,1.34875
+v62/n1/claude-code-5.6,Claude Code,Opus 5.6,31,Pick the wine from the cabinet and place it on the counter.,False,finished,177.39,656,24,38,,1074639,1016426,12226,0.7388222000000001
+v61/n1/opus-5.6-spec,mini-RUA,Opus 5.6,31,Pick the wine from the cabinet and place it on the counter.,True,finished,298.26,1087,30,55,0.0,486160,285210,15621,1.2938710000000004
+v61/c2/codex,Codex,GPT-6 Astra,32,Pick the orange from the counter and place it in the blender.,True,finished,87.58,457,25,14,,576403,545270,2038,0.9585
+v61/c3/codex,Codex,GPT-6 Astra,32,Pick the orange from the counter and place it in the blender.,False,agent_exited_0,255.29,1712,39,35,,1271574,1217029,4512,1.98808
+v61/c2/astra-spec,mini-RUA,GPT-6 Astra,32,Pick the orange from the counter and place it in the blender.,True,finished,109.78,641,16,18,0.0,194487,127937,1005,0.84369
+v61/c3/astra-spec,mini-RUA,GPT-6 Astra,32,Pick the orange from the counter and place it in the blender.,True,finished,142.54,962,19,22,0.0,243257,169566,1210,0.96698
+v61/n1/codex-6.2,Codex,GPT-6.2 Astra,32,Pick the orange from the counter and place it in the blender.,True,finished,62.29,318,13,11,,313943,281143,565,0.39746
+v61/n1/gpt-6.2-astra-spec,mini-RUA,GPT-6.2 Astra,32,Pick the orange from the counter and place it in the blender.,True,finished,48.23,154,7,9,0.0,72697,46744,360,0.24072
+v61/c2/claude-code,Claude Code,Opus 5.5,32,Pick the orange from the counter and place it in the blender.,True,finished,235.71,871,35,43,,1290597,1235423,10054,0.72396
+v61/c2/opus-spec,mini-RUA,Opus 5.5,32,Pick the orange from the counter and place it in the blender.,True,finished,274.8,1228,30,45,0.0,490690,287652,8043,1.15334
+v62/n1/claude-code-5.6,Claude Code,Opus 5.6,32,Pick the orange from the counter and place it in the blender.,True,finished,79.86,267,13,19,,419567,384387,6461,0.3819714
+v61/n1/opus-5.6-spec,mini-RUA,Opus 5.6,32,Pick the orange from the counter and place it in the blender.,True,finished,159.16,391,20,25,0.0,295603,164582,8638,0.8052984
+v61/c2/codex,Codex,GPT-6 Astra,33,Pick the wine from the counter and place it in the cabinet.,True,finished,486.81,2345,53,92,,2301849,2228007,7687,3.35078
+v61/c3/codex,Codex,GPT-6 Astra,33,Pick the wine from the counter and place it in the cabinet.,False,agent_exited_0,381.33,2820,40,48,,1500812,1441254,4069,2.24028
+v61/c2/astra-spec,mini-RUA,GPT-6 Astra,33,Pick the wine from the counter and place it in the cabinet.,False,ended,390.16,3000,42,74,0.0,619848,430755,2822,2.46278
+v61/c3/astra-spec,mini-RUA,GPT-6 Astra,33,Pick the wine from the counter and place it in the cabinet.,True,finished,121.1,680,13,25,0.0,151688,100421,1500,0.68809
+v61/n1/codex-6.2,Codex,GPT-6.2 Astra,33,Pick the wine from the counter and place it in the cabinet.,False,finished,103.75,649,16,15,,423262,389188,650,0.45427
+v61/n1/gpt-6.2-astra-spec,mini-RUA,GPT-6.2 Astra,33,Pick the wine from the counter and place it in the cabinet.,False,ended,442.8,3000,48,78,0.0,730173,471905,1909,2.33127
+v61/c2/claude-code,Claude Code,Opus 5.5,33,Pick the wine from the counter and place it in the cabinet.,False,agent_exited_0,456.51,1755,49,70,,2289174,2215064,14923,1.11192
+v61/c2/opus-spec,mini-RUA,Opus 5.5,33,Pick the wine from the counter and place it in the cabinet.,False,ended,496.23,3000,46,83,0.0,833665,506431,13143,1.8832
+v62/n1/claude-code-5.6,Claude Code,Opus 5.6,33,Pick the wine from the counter and place it in the cabinet.,True,finished,348.22,1581,29,74,,1658156,1577561,22438,1.1671892
+v61/n1/opus-5.6-spec,mini-RUA,Opus 5.6,33,Pick the wine from the counter and place it in the cabinet.,False,finished,505.87,2834,41,78,2.0,736330,436968,22572,1.9246376
+v61/c2/codex,Codex,GPT-6 Astra,34,Pick the dish brush from the counter and place it in the drawer.,True,finished,157.36,903,24,28,,675365,633419,3828,1.24428
+v61/c3/codex,Codex,GPT-6 Astra,34,Pick the dish brush from the counter and place it in the drawer.,True,finished,146.79,764,24,28,,659944,619253,3715,1.21191
+v61/c2/astra-spec,mini-RUA,GPT-6 Astra,34,Pick the dish brush from the counter and place it in the drawer.,True,finished,101.32,447,14,19,0.0,166520,113225,1233,0.70783
+v61/c3/astra-spec,mini-RUA,GPT-6 Astra,34,Pick the dish brush from the counter and place it in the drawer.,True,finished,108.15,526,12,20,0.0,138384,89462,1284,0.64288
+v61/n1/codex-6.2,Codex,GPT-6.2 Astra,34,Pick the dish brush from the counter and place it in the drawer.,True,finished,55.06,249,11,13,,267095,235751,599,0.36901
+v61/n1/gpt-6.2-astra-spec,mini-RUA,GPT-6.2 Astra,34,Pick the dish brush from the counter and place it in the drawer.,True,finished,59.87,218,8,15,0.0,83182,46878,605,0.33338
+v61/c2/claude-code,Claude Code,Opus 5.5,34,Pick the dish brush from the counter and place it in the drawer.,False,finished,166.36,789,24,24,,736921,703702,6309,0.43297
+v61/c2/opus-spec,mini-RUA,Opus 5.5,34,Pick the dish brush from the counter and place it in the drawer.,True,finished,262.91,1784,19,39,0.0,286243,166672,6858,0.71528
+v62/n1/claude-code-5.6,Claude Code,Opus 5.6,34,Pick the dish brush from the counter and place it in the drawer.,True,finished,146.9,293,17,24,,633627,578371,12157,0.6350602
+v61/n1/opus-5.6-spec,mini-RUA,Opus 5.6,34,Pick the dish brush from the counter and place it in the drawer.,True,finished,98.77,200,13,15,0.0,175455,93575,5215,0.494342
+v61/c2/codex,Codex,GPT-6 Astra,35,Pick the hotdog bun from the counter and place it in the microwave.,True,finished,248.0,1184,53,41,,1553094,1508938,3593,2.13015
+v61/c3/codex,Codex,GPT-6 Astra,35,Pick the hotdog bun from the counter and place it in the microwave.,True,finished,113.36,481,31,20,,764358,728358,1756,1.17616
+v61/c2/astra-spec,mini-RUA,GPT-6 Astra,35,Pick the hotdog bun from the counter and place it in the microwave.,True,finished,273.89,1674,32,55,0.0,444757,300642,2218,1.85269
+v61/c3/astra-spec,mini-RUA,GPT-6 Astra,35,Pick the hotdog bun from the counter and place it in the microwave.,False,finished,486.18,2629,61,77,0.0,976788,676422,3139,3.83703
+v61/n1/codex-6.2,Codex,GPT-6.2 Astra,35,Pick the hotdog bun from the counter and place it in the microwave.,True,finished,62.6,334,10,10,,223848,196307,491,0.31849
+v61/n1/gpt-6.2-astra-spec,mini-RUA,GPT-6.2 Astra,35,Pick the hotdog bun from the counter and place it in the microwave.,True,finished,52.72,234,7,12,0.0,72815,46823,291,0.23831
+v61/c2/claude-code,Claude Code,Opus 5.5,35,Pick the hotdog bun from the counter and place it in the microwave.,False,finished,642.96,2489,60,89,,3329898,3244671,18130,1.43755
+v61/c2/opus-spec,mini-RUA,Opus 5.5,35,Pick the hotdog bun from the counter and place it in the microwave.,False,ended,824.76,3000,77,157,0.0,1624614,1012838,27012,3.60763
+v62/n1/claude-code-5.6,Claude Code,Opus 5.6,35,Pick the hotdog bun from the counter and place it in the microwave.,True,finished,279.14,850,30,45,,1619005,1540728,18899,1.0774506000000004
+v61/n1/opus-5.6-spec,mini-RUA,Opus 5.6,35,Pick the hotdog bun from the counter and place it in the microwave.,True,finished,154.96,557,22,31,0.0,336573,193018,6012,0.8161426
+v61/c2/codex,Codex,GPT-6 Astra,36,Place the potato on the top rack of the oven.,True,finished,218.93,1118,29,36,,938125,886655,2468,1.52476
+v61/c3/codex,Codex,GPT-6 Astra,36,Place the potato on the top rack of the oven.,False,finished,155.41,781,23,28,,613813,573140,2897,1.12472
+v61/c2/astra-spec,mini-RUA,GPT-6 Astra,36,Place the potato on the top rack of the oven.,False,ended,455.42,3000,46,86,0.0,709739,494122,3683,2.83444
+v61/c3/astra-spec,mini-RUA,GPT-6 Astra,36,Place the potato on the top rack of the oven.,False,finished,391.78,2300,40,91,0.0,587207,399589,3256,2.43857
+v61/n1/codex-6.2,Codex,GPT-6.2 Astra,36,Place the potato on the top rack of the oven.,True,finished,83.17,450,13,15,,313039,281415,634,0.39092
+v61/n1/gpt-6.2-astra-spec,mini-RUA,GPT-6.2 Astra,36,Place the potato on the top rack of the oven.,False,finished,412.41,2655,35,94,0.0,507590,332218,2019,1.61662
+v61/c2/claude-code,Claude Code,Opus 5.5,36,Place the potato on the top rack of the oven.,False,ended,1039.19,3000,99,193,,6294798,6178791,29286,2.40132
+v61/c2/opus-spec,mini-RUA,Opus 5.5,36,Place the potato on the top rack of the oven.,False,finished,390.31,1885,30,56,1.0,491943,289148,10645,1.20414
+v62/n1/claude-code-5.6,Claude Code,Opus 5.6,36,Place the potato on the top rack of the oven.,False,finished,168.17,400,23,28,,979541,923589,11805,0.7005318000000001
+v61/n1/opus-5.6-spec,mini-RUA,Opus 5.6,36,Place the potato on the top rack of the oven.,False,finished,405.74,1365,37,104,0.0,666118,389066,20274,1.7627631999999995
+v61/c2/codex,Codex,GPT-6 Astra,37,Pick the cheese grater from the counter and place it in the sink.,True,finished,93.21,259,26,14,,639393,604969,1920,1.04521
+v61/c3/codex,Codex,GPT-6 Astra,37,Pick the cheese grater from the counter and place it in the sink.,True,finished,88.89,311,25,15,,590610,558115,2147,0.99042
+v61/c2/astra-spec,mini-RUA,GPT-6 Astra,37,Pick the cheese grater from the counter and place it in the sink.,True,finished,74.59,317,10,12,0.0,110449,74631,871,0.47636
+v61/c3/astra-spec,mini-RUA,GPT-6 Astra,37,Pick the cheese grater from the counter and place it in the sink.,True,finished,51.33,207,8,9,0.0,82873,51654,674,0.39754
+v61/n1/codex-6.2,Codex,GPT-6.2 Astra,37,Pick the cheese grater from the counter and place it in the sink.,True,finished,44.15,199,10,11,,222244,195405,504,0.31303
+v61/n1/gpt-6.2-astra-spec,mini-RUA,GPT-6.2 Astra,37,Pick the cheese grater from the counter and place it in the sink.,True,finished,82.18,300,9,12,1.0,98268,56474,1117,0.40162
+v61/c2/claude-code,Claude Code,Opus 5.5,37,Pick the cheese grater from the counter and place it in the sink.,True,finished,150.68,294,24,20,,756785,721635,6640,0.45283
+v61/c2/opus-spec,mini-RUA,Opus 5.5,37,Pick the cheese grater from the counter and place it in the sink.,False,ended,726.83,3000,68,177,0.0,1374013,844430,25586,3.15686
+v62/n1/claude-code-5.6,Claude Code,Opus 5.6,37,Pick the cheese grater from the counter and place it in the sink.,True,finished,99.16,320,13,21,,424117,389327,7549,0.4027694
+v61/n1/opus-5.6-spec,mini-RUA,Opus 5.6,37,Pick the cheese grater from the counter and place it in the sink.,True,finished,152.18,309,17,28,0.0,244047,135414,8934,0.7008628000000001
+v61/c2/codex,Codex,GPT-6 Astra,38,Place the bread in the stand mixer bowl.,False,agent_exited_0,564.46,2663,79,68,,3033791,2972261,7300,3.95256
+v61/c3/codex,Codex,GPT-6 Astra,38,Place the bread in the stand mixer bowl.,False,finished,198.57,1259,28,28,,826534,780773,3971,1.43693
+v61/c2/astra-spec,mini-RUA,GPT-6 Astra,38,Place the bread in the stand mixer bowl.,False,ended,422.53,3000,51,55,0.0,780650,547856,2673,3.00945
+v61/c3/astra-spec,mini-RUA,GPT-6 Astra,38,Place the bread in the stand mixer bowl.,False,ended,479.44,3000,53,62,0.0,812827,562389,2825,3.20802
+v61/n1/codex-6.2,Codex,GPT-6.2 Astra,38,Place the bread in the stand mixer bowl.,False,agent_exited_1,667.37,2937,49,64,,2378859,2293256,2993,1.72185
+v61/n1/gpt-6.2-astra-spec,mini-RUA,GPT-6.2 Astra,38,Place the bread in the stand mixer bowl.,False,ended,490.11,3000,54,55,0.0,838589,550886,1721,2.59082
+v61/c2/claude-code,Claude Code,Opus 5.5,38,Place the bread in the stand mixer bowl.,False,finished,306.62,1688,39,52,,1489788,1441802,9605,0.72031
+v61/c2/opus-spec,mini-RUA,Opus 5.5,38,Place the bread in the stand mixer bowl.,False,ended,542.55,3000,49,105,0.0,890499,537256,14379,2.03652
+v62/n1/claude-code-5.6,Claude Code,Opus 5.6,38,Place the bread in the stand mixer bowl.,True,finished,432.2,1764,40,91,,2700655,2597607,27102,1.5767213999999996
+v61/n1/opus-5.6-spec,mini-RUA,Opus 5.6,38,Place the bread in the stand mixer bowl.,True,finished,510.43,1223,35,71,0.0,608896,361901,33335,1.8749732000000001
+v61/c2/codex,Codex,GPT-6 Astra,39,Pick the egg from the plate and place it in the pan.,True,finished,231.75,724,51,31,,1517826,1472639,4345,2.14176
+v61/c3/codex,Codex,GPT-6 Astra,39,Pick the egg from the plate and place it in the pan.,True,finished,120.27,433,33,22,,822230,787635,2451,1.25614
+v61/c2/astra-spec,mini-RUA,GPT-6 Astra,39,Pick the egg from the plate and place it in the pan.,True,finished,179.72,1287,19,42,0.0,243806,169883,1426,0.98041
+v61/c3/astra-spec,mini-RUA,GPT-6 Astra,39,Pick the egg from the plate and place it in the pan.,True,finished,160.83,924,20,36,0.0,256179,170187,1587,1.10946
+v61/n1/codex-6.2,Codex,GPT-6.2 Astra,39,Pick the egg from the plate and place it in the pan.,False,finished,50.83,253,10,12,,232052,203104,496,0.33267
+v61/n1/gpt-6.2-astra-spec,mini-RUA,GPT-6.2 Astra,39,Pick the egg from the plate and place it in the pan.,False,finished,92.55,435,11,21,0.0,127346,81945,605,0.42019
+v61/c2/claude-code,Claude Code,Opus 5.5,39,Pick the egg from the plate and place it in the pan.,False,finished,94.92,362,17,23,,440261,406124,3779,0.32746
+v61/c2/opus-spec,mini-RUA,Opus 5.5,39,Pick the egg from the plate and place it in the pan.,False,budget,873.59,2968,82,233,0.0,1838172,1164921,32572,4.04398
+v62/n1/claude-code-5.6,Claude Code,Opus 5.6,39,Pick the egg from the plate and place it in the pan.,True,finished,144.48,551,21,36,,832660,787707,9165,0.5655644000000001
+v61/n1/opus-5.6-spec,mini-RUA,Opus 5.6,39,Pick the egg from the plate and place it in the pan.,True,finished,175.21,480,18,36,0.0,276372,156856,9793,0.7719312
+v61/c2/codex,Codex,GPT-6 Astra,40,Place the bread on the rack of the toaster oven.,False,agent_exited_0,556.59,2603,57,70,,2669949,2588397,8181,3.81297
+v61/c3/codex,Codex,GPT-6 Astra,40,Place the bread on the rack of the toaster oven.,True,finished,284.66,1076,37,47,,1355905,1295515,5086,2.15372
+v61/c2/astra-spec,mini-RUA,GPT-6 Astra,40,Place the bread on the rack of the toaster oven.,False,ended,477.42,3000,56,95,0.0,905756,624849,3982,3.63302
+v61/c3/astra-spec,mini-RUA,GPT-6 Astra,40,Place the bread on the rack of the toaster oven.,False,ended,503.96,3000,60,93,0.0,962890,664856,3664,3.8284
+v61/n1/codex-6.2,Codex,GPT-6.2 Astra,40,Place the bread on the rack of the toaster oven.,False,finished,151.81,742,22,31,,647262,604170,1085,0.6298
+v61/n1/gpt-6.2-astra-spec,mini-RUA,GPT-6.2 Astra,40,Place the bread on the rack of the toaster oven.,True,finished,172.12,832,20,29,0.0,253891,156393,996,0.88238
+v61/c2/claude-code,Claude Code,Opus 5.5,40,Place the bread on the rack of the toaster oven.,False,agent_exited_0,595.77,2681,54,100,,2638810,2566550,17536,1.22522
+v61/c2/opus-spec,mini-RUA,Opus 5.5,40,Place the bread on the rack of the toaster oven.,False,ended,652.15,3000,51,182,0.0,982053,608640,20278,2.26467
+v62/n1/claude-code-5.6,Claude Code,Opus 5.6,40,Place the bread on the rack of the toaster oven.,True,finished,113.61,341,16,18,,551611,511634,8340,0.4689798
+v61/n1/opus-5.6-spec,mini-RUA,Opus 5.6,40,Place the bread on the rack of the toaster oven.,False,finished,169.84,519,20,39,0.0,318644,174663,7593,0.8464456000000001
+v61/c2/codex,Codex,GPT-6 Astra,41,Pick the rolling pin from the drawer and place it on the counter.,False,agent_exited_0,267.85,1587,37,22,,1155837,1111168,3295,1.72261
+v61/c3/codex,Codex,GPT-6 Astra,41,Pick the rolling pin from the drawer and place it on the counter.,False,agent_exited_1,683.15,2548,54,81,,2509173,2430723,8178,3.62412
+v61/c2/astra-spec,mini-RUA,GPT-6 Astra,41,Pick the rolling pin from the drawer and place it on the counter.,False,ended,575.81,3000,60,73,0.0,949919,655798,3027,3.74836
+v61/c3/astra-spec,mini-RUA,GPT-6 Astra,41,Pick the rolling pin from the drawer and place it on the counter.,False,budget,625.94,2779,64,72,0.0,1034285,715221,4288,4.12026
+v61/n1/codex-6.2,Codex,GPT-6.2 Astra,41,Pick the rolling pin from the drawer and place it on the counter.,False,ended,605.47,3000,38,54,,1613329,1541364,2375,1.28727
+v61/n1/gpt-6.2-astra-spec,mini-RUA,GPT-6.2 Astra,41,Pick the rolling pin from the drawer and place it on the counter.,False,finished,172.21,873,14,30,0.0,166961,104435,1158,0.5883
+v61/c2/claude-code,Claude Code,Opus 5.5,41,Pick the rolling pin from the drawer and place it on the counter.,True,finished,319.74,1322,46,51,,2054620,1983204,12823,1.01009
+v61/c2/opus-spec,mini-RUA,Opus 5.5,41,Pick the rolling pin from the drawer and place it on the counter.,True,finished,190.56,467,18,24,1.0,263631,147539,5539,0.66747
+v62/n1/claude-code-5.6,Claude Code,Opus 5.6,41,Pick the rolling pin from the drawer and place it on the counter.,True,finished,191.4,611,23,41,,1002773,937134,14308,0.8017358000000002
+v61/n1/opus-5.6-spec,mini-RUA,Opus 5.6,41,Pick the rolling pin from the drawer and place it on the counter.,False,ended,563.79,3000,32,55,0.0,534857,312139,22640,1.5460208
+v61/c2/codex,Codex,GPT-6 Astra,42,Pick the potato from the fridge drawer and place it on a fridge shelf.,True,finished,171.94,1127,31,28,,994239,946060,3677,1.6117
+v61/c3/codex,Codex,GPT-6 Astra,42,Pick the potato from the fridge drawer and place it on a fridge shelf.,True,finished,150.4,1109,25,25,,703957,662367,2274,1.19197
+v61/c2/astra-spec,mini-RUA,GPT-6 Astra,42,Pick the potato from the fridge drawer and place it on a fridge shelf.,False,ended,372.86,3000,51,83,0.0,784092,550487,3057,3.03939
+v61/c3/astra-spec,mini-RUA,GPT-6 Astra,42,Pick the potato from the fridge drawer and place it on a fridge shelf.,False,ended,427.79,3000,64,78,0.0,1033525,714670,3581,4.08227
+v61/n1/codex-6.2,Codex,GPT-6.2 Astra,42,Pick the potato from the fridge drawer and place it on a fridge shelf.,True,finished,42.43,288,10,10,,218592,191813,449,0.30892
+v61/n1/gpt-6.2-astra-spec,mini-RUA,GPT-6.2 Astra,42,Pick the potato from the fridge drawer and place it on a fridge shelf.,True,finished,64.12,416,9,14,0.0,95660,56333,355,0.35135
+v61/c2/claude-code,Claude Code,Opus 5.5,42,Pick the potato from the fridge drawer and place it on a fridge shelf.,True,finished,61.37,317,12,14,,279395,250400,2569,0.24641
+v61/c2/opus-spec,mini-RUA,Opus 5.5,42,Pick the potato from the fridge drawer and place it on a fridge shelf.,True,finished,270.45,1268,30,63,0.0,484138,283949,7992,1.13746
+v62/n1/claude-code-5.6,Claude Code,Opus 5.6,42,Pick the potato from the fridge drawer and place it on a fridge shelf.,True,finished,221.92,927,29,56,,1411016,1345665,15200,0.89983
+v61/n1/opus-5.6-spec,mini-RUA,Opus 5.6,42,Pick the potato from the fridge drawer and place it on a fridge shelf.,True,finished,333.95,825,22,48,0.0,337588,193401,22921,1.1573601999999998
+v61/c2/codex,Codex,GPT-6 Astra,43,Pick the potato from the fridge shelf and place it in the fridge drawer.,True,finished,76.26,570,17,18,,396414,364588,2060,0.78585
+v61/c3/codex,Codex,GPT-6 Astra,43,Pick the potato from the fridge shelf and place it in the fridge drawer.,True,finished,72.39,288,26,14,,599930,568455,1437,0.95505
+v61/c2/astra-spec,mini-RUA,GPT-6 Astra,43,Pick the potato from the fridge shelf and place it in the fridge drawer.,True,finished,47.31,207,8,9,0.0,83072,51775,825,0.40599
+v61/c3/astra-spec,mini-RUA,GPT-6 Astra,43,Pick the potato from the fridge shelf and place it in the fridge drawer.,True,finished,69.57,344,11,17,0.0,127305,89279,1049,0.52199
+v61/n1/codex-6.2,Codex,GPT-6.2 Astra,43,Pick the potato from the fridge shelf and place it in the fridge drawer.,True,finished,29.5,178,7,9,,143208,119253,393,0.25506
+v61/n1/gpt-6.2-astra-spec,mini-RUA,GPT-6.2 Astra,43,Pick the potato from the fridge shelf and place it in the fridge drawer.,True,finished,50.74,277,7,16,0.0,73004,46951,483,0.24652
+v61/c2/claude-code,Claude Code,Opus 5.5,43,Pick the potato from the fridge shelf and place it in the fridge drawer.,True,finished,68.74,297,14,15,,339497,308877,3032,0.27549
+v61/c2/opus-spec,mini-RUA,Opus 5.5,43,Pick the potato from the fridge shelf and place it in the fridge drawer.,False,ended,719.98,3000,78,157,0.0,1692994,1065702,25907,3.66959
+v62/n1/claude-code-5.6,Claude Code,Opus 5.6,43,Pick the potato from the fridge shelf and place it in the fridge drawer.,True,finished,132.03,399,20,33,,813425,764061,10156,0.6027121999999999
+v61/n1/opus-5.6-spec,mini-RUA,Opus 5.6,43,Pick the potato from the fridge shelf and place it in the fridge drawer.,True,finished,107.75,566,16,29,0.0,227739,123262,3765,0.5767003999999999
+v61/c2/codex,Codex,GPT-6 Astra,44,Pick the hotdog bun from the microwave and place it on plate located on the counter.,True,finished,534.85,1896,91,68,,3913254,3841333,6103,4.86569
+v61/c3/codex,Codex,GPT-6 Astra,44,Pick the hotdog bun from the microwave and place it on plate located on the counter.,True,finished,503.34,2317,80,45,,3194096,3129987,6317,4.08693
+v61/c2/astra-spec,mini-RUA,GPT-6 Astra,44,Pick the hotdog bun from the microwave and place it on plate located on the counter.,False,ended,361.53,3000,34,34,0.0,482973,335020,1779,1.9035
+v61/c3/astra-spec,mini-RUA,GPT-6 Astra,44,Pick the hotdog bun from the microwave and place it on plate located on the counter.,False,ended,487.2,3000,58,65,0.0,912216,636502,3231,3.55519
+v61/n1/codex-6.2,Codex,GPT-6.2 Astra,44,Pick the hotdog bun from the microwave and place it on plate located on the counter.,True,finished,116.67,560,18,30,,511442,470321,1216,0.56574
+v61/n1/gpt-6.2-astra-spec,mini-RUA,GPT-6.2 Astra,44,Pick the hotdog bun from the microwave and place it on plate located on the counter.,False,finished,93.27,402,9,16,0.0,95817,56433,665,0.36425
+v61/c2/claude-code,Claude Code,Opus 5.5,44,Pick the hotdog bun from the microwave and place it on plate located on the counter.,True,finished,505.96,2066,57,99,,2698632,2631945,14469,1.14909
+v61/c2/opus-spec,mini-RUA,Opus 5.5,44,Pick the hotdog bun from the microwave and place it on plate located on the counter.,False,finished,187.51,492,21,33,0.0,316867,179387,6175,0.78892
+v62/n1/claude-code-5.6,Claude Code,Opus 5.6,44,Pick the hotdog bun from the microwave and place it on plate located on the counter.,False,ended,532.96,3000,34,122,,2044094,1945185,30783,1.4991739999999996
+v61/n1/opus-5.6-spec,mini-RUA,Opus 5.6,44,Pick the hotdog bun from the microwave and place it on plate located on the counter.,True,finished,727.89,2529,50,102,0.0,944554,576017,41461,2.6562414000000003
+v61/c2/codex,Codex,GPT-6 Astra,45,Pick the milk from the sink and place it on the plate located on the counter.,False,finished,77.14,398,22,10,,494445,464384,1550,0.84249
+v61/c3/codex,Codex,GPT-6 Astra,45,Pick the milk from the sink and place it on the plate located on the counter.,True,finished,112.87,647,19,20,,464794,429400,2918,0.92924
+v61/c2/astra-spec,mini-RUA,GPT-6 Astra,45,Pick the milk from the sink and place it on the plate located on the counter.,True,finished,81.62,506,10,13,0.0,110717,74814,1038,0.48574
+v61/c3/astra-spec,mini-RUA,GPT-6 Astra,45,Pick the milk from the sink and place it on the plate located on the counter.,True,finished,166.18,989,17,25,1.0,212124,140340,1554,0.93588
+v61/n1/codex-6.2,Codex,GPT-6.2 Astra,45,Pick the milk from the sink and place it on the plate located on the counter.,False,finished,50.1,323,10,9,,223290,195813,397,0.31402
+v61/n1/gpt-6.2-astra-spec,mini-RUA,GPT-6.2 Astra,45,Pick the milk from the sink and place it on the plate located on the counter.,False,finished,80.32,345,10,16,1.0,112696,67957,559,0.40745
+v61/c2/claude-code,Claude Code,Opus 5.5,45,Pick the milk from the sink and place it on the plate located on the counter.,False,finished,125.39,623,21,28,,578216,551332,4487,0.33438
+v61/c2/opus-spec,mini-RUA,Opus 5.5,45,Pick the milk from the sink and place it on the plate located on the counter.,False,finished,104.19,295,13,19,0.0,175979,93840,3001,0.4515
+v62/n1/claude-code-5.6,Claude Code,Opus 5.6,45,Pick the milk from the sink and place it on the plate located on the counter.,False,finished,212.79,514,26,46,,1241659,1176506,15434,0.8696941999999999
+v61/n1/opus-5.6-spec,mini-RUA,Opus 5.6,45,Pick the milk from the sink and place it on the plate located on the counter.,False,finished,135.78,290,15,19,0.0,215788,124118,7560,0.5910685999999999
+v61/c2/codex,Codex,GPT-6 Astra,46,Pick the squash from the pan and place it in the bowl.,False,finished,75.74,372,17,13,,392611,360095,1965,0.78351
+v61/c3/codex,Codex,GPT-6 Astra,46,Pick the squash from the pan and place it in the bowl.,False,ended,961.55,3000,121,90,,5894339,5806837,10485,7.20611
+v61/c2/astra-spec,mini-RUA,GPT-6 Astra,46,Pick the squash from the pan and place it in the bowl.,True,finished,160.59,748,23,28,0.0,302432,210704,1342,1.19508
+v61/c3/astra-spec,mini-RUA,GPT-6 Astra,46,Pick the squash from the pan and place it in the bowl.,False,ended,407.99,3000,37,61,0.0,534664,367525,2616,2.16972
+v61/n1/codex-6.2,Codex,GPT-6.2 Astra,46,Pick the squash from the pan and place it in the bowl.,False,finished,52.11,211,11,11,,258800,228978,525,0.35117
+v61/n1/gpt-6.2-astra-spec,mini-RUA,GPT-6.2 Astra,46,Pick the squash from the pan and place it in the bowl.,True,finished,90.85,484,10,14,0.0,110237,67912,574,0.38872
+v61/c2/claude-code,Claude Code,Opus 5.5,46,Pick the squash from the pan and place it in the bowl.,False,finished,365.48,1778,40,64,,1639285,1586009,11378,0.81106
+v61/c2/opus-spec,mini-RUA,Opus 5.5,46,Pick the squash from the pan and place it in the bowl.,True,finished,421.54,1839,37,75,0.0,635771,370710,12294,1.54373
+v62/n1/claude-code-5.6,Claude Code,Opus 5.6,46,Pick the squash from the pan and place it in the bowl.,False,agent_exited_1,346.6,1683,33,75,,1805712,1722840,17790,1.114664
+v61/n1/opus-5.6-spec,mini-RUA,Opus 5.6,46,Pick the squash from the pan and place it in the bowl.,False,finished,160.11,752,18,33,0.0,263263,149388,6127,0.6712066
+v61/c2/codex,Codex,GPT-6 Astra,47,Pick the bread from the rack and place it on the plate on the counter.,True,finished,121.43,406,34,26,,860253,824030,2363,1.30441
+v61/c3/codex,Codex,GPT-6 Astra,47,Pick the bread from the rack and place it on the plate on the counter.,True,finished,93.28,392,20,22,,502462,464834,2127,0.94746
+v61/c2/astra-spec,mini-RUA,GPT-6 Astra,47,Pick the bread from the rack and place it on the plate on the counter.,False,finished,330.89,1764,39,89,1.0,576986,401248,2983,2.30778
+v61/c3/astra-spec,mini-RUA,GPT-6 Astra,47,Pick the bread from the rack and place it on the plate on the counter.,False,budget,494.52,2539,64,81,0.0,1044286,722453,3100,4.09578
+v61/n1/codex-6.2,Codex,GPT-6.2 Astra,47,Pick the bread from the rack and place it on the plate on the counter.,True,finished,33.26,188,8,9,,169486,144438,421,0.275
+v61/n1/gpt-6.2-astra-spec,mini-RUA,GPT-6.2 Astra,47,Pick the bread from the rack and place it on the plate on the counter.,False,finished,43.62,134,6,8,0.0,56647,33626,308,0.20994
+v61/c2/claude-code,Claude Code,Opus 5.5,47,Pick the bread from the rack and place it on the plate on the counter.,True,finished,290.77,1394,34,72,,1277739,1231258,10248,0.68355
+v61/c2/opus-spec,mini-RUA,Opus 5.5,47,Pick the bread from the rack and place it on the plate on the counter.,False,ended,557.92,3000,47,119,0.0,875791,537121,15448,1.98904
+v62/n1/claude-code-5.6,Claude Code,Opus 5.6,47,Pick the bread from the rack and place it on the plate on the counter.,False,finished,73.45,202,13,18,,392819,363997,5479,0.3264634
+v61/n1/opus-5.6-spec,mini-RUA,Opus 5.6,47,Pick the bread from the rack and place it on the plate on the counter.,False,finished,193.19,586,22,71,0.0,335931,193230,9502,0.8815679999999999
+v61/c2/codex,Codex,GPT-6 Astra,48,Place the toasted item on a plate.,True,finished,165.1,960,36,22,,922627,886144,2767,1.38932
+v61/c3/codex,Codex,GPT-6 Astra,48,Place the toasted item on a plate.,True,finished,99.43,558,20,17,,490799,455863,2375,0.92397
+v61/c2/astra-spec,mini-RUA,GPT-6 Astra,48,Place the toasted item on a plate.,True,finished,450.09,2456,52,69,2.0,816015,556506,4306,3.3669
+v61/c3/astra-spec,mini-RUA,GPT-6 Astra,48,Place the toasted item on a plate.,True,finished,240.62,1452,27,39,1.0,366553,253670,2037,1.48435
+v61/n1/codex-6.2,Codex,GPT-6.2 Astra,48,Place the toasted item on a plate.,True,finished,150.19,1026,19,32,,558144,516779,1099,0.58159
+v61/n1/gpt-6.2-astra-spec,mini-RUA,GPT-6.2 Astra,48,Place the toasted item on a plate.,False,finished,116.39,638,13,23,1.0,153835,92053,628,0.5562
+v61/c2/claude-code,Claude Code,Opus 5.5,48,Place the toasted item on a plate.,False,ended,646.41,3000,54,91,,2737443,2648765,22366,1.42036
+v61/c2/opus-spec,mini-RUA,Opus 5.5,48,Place the toasted item on a plate.,True,finished,582.15,2686,50,113,2.0,951256,575855,17889,2.21417
+v62/n1/claude-code-5.6,Claude Code,Opus 5.6,48,Place the toasted item on a plate.,True,finished,163.2,717,21,38,,795671,737403,10673,0.6522386
+v61/n1/opus-5.6-spec,mini-RUA,Opus 5.6,48,Place the toasted item on a plate.,False,ended,626.91,3000,44,112,0.0,905350,535843,30879,2.4430076
+v61/c2/codex,Codex,GPT-6 Astra,49,Preheat the oven by turning the temperature knob.,False,ended,498.04,3000,82,60,,3054906,2995223,6829,3.9335
+v61/c3/codex,Codex,GPT-6 Astra,49,Preheat the oven by turning the temperature knob.,False,ended,473.39,3000,52,75,,2297432,2225712,5904,3.23811
+v61/c2/astra-spec,mini-RUA,GPT-6 Astra,49,Preheat the oven by turning the temperature knob.,False,ended,301.07,3000,28,65,1.0,390776,262959,2330,1.65763
+v61/c3/astra-spec,mini-RUA,GPT-6 Astra,49,Preheat the oven by turning the temperature knob.,False,finished,104.66,790,12,20,0.0,138324,89320,1302,0.64446
+v61/n1/codex-6.2,Codex,GPT-6.2 Astra,49,Preheat the oven by turning the temperature knob.,True,finished,119.78,914,19,25,,528292,490432,1108,0.54337
+v61/n1/gpt-6.2-astra-spec,mini-RUA,GPT-6.2 Astra,49,Preheat the oven by turning the temperature knob.,True,finished,98.38,482,11,17,0.0,126913,81648,894,0.43054
+v61/c2/claude-code,Claude Code,Opus 5.5,49,Preheat the oven by turning the temperature knob.,False,finished,156.56,664,23,26,,691521,659555,6698,0.42566
+v61/c2/opus-spec,mini-RUA,Opus 5.5,49,Preheat the oven by turning the temperature knob.,False,ended,601.99,3000,47,210,1.0,1036776,629669,22534,2.46464
+v62/n1/claude-code-5.6,Claude Code,Opus 5.6,49,Preheat the oven by turning the temperature knob.,True,finished,252.03,1063,28,74,,1351962,1285458,16476,0.9190756
+v61/n1/opus-5.6-spec,mini-RUA,Opus 5.6,49,Preheat the oven by turning the temperature knob.,False,ended,877.42,3000,66,253,0.0,1656727,1020146,50682,4.1903832
+v61/c2/codex,Codex,GPT-6 Astra,50,Fully slide the top dishwasher rack out.,False,agent_exited_0,419.51,2943,43,62,,1654412,1587469,8488,2.6813
+v61/c3/codex,Codex,GPT-6 Astra,50,Fully slide the top dishwasher rack out.,False,agent_exited_0,461.42,2584,70,66,,2441008,2387720,7538,3.2975
+v61/c2/astra-spec,mini-RUA,GPT-6 Astra,50,Fully slide the top dishwasher rack out.,False,ended,352.24,3000,38,89,0.0,552042,383045,2349,2.19047
+v61/c3/astra-spec,mini-RUA,GPT-6 Astra,50,Fully slide the top dishwasher rack out.,False,ended,396.84,3000,46,76,0.0,694116,482862,3018,2.7463
+v61/n1/codex-6.2,Codex,GPT-6.2 Astra,50,Fully slide the top dishwasher rack out.,False,agent_exited_0,387.57,2389,36,44,,1464620,1398543,2217,1.17671
+v61/n1/gpt-6.2-astra-spec,mini-RUA,GPT-6.2 Astra,50,Fully slide the top dishwasher rack out.,False,ended,416.5,3000,38,98,2.0,557575,359871,3790,1.87718
+v61/c2/claude-code,Claude Code,Opus 5.5,50,Fully slide the top dishwasher rack out.,False,ended,629.82,3000,69,162,,3840205,3758449,20772,1.57577
+v61/c2/opus-spec,mini-RUA,Opus 5.5,50,Fully slide the top dishwasher rack out.,True,finished,113.51,666,10,23,0.0,129636,69765,3591,0.35457
+v62/n1/claude-code-5.6,Claude Code,Opus 5.6,50,Fully slide the top dishwasher rack out.,False,ended,699.37,3000,59,165,,4815922,4555820,43577,3.0830960000000003
+v61/n1/opus-5.6-spec,mini-RUA,Opus 5.6,50,Fully slide the top dishwasher rack out.,False,ended,680.66,3000,49,173,1.0,1032154,615705,35942,2.7774289999999997
+v61/c2/codex,Codex,GPT-6 Astra,51,Fully slide the oven rack in.,True,finished,52.51,336,18,8,,368067,342662,807,0.63706
+v61/c3/codex,Codex,GPT-6 Astra,51,Fully slide the oven rack in.,True,finished,62.82,419,19,9,,408044,380268,976,0.70683
+v61/c2/astra-spec,mini-RUA,GPT-6 Astra,51,Fully slide the oven rack in.,True,finished,67.1,357,11,12,0.0,126943,89049,726,0.50429
+v61/c3/astra-spec,mini-RUA,GPT-6 Astra,51,Fully slide the oven rack in.,True,finished,43.04,206,7,6,0.0,72562,51585,645,0.29361
+v61/n1/codex-6.2,Codex,GPT-6.2 Astra,51,Fully slide the oven rack in.,True,finished,55.51,508,11,7,,228149,203103,472,0.30049
+v61/n1/gpt-6.2-astra-spec,mini-RUA,GPT-6.2 Astra,51,Fully slide the oven rack in.,True,finished,49.4,264,6,7,0.0,56163,33293,495,0.21608
+v61/c2/claude-code,Claude Code,Opus 5.5,51,Fully slide the oven rack in.,False,finished,55.94,308,11,10,,246884,229592,2224,0.17684
+v61/c2/opus-spec,mini-RUA,Opus 5.5,51,Fully slide the oven rack in.,False,finished,43.43,180,5,8,0.0,49522,20063,1407,0.16138
+v62/n1/claude-code-5.6,Claude Code,Opus 5.6,51,Fully slide the oven rack in.,True,finished,302.17,1882,29,58,,1551162,1463995,16997,1.068516
+v61/n1/opus-5.6-spec,mini-RUA,Opus 5.6,51,Fully slide the oven rack in.,True,finished,196.64,1304,19,34,0.0,289429,167401,7443,0.7379032000000001
+v61/c2/codex,Codex,GPT-6 Astra,52,Fully slide the toaster oven rack out.,False,ended,465.49,3000,71,61,,2576843,2519573,5216,3.35307
+v61/c3/codex,Codex,GPT-6 Astra,52,Fully slide the toaster oven rack out.,False,agent_exited_0,502.45,2987,74,55,,2670017,2614618,5325,3.43486
+v61/c2/astra-spec,mini-RUA,GPT-6 Astra,52,Fully slide the toaster oven rack out.,False,ended,398.02,3000,50,76,0.0,771859,537660,2994,3.02935
+v61/c3/astra-spec,mini-RUA,GPT-6 Astra,52,Fully slide the toaster oven rack out.,False,ended,386.09,3000,47,101,0.0,722314,507149,3130,2.8153
+v61/n1/codex-6.2,Codex,GPT-6.2 Astra,52,Fully slide the toaster oven rack out.,True,finished,47.36,244,9,9,,211883,182789,526,0.32691
+v61/n1/gpt-6.2-astra-spec,mini-RUA,GPT-6.2 Astra,52,Fully slide the toaster oven rack out.,True,finished,90.96,162,6,10,0.0,56233,33338,2671,0.30334
+v61/c2/claude-code,Claude Code,Opus 5.5,52,Fully slide the toaster oven rack out.,True,finished,122.77,477,20,43,,560488,532987,5266,0.34938
+v61/c2/opus-spec,mini-RUA,Opus 5.5,52,Fully slide the toaster oven rack out.,True,finished,328.98,1781,33,93,0.0,547196,320066,8505,1.28193
+v62/n1/claude-code-5.6,Claude Code,Opus 5.6,52,Fully slide the toaster oven rack out.,True,finished,202.04,556,24,60,,1095354,1033834,15057,0.8154588
+v61/n1/opus-5.6-spec,mini-RUA,Opus 5.6,52,Fully slide the toaster oven rack out.,True,finished,258.68,639,19,63,0.0,342730,196073,16064,1.0289465999999998
+v61/c2/codex,Codex,GPT-6 Astra,53,Press the button on the coffee machine to serve coffee.,True,finished,37.32,244,14,5,,262733,239329,993,0.52302
+v61/c3/codex,Codex,GPT-6 Astra,53,Press the button on the coffee machine to serve coffee.,True,finished,112.72,896,28,15,,611635,581394,1841,0.97585
+v61/c2/astra-spec,mini-RUA,GPT-6 Astra,53,Press the button on the coffee machine to serve coffee.,False,ended,374.55,3000,40,48,0.0,585283,400133,2652,2.38423
+v61/c3/astra-spec,mini-RUA,GPT-6 Astra,53,Press the button on the coffee machine to serve coffee.,True,finished,306.05,2913,22,45,1.0,288596,196009,2752,1.25948
+v61/n1/codex-6.2,Codex,GPT-6.2 Astra,53,Press the button on the coffee machine to serve coffee.,False,finished,49.12,283,10,6,,224244,195273,567,0.33256
+v61/n1/gpt-6.2-astra-spec,mini-RUA,GPT-6.2 Astra,53,Press the button on the coffee machine to serve coffee.,False,finished,45.32,109,6,8,0.0,56520,33542,797,0.22912
+v61/c2/claude-code,Claude Code,Opus 5.5,53,Press the button on the coffee machine to serve coffee.,False,finished,130.23,551,24,24,,641573,606201,4140,0.38085
+v61/c2/opus-spec,mini-RUA,Opus 5.5,53,Press the button on the coffee machine to serve coffee.,False,finished,389.17,2788,30,68,0.0,502425,294459,9180,1.20089
+v62/n1/claude-code-5.6,Claude Code,Opus 5.6,53,Press the button on the coffee machine to serve coffee.,True,finished,66.8,191,13,16,,359061,333180,4617,0.288355
+v61/n1/opus-5.6-spec,mini-RUA,Opus 5.6,53,Press the button on the coffee machine to serve coffee.,True,finished,59.0,110,5,9,0.0,53066,21432,3989,0.2230214
+v61/c2/codex,Codex,GPT-6 Astra,54,Press the stop button on the microwave.,True,finished,141.96,911,31,24,,750047,717022,2519,1.17322
+v61/c3/codex,Codex,GPT-6 Astra,54,Press the stop button on the microwave.,True,finished,355.93,1996,67,57,,2221088,2171141,4873,2.91426
+v61/c2/astra-spec,mini-RUA,GPT-6 Astra,54,Press the stop button on the microwave.,False,ended,500.31,3000,63,103,2.0,1044469,731514,4157,4.06891
+v61/c3/astra-spec,mini-RUA,GPT-6 Astra,54,Press the stop button on the microwave.,False,budget,483.8,2454,64,68,2.0,1042779,717285,3310,4.13772
+v61/n1/codex-6.2,Codex,GPT-6.2 Astra,54,Press the stop button on the microwave.,False,finished,35.82,213,7,5,,141913,118422,380,0.2505
+v61/n1/gpt-6.2-astra-spec,mini-RUA,GPT-6.2 Astra,54,Press the stop button on the microwave.,False,finished,47.44,189,4,3,0.0,30316,13446,898,0.17626
+v61/c2/claude-code,Claude Code,Opus 5.5,54,Press the stop button on the microwave.,False,finished,50.7,111,13,6,,283485,267544,2175,0.17669
+v61/c2/opus-spec,mini-RUA,Opus 5.5,54,Press the stop button on the microwave.,False,ended,599.95,3000,46,127,2.0,939127,562173,17944,2.21791
+v62/n1/claude-code-5.6,Claude Code,Opus 5.6,54,Press the stop button on the microwave.,True,finished,184.09,784,18,34,,641354,598375,11443,0.5633940000000001
+v61/n1/opus-5.6-spec,mini-RUA,Opus 5.6,54,Press the stop button on the microwave.,False,ended,937.83,3000,57,201,0.0,1205947,718848,35863,3.1323436
+v61/c2/codex,Codex,GPT-6 Astra,55,Turn off the sink faucet.,True,finished,389.19,1801,67,62,,2387524,2332870,5865,3.17266
+v61/c3/codex,Codex,GPT-6 Astra,55,Turn off the sink faucet.,False,agent_exited_0,454.64,1736,69,55,,2631021,2572694,5397,3.42581
+v61/c2/astra-spec,mini-RUA,GPT-6 Astra,55,Turn off the sink faucet.,True,finished,37.54,145,6,5,0.0,56139,37385,551,0.25248
+v61/c3/astra-spec,mini-RUA,GPT-6 Astra,55,Turn off the sink faucet.,True,finished,35.49,144,6,5,0.0,56188,37402,495,0.25001
+v61/n1/codex-6.2,Codex,GPT-6.2 Astra,55,Turn off the sink faucet.,True,finished,128.33,652,15,12,,377219,342265,816,0.44918
+v61/n1/gpt-6.2-astra-spec,mini-RUA,GPT-6.2 Astra,55,Turn off the sink faucet.,True,finished,48.55,235,7,6,0.0,72382,46522,242,0.23517
+v61/c2/claude-code,Claude Code,Opus 5.5,55,Turn off the sink faucet.,True,finished,171.45,919,22,30,,654642,623085,6072,0.4038
+v61/c2/opus-spec,mini-RUA,Opus 5.5,55,Turn off the sink faucet.,True,finished,162.75,673,15,38,0.0,215829,124208,5845,0.55696
+v62/n1/claude-code-5.6,Claude Code,Opus 5.6,55,Turn off the sink faucet.,True,finished,151.44,718,17,33,,621761,579672,9456,0.5154654000000001
+v61/n1/opus-5.6-spec,mini-RUA,Opus 5.6,55,Turn off the sink faucet.,True,finished,244.75,608,16,47,0.0,267482,142446,16314,0.9257372
+v61/c2/codex,Codex,GPT-6 Astra,56,Turn off the front left burner of the stove.,False,agent_exited_0,529.6,2858,85,80,,3197507,3135810,9782,4.24188
+v61/c3/codex,Codex,GPT-6 Astra,56,Turn off the front left burner of the stove.,False,agent_exited_0,383.23,2110,64,73,,2176893,2123749,6984,3.00439
+v61/c2/astra-spec,mini-RUA,GPT-6 Astra,56,Turn off the front left burner of the stove.,False,ended,373.29,3000,40,107,0.0,593784,405732,3198,2.44615
+v61/c3/astra-spec,mini-RUA,GPT-6 Astra,56,Turn off the front left burner of the stove.,False,ended,310.18,3000,26,72,0.0,350824,242493,2205,1.43605
+v61/n1/codex-6.2,Codex,GPT-6.2 Astra,56,Turn off the front left burner of the stove.,False,agent_exited_0,159.1,607,20,28,,568099,525992,1403,0.60337
+v61/n1/gpt-6.2-astra-spec,mini-RUA,GPT-6.2 Astra,56,Turn off the front left burner of the stove.,True,finished,178.99,1160,21,47,0.0,270131,168723,1179,0.92591
+v61/c2/claude-code,Claude Code,Opus 5.5,56,Turn off the front left burner of the stove.,False,ended,597.84,3000,54,106,,2658191,2582769,21449,1.32254
+v61/c2/opus-spec,mini-RUA,Opus 5.5,56,Turn off the front left burner of the stove.,False,ended,597.19,3000,49,142,0.0,933278,558455,20158,2.25711
+v62/n1/claude-code-5.6,Claude Code,Opus 5.6,56,Turn off the front left burner of the stove.,True,finished,294.62,1245,27,74,,1308408,1242245,18739,0.9539899999999999
+v61/n1/opus-5.6-spec,mini-RUA,Opus 5.6,56,Turn off the front left burner of the stove.,True,ended,942.51,3000,49,207,0.0,1043207,608566,43411,3.0214702
+v61/c2/codex,Codex,GPT-6 Astra,57,Turn on the blender by pressing the power button.,False,agent_exited_0,607.15,2328,92,56,,3692068,3628589,5739,4.55033
+v61/c3/codex,Codex,GPT-6 Astra,57,Turn on the blender by pressing the power button.,True,agent_exited_0,446.64,2259,69,63,,2354900,2303574,6044,3.11903
+v61/c2/astra-spec,mini-RUA,GPT-6 Astra,57,Turn on the blender by pressing the power button.,False,budget,510.14,2789,64,96,0.0,1052033,727879,4319,4.18537
+v61/c3/astra-spec,mini-RUA,GPT-6 Astra,57,Turn on the blender by pressing the power button.,False,ended,500.89,3000,57,87,0.0,903727,626749,3710,3.58203
+v61/n1/codex-6.2,Codex,GPT-6.2 Astra,57,Turn on the blender by pressing the power button.,True,finished,151.48,571,18,17,,471238,433700,947,0.51166
+v61/n1/gpt-6.2-astra-spec,mini-RUA,GPT-6.2 Astra,57,Turn on the blender by pressing the power button.,True,ended,541.99,3000,62,72,0.0,1009382,667192,2005,3.0846
+v61/c2/claude-code,Claude Code,Opus 5.5,57,Turn on the blender by pressing the power button.,True,finished,90.58,390,16,16,,394621,373172,3491,0.25167
+v61/c2/opus-spec,mini-RUA,Opus 5.5,57,Turn on the blender by pressing the power button.,True,ended,596.08,3000,50,135,0.0,991787,605631,17943,2.27701
+v62/n1/claude-code-5.6,Claude Code,Opus 5.6,57,Turn on the blender by pressing the power button.,True,agent_exited_1,335.76,978,29,75,,1621699,1535247,21331,1.1658734
+v61/n1/opus-5.6-spec,mini-RUA,Opus 5.6,57,Turn on the blender by pressing the power button.,False,ended,1229.25,3000,81,302,0.0,2103363,1293233,53640,5.1326766
+v61/c2/codex,Codex,GPT-6 Astra,58,Press down the lever to turn on the electric kettle.,True,agent_exited_0,367.82,1672,62,41,,2138983,2085279,5780,2.91132
+v61/c3/codex,Codex,GPT-6 Astra,58,Press down the lever to turn on the electric kettle.,False,agent_exited_0,214.28,1363,38,22,,1075661,1035126,3659,1.62343
+v61/c2/astra-spec,mini-RUA,GPT-6 Astra,58,Press down the lever to turn on the electric kettle.,False,ended,385.71,3000,45,71,0.0,670803,462796,2597,2.67272
+v61/c3/astra-spec,mini-RUA,GPT-6 Astra,58,Press down the lever to turn on the electric kettle.,False,budget,464.0,2818,64,83,0.0,1033639,714513,3257,4.06862
+v61/n1/codex-6.2,Codex,GPT-6.2 Astra,58,Press down the lever to turn on the electric kettle.,False,agent_exited_0,262.69,1414,29,29,,1071082,1011635,1365,0.93483
+v61/n1/gpt-6.2-astra-spec,mini-RUA,GPT-6.2 Astra,58,Press down the lever to turn on the electric kettle.,False,ended,639.59,3000,53,53,0.0,828770,541053,2030,2.59936
+v61/c2/claude-code,Claude Code,Opus 5.5,58,Press down the lever to turn on the electric kettle.,False,finished,171.08,662,23,28,,752326,716326,7113,0.46548
+v61/c2/opus-spec,mini-RUA,Opus 5.5,58,Press down the lever to turn on the electric kettle.,True,ended,758.97,3000,76,155,1.0,1657871,1030214,25029,3.64581
+v62/n1/claude-code-5.6,Claude Code,Opus 5.6,58,Press down the lever to turn on the electric kettle.,False,agent_exited_1,599.26,2500,40,91,,2591606,2483730,36845,1.7729480000000002
+v61/n1/opus-5.6-spec,mini-RUA,Opus 5.6,58,Press down the lever to turn on the electric kettle.,False,ended,1447.7,3000,67,236,0.0,1661684,1035072,103869,5.2101514
+v61/c2/codex,Codex,GPT-6 Astra,59,Press the start button on the microwave.,False,ended,456.52,3000,71,65,,2347237,2295020,6196,3.12699
+v61/c3/codex,Codex,GPT-6 Astra,59,Press the start button on the microwave.,True,agent_exited_0,520.6,2618,81,65,,2823443,2766927,5650,3.61459
+v61/c2/astra-spec,mini-RUA,GPT-6 Astra,59,Press the start button on the microwave.,False,ended,432.63,3000,48,78,2.0,740839,504971,3304,3.02885
+v61/c3/astra-spec,mini-RUA,GPT-6 Astra,59,Press the start button on the microwave.,False,ended,416.52,3000,43,88,1.0,641484,448113,2772,2.52042
+v61/n1/codex-6.2,Codex,GPT-6.2 Astra,59,Press the start button on the microwave.,False,finished,16.23,84,6,1,,109316,89108,320,0.21011
+v61/n1/gpt-6.2-astra-spec,mini-RUA,GPT-6.2 Astra,59,Press the start button on the microwave.,False,finished,52.31,207,6,5,0.0,56350,33431,668,0.22344
+v61/c2/claude-code,Claude Code,Opus 5.5,59,Press the start button on the microwave.,False,finished,44.19,117,10,4,,217998,202101,2193,0.16375
+v61/c2/opus-spec,mini-RUA,Opus 5.5,59,Press the start button on the microwave.,False,ended,511.9,3000,43,74,0.0,776457,471980,13294,1.77043
+v62/n1/claude-code-5.6,Claude Code,Opus 5.6,59,Press the start button on the microwave.,False,agent_exited_1,485.57,2305,40,106,,2420558,2321882,24086,1.4393984000000002
+v61/n1/opus-5.6-spec,mini-RUA,Opus 5.6,59,Press the start button on the microwave.,True,finished,363.11,1206,35,96,5.0,716015,417290,17586,1.8068340000000005
+v61/c2/codex,Codex,GPT-6 Astra,60,Turn on the sink faucet.,False,agent_exited_0,506.47,2515,57,98,,2585022,2507202,9423,3.75655
+v61/c3/codex,Codex,GPT-6 Astra,60,Turn on the sink faucet.,False,agent_exited_0,444.74,2277,45,88,,1976140,1903362,7233,2.99279
+v61/c2/astra-spec,mini-RUA,GPT-6 Astra,60,Turn on the sink faucet.,False,ended,442.52,3000,59,93,0.0,938970,659961,2753,3.5877
+v61/c3/astra-spec,mini-RUA,GPT-6 Astra,60,Turn on the sink faucet.,True,finished,217.01,1333,29,32,0.0,390534,265438,1471,1.58995
+v61/n1/codex-6.2,Codex,GPT-6.2 Astra,60,Turn on the sink faucet.,False,ended,648.53,3000,54,70,,2765052,2683735,3327,1.85711
+v61/n1/gpt-6.2-astra-spec,mini-RUA,GPT-6.2 Astra,60,Turn on the sink faucet.,False,ended,603.61,3000,41,92,0.0,603247,389848,1999,1.94309
+v61/c2/claude-code,Claude Code,Opus 5.5,60,Turn on the sink faucet.,True,finished,200.42,1092,24,44,,738974,693764,6842,0.50159
+v61/c2/opus-spec,mini-RUA,Opus 5.5,60,Turn on the sink faucet.,False,ended,569.61,3000,46,124,0.0,854163,518453,18764,2.03885
+v62/n1/claude-code-5.6,Claude Code,Opus 5.6,60,Turn on the sink faucet.,False,agent_exited_1,571.61,1905,42,89,,2890926,2782867,35341,1.8036064
+v61/n1/opus-5.6-spec,mini-RUA,Opus 5.6,60,Turn on the sink faucet.,False,ended,807.73,3000,45,141,0.0,942407,560395,44382,2.7718290000000003
+v61/c2/codex,Codex,GPT-6 Astra,61,Turn on the front left burner of the stove.,False,agent_exited_0,293.53,2034,51,51,,1535551,1491393,4734,2.16967
+v61/c3/codex,Codex,GPT-6 Astra,61,Turn on the front left burner of the stove.,True,finished,79.73,386,24,12,,540334,510463,1913,0.90482
+v61/c2/astra-spec,mini-RUA,GPT-6 Astra,61,Turn on the front left burner of the stove.,False,ended,388.95,3000,48,66,0.0,732047,502586,3133,2.95385
+v61/c3/astra-spec,mini-RUA,GPT-6 Astra,61,Turn on the front left burner of the stove.,False,budget,453.99,2936,62,95,1.0,1031214,719706,4827,4.07614
+v61/n1/codex-6.2,Codex,GPT-6.2 Astra,61,Turn on the front left burner of the stove.,True,finished,83.62,307,18,15,,460712,423027,1067,0.51337
+v61/n1/gpt-6.2-astra-spec,mini-RUA,GPT-6.2 Astra,61,Turn on the front left burner of the stove.,True,finished,139.22,727,17,23,0.0,210749,130989,739,0.72004
+v61/c2/claude-code,Claude Code,Opus 5.5,61,Turn on the front left burner of the stove.,False,ended,816.59,3000,69,191,,4168322,4071774,28772,1.8724
+v61/c2/opus-spec,mini-RUA,Opus 5.5,61,Turn on the front left burner of the stove.,True,finished,243.85,948,25,39,0.0,396604,226897,8211,0.9888
+v62/n1/claude-code-5.6,Claude Code,Opus 5.6,61,Turn on the front left burner of the stove.,True,ended,600.45,3000,50,178,,3306208,3190259,33962,1.8969368
+v61/n1/opus-5.6-spec,mini-RUA,Opus 5.6,61,Turn on the front left burner of the stove.,True,finished,167.16,390,14,42,0.0,237821,129830,9878,0.714083
+v61/c2/codex,Codex,GPT-6 Astra,62,Push down the lever of the toaster to turn it on.,True,finished,78.14,372,18,17,,420212,386049,2442,0.84978
+v61/c3/codex,Codex,GPT-6 Astra,62,Push down the lever of the toaster to turn it on.,True,finished,49.18,135,17,11,,370008,339763,1840,0.73421
+v61/c2/astra-spec,mini-RUA,GPT-6 Astra,62,Push down the lever of the toaster to turn it on.,True,finished,58.56,186,9,11,0.0,95583,62044,825,0.43868
+v61/c3/astra-spec,mini-RUA,GPT-6 Astra,62,Push down the lever of the toaster to turn it on.,True,finished,74.41,447,10,11,0.0,109737,74154,678,0.46388
+v61/n1/codex-6.2,Codex,GPT-6.2 Astra,62,Push down the lever of the toaster to turn it on.,True,finished,19.36,68,7,3,,137661,114339,382,0.24759
+v61/n1/gpt-6.2-astra-spec,mini-RUA,GPT-6.2 Astra,62,Push down the lever of the toaster to turn it on.,True,finished,53.58,201,5,4,0.0,42338,22420,1045,0.21011
+v61/c2/claude-code,Claude Code,Opus 5.5,62,Push down the lever of the toaster to turn it on.,True,finished,66.66,149,15,11,,372125,351218,3046,0.23567
+v61/c2/opus-spec,mini-RUA,Opus 5.5,62,Push down the lever of the toaster to turn it on.,True,finished,76.93,158,8,13,0.0,97658,46865,3235,0.30243
+v62/n1/claude-code-5.6,Claude Code,Opus 5.6,62,Push down the lever of the toaster to turn it on.,True,finished,51.82,196,10,13,,269498,245370,3847,0.246634
+v61/n1/opus-5.6-spec,mini-RUA,Opus 5.6,62,Push down the lever of the toaster to turn it on.,True,finished,73.1,126,9,18,0.0,125656,61198,3863,0.3797316
+v61/c2/codex,Codex,GPT-6 Astra,63,Turn on the toaster oven by setting the timer.,True,finished,216.97,1368,43,55,,1191409,1151021,3624,1.7361
+v61/c3/codex,Codex,GPT-6 Astra,63,Turn on the toaster oven by setting the timer.,True,finished,152.57,951,23,39,,679032,635973,3049,1.21901
+v61/c2/astra-spec,mini-RUA,GPT-6 Astra,63,Turn on the toaster oven by setting the timer.,True,finished,180.36,1368,20,33,0.0,255502,169282,1664,1.11468
+v61/c3/astra-spec,mini-RUA,GPT-6 Astra,63,Turn on the toaster oven by setting the timer.,True,ended,387.47,3000,32,91,3.0,464701,310926,6125,2.15493
+v61/n1/codex-6.2,Codex,GPT-6.2 Astra,63,Turn on the toaster oven by setting the timer.,True,finished,60.35,370,14,10,,304656,276575,696,0.36312
+v61/n1/gpt-6.2-astra-spec,mini-RUA,GPT-6.2 Astra,63,Turn on the toaster oven by setting the timer.,True,finished,63.79,211,7,6,0.0,72525,46637,976,0.2648
+v61/c2/claude-code,Claude Code,Opus 5.5,63,Turn on the toaster oven by setting the timer.,True,finished,143.9,519,22,31,,663489,620959,6871,0.47422
+v61/c2/opus-spec,mini-RUA,Opus 5.5,63,Turn on the toaster oven by setting the timer.,True,finished,527.91,2048,37,125,6.0,736950,424770,18958,1.90067
+v62/n1/claude-code-5.6,Claude Code,Opus 5.6,63,Turn on the toaster oven by setting the timer.,True,finished,95.57,239,14,25,,431822,400687,7354,0.3828644
+v61/n1/opus-5.6-spec,mini-RUA,Opus 5.6,63,Turn on the toaster oven by setting the timer.,True,finished,162.03,271,11,27,0.0,182638,102407,11073,0.6027664000000001
+v61/c2/codex,Codex,GPT-6 Astra,64,Turn the sink spout to the right.,True,finished,51.54,302,15,7,,306733,281424,1153,0.59216
+v61/c3/codex,Codex,GPT-6 Astra,64,Turn the sink spout to the right.,True,finished,106.45,817,17,18,,407269,375051,2132,0.80383
+v61/c2/astra-spec,mini-RUA,GPT-6 Astra,64,Turn the sink spout to the right.,True,finished,66.39,316,10,11,0.0,109785,74151,765,0.46874
+v61/c3/astra-spec,mini-RUA,GPT-6 Astra,64,Turn the sink spout to the right.,False,finished,32.55,94,6,5,0.0,56138,37379,393,0.24462
+v61/n1/codex-6.2,Codex,GPT-6.2 Astra,64,Turn the sink spout to the right.,True,finished,41.17,239,10,10,,207788,182548,538,0.29646
+v61/n1/gpt-6.2-astra-spec,mini-RUA,GPT-6.2 Astra,64,Turn the sink spout to the right.,True,finished,36.39,137,5,7,0.0,42201,22297,276,0.17919
+v61/c2/claude-code,Claude Code,Opus 5.5,64,Turn the sink spout to the right.,False,finished,35.59,125,9,7,,181009,168320,1410,0.12529
+v61/c2/opus-spec,mini-RUA,Opus 5.5,64,Turn the sink spout to the right.,True,finished,90.53,460,8,14,0.0,97134,47690,2756,0.28636
+v62/n1/claude-code-5.6,Claude Code,Opus 5.6,64,Turn the sink spout to the right.,True,finished,63.27,255,9,14,,248308,223915,4411,0.25495
+v61/n1/opus-5.6-spec,mini-RUA,Opus 5.6,64,Turn the sink spout to the right.,True,finished,53.53,179,5,8,0.0,49883,21359,2676,0.18224579999999999

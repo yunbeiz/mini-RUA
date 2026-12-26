@@ -1,0 +1,521 @@
+tracker_rule,run_number,system,model,task,language,success,exit,wall,steps,robot_time_s,turns,commands,doubts,input,cached,output,cost,run
+earlier,1,Codex,GPT-6 Astra,0,Decrease the toaster oven temperature.,True,finished,131.03,586,29.3,24,27,,642571,603573,3015,1.1443,v43/c1/codex
+earlier,2,Codex,GPT-6 Astra,0,Decrease the toaster oven temperature.,False,finished,74.47,418,20.900000000000002,17,17,,408594,376107,1999,0.80093,v61o/x3/codex
+released,1,Codex,GPT-6 Astra,0,Decrease the toaster oven temperature.,True,finished,118.86,647,32.35,29,21,,684130,652794,1902,1.06125,v61/c2/codex
+released,2,Codex,GPT-6 Astra,0,Decrease the toaster oven temperature.,True,finished,119.96,811,40.550000000000004,20,34,,518460,481934,2711,0.98274,v61/c3/codex
+earlier,1,mini-RUA,GPT-6 Astra,0,Decrease the toaster oven temperature.,False,finished,73.73,300,15.0,7,16,0.0,72630,51542,1637,0.34427,v43/c1/astra-spec
+earlier,2,mini-RUA,GPT-6 Astra,0,Decrease the toaster oven temperature.,False,finished,119.95,979,48.95,12,31,1.0,141960,89961,1448,0.68235,v61o/x3/astra-spec
+released,1,mini-RUA,GPT-6 Astra,0,Decrease the toaster oven temperature.,True,finished,337.14,2570,128.5,36,71,0.0,518618,351761,2594,2.15003,v61/c2/astra-spec
+released,2,mini-RUA,GPT-6 Astra,0,Decrease the toaster oven temperature.,False,finished,136.21,894,44.7,17,32,0.0,209875,140494,1470,0.9078,v61/c3/astra-spec
+earlier,1,Codex,GPT-6 Astra,1,The water running in the sink is hot. Adjust the faucet handle to run the water cold. Make sure to keep the water on.,True,agent_exited_0,353.55,1808,90.4,52,41,,1593853,1547476,4885,2.2555,v43/c1/codex
+earlier,2,Codex,GPT-6 Astra,1,The water running in the sink is hot. Adjust the faucet handle to run the water cold. Make sure to keep the water on.,False,agent_exited_0,556.76,2574,128.70000000000002,87,90,,3382493,3319773,9598,4.42687,v61o/x3/codex
+released,1,Codex,GPT-6 Astra,1,The water running in the sink is hot. Adjust the faucet handle to run the water cold. Make sure to keep the water on.,False,agent_exited_0,1041.67,2878,143.9,127,97,,6978581,6881788,13637,8.53157,v61/c2/codex
+released,2,Codex,GPT-6 Astra,1,The water running in the sink is hot. Adjust the faucet handle to run the water cold. Make sure to keep the water on.,False,ended,663.16,3000,150.0,92,93,,4055146,3982495,10177,5.21786,v61/c3/codex
+earlier,1,mini-RUA,GPT-6 Astra,1,The water running in the sink is hot. Adjust the faucet handle to run the water cold. Make sure to keep the water on.,True,budget,491.69,2280,114.0,63,66,0.0,1047930,737654,4141,4.04746,v43/c1/astra-spec
+earlier,2,mini-RUA,GPT-6 Astra,1,The water running in the sink is hot. Adjust the faucet handle to run the water cold. Make sure to keep the water on.,False,finished,383.5,2156,107.80000000000001,54,58,0.0,860917,598678,3573,3.39972,v61o/x3/astra-spec
+released,1,mini-RUA,GPT-6 Astra,1,The water running in the sink is hot. Adjust the faucet handle to run the water cold. Make sure to keep the water on.,False,ended,404.4,3000,150.0,47,68,0.0,708605,497115,2594,2.74172,v61/c2/astra-spec
+released,2,mini-RUA,GPT-6 Astra,1,The water running in the sink is hot. Adjust the faucet handle to run the water cold. Make sure to keep the water on.,False,budget,467.12,2744,137.20000000000002,64,94,0.0,1045637,723157,4180,4.15696,v61/c3/astra-spec
+earlier,1,Codex,GPT-6 Astra,2,Pick up the wedge of cheese and place it on the slice of bread to prepare a simple cheese on bread dish.,True,finished,57.25,162,8.1,12,11,,253477,225038,1848,0.60183,v43/c1/codex
+earlier,2,Codex,GPT-6 Astra,2,Pick up the wedge of cheese and place it on the slice of bread to prepare a simple cheese on bread dish.,False,finished,96.94,439,21.950000000000003,17,24,,436353,399407,1887,0.86322,v61o/x3/codex
+released,1,Codex,GPT-6 Astra,2,Pick up the wedge of cheese and place it on the slice of bread to prepare a simple cheese on bread dish.,True,finished,295.55,795,39.75,54,44,,1660575,1613375,4666,2.31867,v61/c2/codex
+released,2,Codex,GPT-6 Astra,2,Pick up the wedge of cheese and place it on the slice of bread to prepare a simple cheese on bread dish.,True,finished,145.02,609,30.450000000000003,23,31,,612777,573609,3091,1.11984,v61/c3/codex
+earlier,1,mini-RUA,GPT-6 Astra,2,Pick up the wedge of cheese and place it on the slice of bread to prepare a simple cheese on bread dish.,True,finished,220.18,894,44.7,21,52,1.0,273700,182692,2987,1.24212,v43/c1/astra-spec
+earlier,2,mini-RUA,GPT-6 Astra,2,Pick up the wedge of cheese and place it on the slice of bread to prepare a simple cheese on bread dish.,False,finished,87.1,307,15.350000000000001,12,19,0.0,138317,89360,1223,0.64008,v61o/x3/astra-spec
+released,1,mini-RUA,GPT-6 Astra,2,Pick up the wedge of cheese and place it on the slice of bread to prepare a simple cheese on bread dish.,True,finished,82.13,289,14.450000000000001,10,18,0.0,110456,74570,1171,0.49198,v61/c2/astra-spec
+released,2,mini-RUA,GPT-6 Astra,2,Pick up the wedge of cheese and place it on the slice of bread to prepare a simple cheese on bread dish.,True,finished,117.79,407,20.35,15,25,1.0,186976,128900,1664,0.79286,v61/c3/astra-spec
+earlier,1,Codex,GPT-6 Astra,3,Close the lid blender by securely placing the lid on top.,False,agent_exited_0,558.63,2016,100.80000000000001,75,52,,2833718,2771905,6138,3.69693,v43/c1/codex
+earlier,2,Codex,GPT-6 Astra,3,Close the lid blender by securely placing the lid on top.,False,agent_exited_0,353.77,2386,119.30000000000001,56,43,,1756891,1709653,4482,2.40613,v61o/x3/codex
+released,1,Codex,GPT-6 Astra,3,Close the lid blender by securely placing the lid on top.,False,agent_exited_0,320.89,2100,105.0,37,39,,1344664,1283120,4368,2.11696,v61/c2/codex
+released,2,Codex,GPT-6 Astra,3,Close the lid blender by securely placing the lid on top.,False,agent_exited_0,269.14,1882,94.10000000000001,49,35,,1391730,1349364,3412,1.94362,v61/c3/codex
+earlier,1,mini-RUA,GPT-6 Astra,3,Close the lid blender by securely placing the lid on top.,False,ended,592.57,3000,150.0,63,77,0.0,1042787,734354,5184,4.07788,v43/c1/astra-spec
+earlier,2,mini-RUA,GPT-6 Astra,3,Close the lid blender by securely placing the lid on top.,False,finished,141.93,1082,54.1,17,19,0.0,209906,140514,1219,0.89538,v61o/x3/astra-spec
+released,1,mini-RUA,GPT-6 Astra,3,Close the lid blender by securely placing the lid on top.,False,ended,435.24,3000,150.0,48,61,0.0,724199,497101,3073,2.92173,v61/c2/astra-spec
+released,2,mini-RUA,GPT-6 Astra,3,Close the lid blender by securely placing the lid on top.,False,ended,401.68,3000,150.0,40,68,0.0,591206,404297,3259,2.43634,v61/c3/astra-spec
+earlier,1,Codex,GPT-6 Astra,4,Close the cabinet doors.,True,finished,161.2,1101,55.050000000000004,29,20,,679555,647401,2046,1.07124,v43/c1/codex
+earlier,2,Codex,GPT-6 Astra,4,Close the cabinet doors.,True,finished,189.41,1255,62.75,37,22,,978495,941479,1945,1.40889,v61o/x3/codex
+released,1,Codex,GPT-6 Astra,4,Close the cabinet doors.,True,finished,153.79,1198,59.900000000000006,32,19,,808443,773409,1659,1.2067,v61/c2/codex
+released,2,Codex,GPT-6 Astra,4,Close the cabinet doors.,True,finished,137.84,1133,56.650000000000006,28,15,,612854,582871,2061,0.98575,v61/c3/codex
+earlier,1,mini-RUA,GPT-6 Astra,4,Close the cabinet doors.,True,finished,135.63,921,46.050000000000004,11,17,0.0,127929,89733,1111,0.52724,v43/c1/astra-spec
+earlier,2,mini-RUA,GPT-6 Astra,4,Close the cabinet doors.,True,finished,88.81,724,36.2,9,12,0.0,95529,61988,964,0.4456,v61o/x3/astra-spec
+released,1,mini-RUA,GPT-6 Astra,4,Close the cabinet doors.,False,finished,129.5,985,49.25,12,16,0.0,138012,89131,984,0.62714,v61/c2/astra-spec
+released,2,mini-RUA,GPT-6 Astra,4,Close the cabinet doors.,True,finished,123.59,1004,50.2,10,22,0.0,110653,74675,1696,0.51926,v61/c3/astra-spec
+earlier,1,Codex,GPT-6 Astra,5,Close the dishwasher door.,True,finished,169.59,1111,55.550000000000004,32,19,,738139,705902,2332,1.14487,v43/c1/codex
+earlier,2,Codex,GPT-6 Astra,5,Close the dishwasher door.,True,finished,108.6,657,32.85,30,18,,677510,647047,1914,1.04738,v61o/x3/codex
+released,1,Codex,GPT-6 Astra,5,Close the dishwasher door.,True,finished,81.89,465,23.25,24,12,,512816,484937,1615,0.84448,v61/c2/codex
+released,2,Codex,GPT-6 Astra,5,Close the dishwasher door.,True,finished,300.33,1941,97.05000000000001,61,40,,1944619,1895055,5436,2.66249,v61/c3/codex
+earlier,1,mini-RUA,GPT-6 Astra,5,Close the dishwasher door.,True,finished,86.06,470,23.5,10,11,0.0,110249,74515,555,0.4596,v43/c1/astra-spec
+earlier,2,mini-RUA,GPT-6 Astra,5,Close the dishwasher door.,True,finished,91.78,560,28.0,11,10,0.0,126798,88907,622,0.49892,v61o/x3/astra-spec
+released,1,mini-RUA,GPT-6 Astra,5,Close the dishwasher door.,False,finished,162.78,1165,58.25,17,22,0.0,208810,139712,1125,0.88694,v61/c2/astra-spec
+released,2,mini-RUA,GPT-6 Astra,5,Close the dishwasher door.,True,finished,281.27,1880,94.0,32,38,0.0,445350,301047,1464,1.81728,v61/c3/astra-spec
+earlier,1,Codex,GPT-6 Astra,6,Close the right drawer.,False,finished,43.66,196,9.8,14,5,,256889,234554,930,0.5044,v43/c1/codex
+earlier,2,Codex,GPT-6 Astra,6,Close the right drawer.,False,finished,30.93,141,7.050000000000001,12,4,,228032,205265,514,0.45864,v61o/x3/codex
+released,1,Codex,GPT-6 Astra,6,Close the right drawer.,False,finished,27.42,112,5.6000000000000005,12,4,,222823,200487,786,0.46315,v61/c2/codex
+released,2,Codex,GPT-6 Astra,6,Close the right drawer.,False,finished,70.63,472,23.6,19,10,,371975,347547,1299,0.65678,v61/c3/codex
+earlier,1,mini-RUA,GPT-6 Astra,6,Close the right drawer.,True,finished,53.22,264,13.200000000000001,6,6,0.0,56411,37577,403,0.24607,v43/c1/astra-spec
+earlier,2,mini-RUA,GPT-6 Astra,6,Close the right drawer.,True,finished,47.57,334,16.7,5,6,0.0,42213,25582,442,0.21399,v61o/x3/astra-spec
+released,1,mini-RUA,GPT-6 Astra,6,Close the right drawer.,True,finished,38.44,214,10.700000000000001,5,4,0.0,42133,25550,382,0.21048,v61/c2/astra-spec
+released,2,mini-RUA,GPT-6 Astra,6,Close the right drawer.,True,finished,38.32,249,12.450000000000001,4,3,0.0,30251,15863,387,0.17909,v61/c3/astra-spec
+earlier,1,Codex,GPT-6 Astra,7,Close the lid of the electric kettle.,True,finished,66.76,170,8.5,15,10,,325230,295789,1828,0.6816,v43/c1/codex
+earlier,2,Codex,GPT-6 Astra,7,Close the lid of the electric kettle.,True,finished,88.33,345,17.25,25,13,,594901,563113,2074,0.98469,v61o/x3/codex
+released,1,Codex,GPT-6 Astra,7,Close the lid of the electric kettle.,True,finished,56.0,205,10.25,16,11,,360786,330564,1875,0.72653,v61/c2/codex
+released,2,Codex,GPT-6 Astra,7,Close the lid of the electric kettle.,True,finished,52.61,227,11.350000000000001,16,12,,338895,310511,1544,0.67155,v61/c3/codex
+earlier,1,mini-RUA,GPT-6 Astra,7,Close the lid of the electric kettle.,True,finished,40.84,102,5.1000000000000005,7,6,0.0,72532,51560,491,0.28583,v43/c1/astra-spec
+earlier,2,mini-RUA,GPT-6 Astra,7,Close the lid of the electric kettle.,True,finished,56.58,226,11.3,10,12,0.0,111211,75259,853,0.47743,v61o/x3/astra-spec
+released,1,mini-RUA,GPT-6 Astra,7,Close the lid of the electric kettle.,True,finished,46.92,149,7.45,8,7,0.0,82911,51693,616,0.39467,v61/c2/astra-spec
+released,2,mini-RUA,GPT-6 Astra,7,Close the lid of the electric kettle.,True,finished,35.05,128,6.4,6,5,0.0,56434,37599,541,0.253,v61/c3/astra-spec
+earlier,1,Codex,GPT-6 Astra,8,Close the fridge doors.,True,finished,109.39,678,33.9,24,13,,493090,466714,1449,0.80292,v43/c1/codex
+earlier,2,Codex,GPT-6 Astra,8,Close the fridge doors.,True,finished,151.3,1490,74.5,27,23,,598206,569373,1878,0.9516,v61o/x3/codex
+released,1,Codex,GPT-6 Astra,8,Close the fridge doors.,True,finished,102.19,730,36.5,25,15,,537757,509102,1766,0.88395,v61/c2/codex
+released,2,Codex,GPT-6 Astra,8,Close the fridge doors.,False,finished,99.38,724,36.2,25,15,,528544,500620,1560,0.85786,v61/c3/codex
+earlier,1,mini-RUA,GPT-6 Astra,8,Close the fridge doors.,False,finished,136.09,627,31.35,15,14,0.0,183902,128392,813,0.72414,v43/c1/astra-spec
+earlier,2,mini-RUA,GPT-6 Astra,8,Close the fridge doors.,True,finished,120.41,967,48.35,11,17,0.0,127134,89122,814,0.50994,v61o/x3/astra-spec
+released,1,mini-RUA,GPT-6 Astra,8,Close the fridge doors.,True,finished,122.34,917,45.85,11,13,0.0,126981,89038,667,0.50182,v61/c2/astra-spec
+released,2,mini-RUA,GPT-6 Astra,8,Close the fridge doors.,True,finished,94.87,659,32.95,9,11,0.0,95491,61930,661,0.43059,v61/c3/astra-spec
+earlier,1,Codex,GPT-6 Astra,9,Fully close the fridge drawer.,True,finished,45.99,205,10.25,16,7,,308600,285001,1097,0.57584,v43/c1/codex
+earlier,2,Codex,GPT-6 Astra,9,Fully close the fridge drawer.,True,finished,55.73,341,17.05,16,10,,329043,303600,1211,0.61858,v61o/x3/codex
+released,1,Codex,GPT-6 Astra,9,Fully close the fridge drawer.,True,finished,27.43,125,6.25,12,4,,220553,198885,829,0.45702,v61/c2/codex
+released,2,Codex,GPT-6 Astra,9,Fully close the fridge drawer.,True,finished,48.04,294,14.700000000000001,16,7,,313602,289935,734,0.5633,v61/c3/codex
+earlier,1,mini-RUA,GPT-6 Astra,9,Fully close the fridge drawer.,True,finished,40.87,203,10.15,5,4,0.0,42087,25526,627,0.22249,v43/c1/astra-spec
+earlier,2,mini-RUA,GPT-6 Astra,9,Fully close the fridge drawer.,True,finished,47.34,299,14.950000000000001,6,7,0.0,56204,37420,589,0.25471,v61o/x3/astra-spec
+released,1,mini-RUA,GPT-6 Astra,9,Fully close the fridge drawer.,True,finished,45.45,163,8.15,7,6,0.0,72581,51608,690,0.29584,v61/c2/astra-spec
+released,2,mini-RUA,GPT-6 Astra,9,Fully close the fridge drawer.,True,finished,53.71,346,17.3,6,5,0.0,56328,37513,700,0.26066,v61/c3/astra-spec
+earlier,1,Codex,GPT-6 Astra,10,Close the microwave door.,True,finished,105.67,766,38.300000000000004,20,11,,415213,388146,1549,0.73627,v43/c1/codex
+earlier,2,Codex,GPT-6 Astra,10,Close the microwave door.,False,finished,88.84,500,25.0,26,14,,581157,551744,1387,0.91522,v61o/x3/codex
+released,1,Codex,GPT-6 Astra,10,Close the microwave door.,True,finished,99.69,867,43.35,22,13,,467909,441024,1420,0.78087,v61/c2/codex
+released,2,Codex,GPT-6 Astra,10,Close the microwave door.,True,finished,58.92,438,21.900000000000002,15,7,,291479,266600,1223,0.57654,v61/c3/codex
+earlier,1,mini-RUA,GPT-6 Astra,10,Close the microwave door.,True,finished,186.53,1194,59.7,17,18,0.0,209427,140060,936,0.88053,v43/c1/astra-spec
+earlier,2,mini-RUA,GPT-6 Astra,10,Close the microwave door.,False,finished,100.58,717,35.85,12,12,0.0,138352,89361,676,0.61307,v61o/x3/astra-spec
+released,1,mini-RUA,GPT-6 Astra,10,Close the microwave door.,True,finished,116.47,1190,59.5,8,13,0.0,83471,51892,645,0.39993,v61/c2/astra-spec
+released,2,mini-RUA,GPT-6 Astra,10,Close the microwave door.,True,finished,100.12,794,39.7,9,10,0.0,95475,61911,636,0.42935,v61/c3/astra-spec
+earlier,1,Codex,GPT-6 Astra,11,Close the oven door.,True,finished,324.28,1796,89.80000000000001,53,36,,1443876,1404274,3695,1.98504,v43/c1/codex
+earlier,2,Codex,GPT-6 Astra,11,Close the oven door.,True,finished,202.15,1338,66.9,42,34,,1060296,1024825,2944,1.52673,v61o/x3/codex
+released,1,Codex,GPT-6 Astra,11,Close the oven door.,True,finished,136.35,983,49.150000000000006,31,21,,690630,660712,1877,1.05374,v61/c2/codex
+released,2,Codex,GPT-6 Astra,11,Close the oven door.,False,finished,195.62,1054,52.7,35,27,,948603,910132,2117,1.40069,v61/c3/codex
+earlier,1,mini-RUA,GPT-6 Astra,11,Close the oven door.,True,finished,134.52,704,35.2,13,14,0.0,150727,99817,628,0.64032,v43/c1/astra-spec
+earlier,2,mini-RUA,GPT-6 Astra,11,Close the oven door.,False,finished,139.39,913,45.650000000000006,15,20,0.0,184009,128484,781,0.72278,v61o/x3/astra-spec
+released,1,mini-RUA,GPT-6 Astra,11,Close the oven door.,True,finished,133.06,721,36.050000000000004,16,17,0.0,194703,128065,763,0.83259,v61/c2/astra-spec
+released,2,mini-RUA,GPT-6 Astra,11,Close the oven door.,False,ended,412.44,3000,150.0,33,53,0.0,461284,316137,1962,1.86571,v61/c3/astra-spec
+earlier,1,Codex,GPT-6 Astra,12,Close the stand mixer head.,True,finished,139.6,833,41.650000000000006,30,15,,703680,671492,1928,1.08977,v43/c1/codex
+earlier,2,Codex,GPT-6 Astra,12,Close the stand mixer head.,True,finished,56.66,363,18.150000000000002,18,9,,361859,336927,1133,0.6429,v61o/x3/codex
+released,1,Codex,GPT-6 Astra,12,Close the stand mixer head.,True,finished,141.94,1037,51.85,32,18,,766921,733873,2180,1.17335,v61/c2/codex
+released,2,Codex,GPT-6 Astra,12,Close the stand mixer head.,True,finished,164.49,1281,64.05,33,17,,793556,761117,2279,1.19946,v61/c3/codex
+earlier,1,mini-RUA,GPT-6 Astra,12,Close the stand mixer head.,True,finished,361.57,2270,113.5,35,46,0.0,498389,347659,1885,1.94921,v43/c1/astra-spec
+earlier,2,mini-RUA,GPT-6 Astra,12,Close the stand mixer head.,True,finished,99.42,872,43.6,10,11,0.0,110404,74578,588,0.46224,v61o/x3/astra-spec
+released,1,mini-RUA,GPT-6 Astra,12,Close the stand mixer head.,True,finished,98.85,849,42.45,10,10,0.0,110378,74584,699,0.46747,v61/c2/astra-spec
+released,2,mini-RUA,GPT-6 Astra,12,Close the stand mixer head.,True,finished,111.81,879,43.95,12,12,0.0,137808,89080,665,0.60961,v61/c3/astra-spec
+earlier,1,Codex,GPT-6 Astra,13,Close the toaster oven door.,False,finished,259.04,978,48.900000000000006,50,45,,1451508,1408595,4239,2.04968,v43/c1/codex
+earlier,2,Codex,GPT-6 Astra,13,Close the toaster oven door.,False,finished,72.45,532,26.6,18,12,,396415,366888,1814,0.75286,v61o/x3/codex
+released,1,Codex,GPT-6 Astra,13,Close the toaster oven door.,True,finished,140.48,1070,53.5,22,21,,580097,541845,3143,1.08152,v61/c2/codex
+released,2,Codex,GPT-6 Astra,13,Close the toaster oven door.,True,finished,65.67,364,18.2,14,12,,325540,295126,1371,0.66782,v61/c3/codex
+earlier,1,mini-RUA,GPT-6 Astra,13,Close the toaster oven door.,True,finished,165.41,908,45.400000000000006,18,34,0.0,223947,152819,998,0.914,v43/c1/astra-spec
+earlier,2,mini-RUA,GPT-6 Astra,13,Close the toaster oven door.,True,finished,58.09,382,19.1,8,9,0.0,83142,51790,421,0.38636,v61o/x3/astra-spec
+released,1,mini-RUA,GPT-6 Astra,13,Close the toaster oven door.,False,finished,120.06,684,34.2,15,20,0.0,183027,127756,909,0.72592,v61/c2/astra-spec
+released,2,mini-RUA,GPT-6 Astra,13,Close the toaster oven door.,True,finished,69.96,393,19.650000000000002,9,8,0.0,95276,61859,547,0.42338,v61/c3/astra-spec
+earlier,1,Codex,GPT-6 Astra,14,Pick the mug from under the coffee machine dispenser and place it on the counter.,True,finished,93.77,440,22.0,18,16,,434961,400828,1471,0.81571,v43/c1/codex
+earlier,2,Codex,GPT-6 Astra,14,Pick the mug from under the coffee machine dispenser and place it on the counter.,False,finished,51.21,133,6.65,20,9,,429725,401854,1060,0.73356,v61o/x3/codex
+released,1,Codex,GPT-6 Astra,14,Pick the mug from under the coffee machine dispenser and place it on the counter.,True,finished,160.91,777,38.85,35,17,,980587,939466,3167,1.50903,v61/c2/codex
+released,2,Codex,GPT-6 Astra,14,Pick the mug from under the coffee machine dispenser and place it on the counter.,True,finished,50.12,269,13.450000000000001,13,13,,269006,241919,1538,0.58969,v61/c3/codex
+earlier,1,mini-RUA,GPT-6 Astra,14,Pick the mug from under the coffee machine dispenser and place it on the counter.,False,finished,114.96,589,29.450000000000003,14,19,0.0,166874,113480,1142,0.70452,v43/c1/astra-spec
+earlier,2,mini-RUA,GPT-6 Astra,14,Pick the mug from under the coffee machine dispenser and place it on the counter.,False,finished,112.45,628,31.400000000000002,18,21,0.0,223711,152717,1039,0.91461,v61o/x3/astra-spec
+released,1,mini-RUA,GPT-6 Astra,14,Pick the mug from under the coffee machine dispenser and place it on the counter.,False,finished,189.59,1229,61.45,26,46,0.0,348274,239070,1629,1.41256,v61/c2/astra-spec
+released,2,mini-RUA,GPT-6 Astra,14,Pick the mug from under the coffee machine dispenser and place it on the counter.,True,finished,66.51,229,11.450000000000001,11,12,0.0,127188,89219,857,0.51176,v61/c3/astra-spec
+earlier,1,Codex,GPT-6 Astra,15,Pick the mug from the counter and place it under the coffee machine dispenser.,False,agent_exited_0,152.74,1008,50.400000000000006,21,18,,557147,518471,2007,1.00558,v43/c1/codex
+earlier,2,Codex,GPT-6 Astra,15,Pick the mug from the counter and place it under the coffee machine dispenser.,False,agent_exited_0,711.49,1891,94.55000000000001,97,80,,4515090,4438042,8043,5.61067,v61o/x3/codex
+released,1,Codex,GPT-6 Astra,15,Pick the mug from the counter and place it under the coffee machine dispenser.,False,agent_exited_0,160.71,989,49.45,35,17,,904984,866677,2928,1.39615,v61/c2/codex
+released,2,Codex,GPT-6 Astra,15,Pick the mug from the counter and place it under the coffee machine dispenser.,False,agent_exited_0,271.91,1383,69.15,50,29,,1538726,1491881,4084,2.16453,v61/c3/codex
+earlier,1,mini-RUA,GPT-6 Astra,15,Pick the mug from the counter and place it under the coffee machine dispenser.,False,finished,99.63,310,15.5,10,13,0.0,110280,74505,2341,0.54931,v43/c1/astra-spec
+earlier,2,mini-RUA,GPT-6 Astra,15,Pick the mug from the counter and place it under the coffee machine dispenser.,False,ended,460.94,3000,150.0,57,77,3.0,946352,652324,4242,3.8047,v61o/x3/astra-spec
+released,1,mini-RUA,GPT-6 Astra,15,Pick the mug from the counter and place it under the coffee machine dispenser.,False,finished,92.53,469,23.450000000000003,11,12,0.0,126987,89060,1294,0.53303,v61/c2/astra-spec
+released,2,mini-RUA,GPT-6 Astra,15,Pick the mug from the counter and place it under the coffee machine dispenser.,True,finished,84.53,383,19.150000000000002,10,14,0.0,110822,74861,1614,0.51517,v61/c3/astra-spec
+earlier,1,Codex,GPT-6 Astra,16,Lower the heat of the kettle.,False,agent_exited_0,306.81,1733,86.65,44,35,,1243456,1202802,4419,1.83029,v43/c1/codex
+earlier,2,Codex,GPT-6 Astra,16,Lower the heat of the kettle.,False,agent_exited_0,366.41,2380,119.0,47,75,,1816369,1751175,8110,2.80862,v61o/x3/codex
+released,1,Codex,GPT-6 Astra,16,Lower the heat of the kettle.,False,ended,372.65,3000,150.0,61,80,,1876631,1829904,6119,2.60312,v61/c2/codex
+released,2,Codex,GPT-6 Astra,16,Lower the heat of the kettle.,False,agent_exited_0,281.31,2249,112.45,46,42,,1287376,1246629,4059,1.85705,v61/c3/codex
+earlier,1,mini-RUA,GPT-6 Astra,16,Lower the heat of the kettle.,True,ended,469.5,3000,150.0,51,127,0.0,812277,571176,3908,3.17759,v43/c1/astra-spec
+earlier,2,mini-RUA,GPT-6 Astra,16,Lower the heat of the kettle.,False,ended,404.68,3000,150.0,50,132,1.0,797570,554436,4330,3.20228,v61o/x3/astra-spec
+released,1,mini-RUA,GPT-6 Astra,16,Lower the heat of the kettle.,False,ended,343.94,3000,150.0,34,63,0.0,484395,335655,2779,1.962,v61/c2/astra-spec
+released,2,mini-RUA,GPT-6 Astra,16,Lower the heat of the kettle.,False,ended,394.56,3000,150.0,42,69,0.0,619553,430243,3280,2.48734,v61/c3/astra-spec
+earlier,1,Codex,GPT-6 Astra,17,Pick up an ice cube and place it in the glass of coffee.,False,agent_exited_0,434.15,1241,62.050000000000004,61,63,,2133403,2075975,7684,3.03445,v43/c1/codex
+earlier,2,Codex,GPT-6 Astra,17,Pick up an ice cube and place it in the glass of coffee.,False,agent_exited_0,577.69,2176,108.80000000000001,59,91,,2961847,2873074,8721,4.19685,v61o/x3/codex
+released,1,Codex,GPT-6 Astra,17,Pick up an ice cube and place it in the glass of coffee.,False,agent_exited_0,362.77,1350,67.5,50,63,,1968643,1900319,7486,2.95786,v61/c2/codex
+released,2,Codex,GPT-6 Astra,17,Pick up an ice cube and place it in the glass of coffee.,True,finished,64.71,273,13.65,14,13,,311922,280198,1638,0.67934,v61/c3/codex
+earlier,1,mini-RUA,GPT-6 Astra,17,Pick up an ice cube and place it in the glass of coffee.,False,budget,545.18,2505,125.25,64,91,0.0,1035743,715984,3297,4.07842,v43/c1/astra-spec
+earlier,2,mini-RUA,GPT-6 Astra,17,Pick up an ice cube and place it in the glass of coffee.,False,finished,121.02,468,23.400000000000002,17,23,0.0,209940,140494,1815,0.9257,v61o/x3/astra-spec
+released,1,mini-RUA,GPT-6 Astra,17,Pick up an ice cube and place it in the glass of coffee.,False,budget,471.65,2070,103.5,64,113,0.0,1038264,718011,3762,4.10864,v61/c2/astra-spec
+released,2,mini-RUA,GPT-6 Astra,17,Pick up an ice cube and place it in the glass of coffee.,False,budget,416.08,1521,76.05,64,84,1.0,1034799,713770,3847,4.11641,v61/c3/astra-spec
+earlier,1,Codex,GPT-6 Astra,18,Navigate to the fridge.,False,finished,29.52,82,4.1000000000000005,13,4,,233494,211485,805,0.47182,v43/c1/codex
+earlier,2,Codex,GPT-6 Astra,18,Navigate to the fridge.,False,finished,24.96,91,4.55,14,5,,246864,225713,744,0.47442,v61o/x3/codex
+released,1,Codex,GPT-6 Astra,18,Navigate to the fridge.,False,finished,37.4,106,5.300000000000001,17,7,,329827,305299,1006,0.60088,v61/c2/codex
+released,2,Codex,GPT-6 Astra,18,Navigate to the fridge.,False,finished,32.98,101,5.050000000000001,15,6,,279434,256699,868,0.52745,v61/c3/codex
+earlier,1,mini-RUA,GPT-6 Astra,18,Navigate to the fridge.,False,finished,33.08,84,4.2,5,4,0.0,41952,25433,426,0.21192,v43/c1/astra-spec
+earlier,2,mini-RUA,GPT-6 Astra,18,Navigate to the fridge.,False,finished,29.03,80,4.0,5,4,0.0,41948,25430,343,0.20776,v61o/x3/astra-spec
+released,1,mini-RUA,GPT-6 Astra,18,Navigate to the fridge.,False,finished,29.94,81,4.05,5,4,0.0,41929,25413,386,0.20987,v61/c2/astra-spec
+released,2,mini-RUA,GPT-6 Astra,18,Navigate to the fridge.,False,finished,27.57,82,4.1000000000000005,5,4,0.0,41942,25426,257,0.20344,v61/c3/astra-spec
+earlier,1,Codex,GPT-6 Astra,19,Open the blender by taking off the lid and placing it on the counter.,False,agent_exited_0,455.5,1978,98.9,64,46,,2279313,2220269,5666,3.09401,v43/c1/codex
+earlier,2,Codex,GPT-6 Astra,19,Open the blender by taking off the lid and placing it on the counter.,True,finished,91.61,459,22.950000000000003,26,14,,617507,585641,2128,1.0107,v61o/x3/codex
+released,1,Codex,GPT-6 Astra,19,Open the blender by taking off the lid and placing it on the counter.,True,finished,168.22,829,41.45,39,30,,1077787,1039117,3293,1.59047,v61/c2/codex
+released,2,Codex,GPT-6 Astra,19,Open the blender by taking off the lid and placing it on the counter.,True,finished,78.45,560,28.0,19,11,,417920,389403,1087,0.72892,v61/c3/codex
+earlier,1,mini-RUA,GPT-6 Astra,19,Open the blender by taking off the lid and placing it on the counter.,False,ended,497.3,3000,150.0,56,82,0.0,893611,616078,4175,3.60016,v43/c1/astra-spec
+earlier,2,mini-RUA,GPT-6 Astra,19,Open the blender by taking off the lid and placing it on the counter.,True,finished,81.02,496,24.8,11,14,0.0,127439,89380,882,0.51407,v61o/x3/astra-spec
+released,1,mini-RUA,GPT-6 Astra,19,Open the blender by taking off the lid and placing it on the counter.,False,ended,363.68,3000,150.0,39,81,0.0,568185,398407,2814,2.23689,v61/c2/astra-spec
+released,2,mini-RUA,GPT-6 Astra,19,Open the blender by taking off the lid and placing it on the counter.,False,ended,460.62,3000,150.0,52,98,0.0,800095,550126,4082,3.25392,v61/c3/astra-spec
+earlier,1,Codex,GPT-6 Astra,20,Open the cabinet doors.,False,agent_exited_0,445.34,1836,91.80000000000001,73,50,,2773299,2710292,7075,3.69411,v43/c1/codex
+earlier,2,Codex,GPT-6 Astra,20,Open the cabinet doors.,False,agent_exited_0,285.82,1703,85.15,55,45,,1649406,1604551,5277,2.31695,v61o/x3/codex
+released,1,Codex,GPT-6 Astra,20,Open the cabinet doors.,False,ended,706.87,3000,150.0,97,91,,4255806,4181976,11339,5.48723,v61/c2/codex
+released,2,Codex,GPT-6 Astra,20,Open the cabinet doors.,False,ended,663.31,3000,150.0,109,110,,4515821,4447399,9617,5.61247,v61/c3/codex
+earlier,1,mini-RUA,GPT-6 Astra,20,Open the cabinet doors.,False,budget,509.15,2369,118.45,62,148,0.0,1030226,720677,4928,4.06257,v43/c1/astra-spec
+earlier,2,mini-RUA,GPT-6 Astra,20,Open the cabinet doors.,False,budget,470.74,2617,130.85,63,102,0.0,1042458,734058,5047,4.07041,v61o/x3/astra-spec
+released,1,mini-RUA,GPT-6 Astra,20,Open the cabinet doors.,False,budget,481.56,2695,134.75,61,93,0.0,1010346,702484,5136,4.0379,v61/c2/astra-spec
+released,2,mini-RUA,GPT-6 Astra,20,Open the cabinet doors.,False,budget,477.36,2894,144.70000000000002,63,108,0.0,1042529,734047,5156,4.07667,v61/c3/astra-spec
+earlier,1,Codex,GPT-6 Astra,21,Open the dishwasher door.,False,agent_exited_0,780.43,2976,148.8,92,102,,3841306,3773279,9861,4.9466,v43/c1/codex
+earlier,2,Codex,GPT-6 Astra,21,Open the dishwasher door.,False,agent_exited_0,436.64,2939,146.95000000000002,75,82,,2516630,2465796,6064,3.27734,v61o/x3/codex
+released,1,Codex,GPT-6 Astra,21,Open the dishwasher door.,False,agent_exited_0,524.81,2736,136.8,80,59,,3014994,2954549,6350,3.8765,v61/c2/codex
+released,2,Codex,GPT-6 Astra,21,Open the dishwasher door.,False,ended,551.39,3000,150.0,80,105,,2809964,2753433,9616,3.79954,v61/c3/codex
+earlier,1,mini-RUA,GPT-6 Astra,21,Open the dishwasher door.,True,ended,461.69,3000,150.0,49,91,0.0,752378,519994,3006,2.99413,v43/c1/astra-spec
+earlier,2,mini-RUA,GPT-6 Astra,21,Open the dishwasher door.,False,ended,392.4,3000,150.0,47,88,0.0,731579,514013,3199,2.84962,v61o/x3/astra-spec
+released,1,mini-RUA,GPT-6 Astra,21,Open the dishwasher door.,True,ended,327.59,3000,150.0,32,43,0.0,441805,300028,1380,1.7868,v61/c2/astra-spec
+released,2,mini-RUA,GPT-6 Astra,21,Open the dishwasher door.,False,ended,398.6,3000,150.0,44,76,0.0,654231,448100,2317,2.62526,v61/c3/astra-spec
+earlier,1,Codex,GPT-6 Astra,22,Open the right drawer.,False,ended,626.45,3000,150.0,77,74,,2833263,2774218,6891,3.70922,v43/c1/codex
+earlier,2,Codex,GPT-6 Astra,22,Open the right drawer.,False,agent_exited_0,657.63,2826,141.3,97,84,,4069880,4001996,9569,5.15929,v61o/x3/codex
+released,1,Codex,GPT-6 Astra,22,Open the right drawer.,False,finished,88.64,366,18.3,22,12,,517420,486266,1838,0.88971,v61/c2/codex
+released,2,Codex,GPT-6 Astra,22,Open the right drawer.,False,ended,673.98,3000,150.0,99,101,,3938601,3874983,9840,5.00316,v61/c3/codex
+earlier,1,mini-RUA,GPT-6 Astra,22,Open the right drawer.,True,ended,598.67,3000,150.0,63,93,1.0,1032766,725127,4020,4.00252,v43/c1/astra-spec
+earlier,2,mini-RUA,GPT-6 Astra,22,Open the right drawer.,True,budget,500.51,2930,146.5,64,89,1.0,1052758,726535,3677,4.17262,v61o/x3/astra-spec
+released,1,mini-RUA,GPT-6 Astra,22,Open the right drawer.,False,ended,481.58,3000,150.0,52,70,0.0,803772,552870,3288,3.22629,v61/c2/astra-spec
+released,2,mini-RUA,GPT-6 Astra,22,Open the right drawer.,False,ended,494.73,3000,150.0,57,77,0.0,903772,626742,4036,3.59884,v61/c3/astra-spec
+earlier,1,Codex,GPT-6 Astra,23,Press the button to open the lid of the electric kettle.,True,finished,58.95,138,6.9,17,10,,362926,333382,1771,0.71737,v43/c1/codex
+earlier,2,Codex,GPT-6 Astra,23,Press the button to open the lid of the electric kettle.,False,finished,37.62,180,9.0,12,4,,228438,205062,1128,0.49522,v61o/x3/codex
+released,1,Codex,GPT-6 Astra,23,Press the button to open the lid of the electric kettle.,True,finished,37.17,159,7.95,11,7,,217062,191672,1382,0.51467,v61/c2/codex
+released,2,Codex,GPT-6 Astra,23,Press the button to open the lid of the electric kettle.,True,finished,43.18,229,11.450000000000001,14,4,,278326,253302,1167,0.56189,v61/c3/codex
+earlier,1,mini-RUA,GPT-6 Astra,23,Press the button to open the lid of the electric kettle.,True,finished,46.0,108,5.4,6,5,0.0,56594,37714,720,0.26251,v43/c1/astra-spec
+earlier,2,mini-RUA,GPT-6 Astra,23,Press the button to open the lid of the electric kettle.,True,finished,54.62,112,5.6000000000000005,7,6,0.0,72860,51794,938,0.30935,v61o/x3/astra-spec
+released,1,mini-RUA,GPT-6 Astra,23,Press the button to open the lid of the electric kettle.,False,finished,58.75,159,7.95,8,7,0.0,83097,51824,1043,0.4167,v61/c2/astra-spec
+released,2,mini-RUA,GPT-6 Astra,23,Press the button to open the lid of the electric kettle.,True,finished,49.99,215,10.75,6,6,0.0,56743,37806,921,0.27323,v61/c3/astra-spec
+earlier,1,Codex,GPT-6 Astra,24,Open the fridge doors.,False,agent_exited_0,333.49,1870,93.5,37,47,,1202067,1149556,5611,1.95522,v43/c1/codex
+earlier,2,Codex,GPT-6 Astra,24,Open the fridge doors.,False,ended,556.14,3000,150.0,52,71,,2228457,2153756,6620,3.23177,v61o/x3/codex
+released,1,Codex,GPT-6 Astra,24,Open the fridge doors.,False,ended,623.64,3000,150.0,96,81,,3587854,3524386,8700,4.59407,v61/c2/codex
+released,2,Codex,GPT-6 Astra,24,Open the fridge doors.,False,ended,605.14,3000,150.0,83,85,,3060310,3001254,8052,3.99441,v61/c3/codex
+earlier,1,mini-RUA,GPT-6 Astra,24,Open the fridge doors.,False,budget,593.29,2894,144.70000000000002,64,88,0.0,1059308,732957,3946,4.19377,v43/c1/astra-spec
+earlier,2,mini-RUA,GPT-6 Astra,24,Open the fridge doors.,False,ended,446.56,3000,150.0,45,102,0.0,681249,469914,3140,2.74026,v61o/x3/astra-spec
+released,1,mini-RUA,GPT-6 Astra,24,Open the fridge doors.,False,ended,459.22,3000,150.0,44,79,0.0,661640,453268,3482,2.71109,v61/c2/astra-spec
+released,2,mini-RUA,GPT-6 Astra,24,Open the fridge doors.,False,ended,428.46,3000,150.0,36,81,0.0,522041,355639,2752,2.15726,v61/c3/astra-spec
+earlier,1,Codex,GPT-6 Astra,25,Fully open the fridge drawer.,True,finished,130.14,531,26.55,29,27,,716048,682279,2390,1.13947,v43/c1/codex
+earlier,2,Codex,GPT-6 Astra,25,Fully open the fridge drawer.,True,finished,57.35,305,15.25,19,16,,405268,377994,1215,0.71148,v61o/x3/codex
+released,1,Codex,GPT-6 Astra,25,Fully open the fridge drawer.,True,finished,71.83,429,21.450000000000003,20,12,,444717,415967,1813,0.79412,v61/c2/codex
+released,2,Codex,GPT-6 Astra,25,Fully open the fridge drawer.,True,finished,116.1,917,45.85,19,19,,522821,482908,1816,0.97284,v61/c3/codex
+earlier,1,mini-RUA,GPT-6 Astra,25,Fully open the fridge drawer.,True,finished,99.19,560,28.0,10,20,0.0,110978,75005,1426,0.50604,v43/c1/astra-spec
+earlier,2,mini-RUA,GPT-6 Astra,25,Fully open the fridge drawer.,True,finished,60.85,304,15.200000000000001,8,13,0.0,82826,51602,885,0.40809,v61o/x3/astra-spec
+released,1,mini-RUA,GPT-6 Astra,25,Fully open the fridge drawer.,True,finished,176.47,1066,53.300000000000004,20,41,1.0,257041,169090,2167,1.15695,v61/c2/astra-spec
+released,2,mini-RUA,GPT-6 Astra,25,Fully open the fridge drawer.,False,ended,333.93,3000,150.0,32,79,0.0,450278,305688,2655,1.88434,v61/c3/astra-spec
+earlier,1,Codex,GPT-6 Astra,26,Open the microwave door.,False,finished,384.36,1915,95.75,56,45,,1773394,1724512,5109,2.46878,v43/c1/codex
+earlier,2,Codex,GPT-6 Astra,26,Open the microwave door.,False,agent_exited_0,503.62,2816,140.8,88,124,,3208362,3149486,8464,4.16145,v61o/x3/codex
+released,1,Codex,GPT-6 Astra,26,Open the microwave door.,False,finished,113.14,595,29.75,30,23,,734895,701257,1711,1.12319,v61/c2/codex
+released,2,Codex,GPT-6 Astra,26,Open the microwave door.,False,finished,244.96,1819,90.95,27,29,,835411,786881,4546,1.49948,v61/c3/codex
+earlier,1,mini-RUA,GPT-6 Astra,26,Open the microwave door.,False,finished,511.79,2956,147.8,59,110,0.0,973124,683662,3789,3.76773,v43/c1/astra-spec
+earlier,2,mini-RUA,GPT-6 Astra,26,Open the microwave door.,False,budget,418.66,2654,132.70000000000002,62,99,0.0,1035574,724694,4427,4.05484,v61o/x3/astra-spec
+released,1,mini-RUA,GPT-6 Astra,26,Open the microwave door.,False,finished,208.82,1381,69.05,28,41,0.0,378425,254484,1560,1.57189,v61/c2/astra-spec
+released,2,mini-RUA,GPT-6 Astra,26,Open the microwave door.,False,finished,102.43,572,28.6,16,26,0.0,195545,128522,989,0.8482,v61/c3/astra-spec
+earlier,1,Codex,GPT-6 Astra,27,Open the oven door.,True,finished,371.16,1896,94.80000000000001,39,48,,1340933,1285712,5151,2.09547,v43/c1/codex
+earlier,2,Codex,GPT-6 Astra,27,Open the oven door.,False,finished,59.42,325,16.25,19,9,,387716,362359,1210,0.67643,v61o/x3/codex
+released,1,Codex,GPT-6 Astra,27,Open the oven door.,True,finished,68.08,408,20.400000000000002,19,9,,392591,366612,1258,0.6893,v61/c2/codex
+released,2,Codex,GPT-6 Astra,27,Open the oven door.,False,agent_exited_0,413.28,2312,115.60000000000001,66,55,,2179002,2129752,5008,2.87265,v61/c3/codex
+earlier,1,mini-RUA,GPT-6 Astra,27,Open the oven door.,True,finished,61.8,262,13.100000000000001,8,9,0.0,82733,51483,412,0.38458,v43/c1/astra-spec
+earlier,2,mini-RUA,GPT-6 Astra,27,Open the oven door.,True,finished,111.48,616,30.8,12,13,0.0,137568,88888,1527,0.65204,v61o/x3/astra-spec
+released,1,mini-RUA,GPT-6 Astra,27,Open the oven door.,True,finished,85.62,579,28.950000000000003,10,10,0.0,109619,74026,374,0.44866,v61/c2/astra-spec
+released,2,mini-RUA,GPT-6 Astra,27,Open the oven door.,True,finished,83.33,431,21.55,11,13,0.0,126830,88944,510,0.4933,v61/c3/astra-spec
+earlier,1,Codex,GPT-6 Astra,28,Open the stand mixer head.,False,finished,135.97,676,33.800000000000004,31,23,,749370,715562,2429,1.17509,v43/c1/codex
+earlier,2,Codex,GPT-6 Astra,28,Open the stand mixer head.,False,finished,332.04,1515,75.75,62,42,,2072527,2023056,4075,2.72152,v61o/x3/codex
+released,1,Codex,GPT-6 Astra,28,Open the stand mixer head.,True,finished,175.26,914,45.7,39,21,,1010085,972738,2855,1.48896,v61/c2/codex
+released,2,Codex,GPT-6 Astra,28,Open the stand mixer head.,False,finished,64.86,355,17.75,18,12,,386616,359509,1088,0.68498,v61/c3/codex
+earlier,1,mini-RUA,GPT-6 Astra,28,Open the stand mixer head.,False,finished,192.57,975,48.75,24,32,0.0,314855,210603,1520,1.32912,v43/c1/astra-spec
+earlier,2,mini-RUA,GPT-6 Astra,28,Open the stand mixer head.,False,ended,411.12,3000,150.0,48,75,0.0,725241,497885,2877,2.91529,v61o/x3/astra-spec
+released,1,mini-RUA,GPT-6 Astra,28,Open the stand mixer head.,False,finished,332.04,2928,146.4,29,59,0.0,397869,270545,2415,1.66454,v61/c2/astra-spec
+released,2,mini-RUA,GPT-6 Astra,28,Open the stand mixer head.,False,finished,90.29,489,24.450000000000003,12,13,0.0,137237,88740,1006,0.62401,v61/c3/astra-spec
+earlier,1,Codex,GPT-6 Astra,29,Open the toaster oven door.,False,finished,61.87,306,15.3,15,10,,307216,280237,1406,0.62033,v43/c1/codex
+earlier,2,Codex,GPT-6 Astra,29,Open the toaster oven door.,False,finished,90.09,365,18.25,26,17,,600516,570158,2116,0.97954,v61o/x3/codex
+released,1,Codex,GPT-6 Astra,29,Open the toaster oven door.,False,finished,123.1,934,46.7,24,16,,576221,542752,2121,0.98349,v61/c2/codex
+released,2,Codex,GPT-6 Astra,29,Open the toaster oven door.,False,finished,169.28,829,41.45,46,36,,1187555,1150613,3021,1.67108,v61/c3/codex
+earlier,1,mini-RUA,GPT-6 Astra,29,Open the toaster oven door.,False,finished,45.78,283,14.15,6,8,0.0,56348,37535,491,0.25022,v43/c1/astra-spec
+earlier,2,mini-RUA,GPT-6 Astra,29,Open the toaster oven door.,True,finished,60.16,322,16.1,10,10,0.0,109934,74254,537,0.4579,v61o/x3/astra-spec
+released,1,mini-RUA,GPT-6 Astra,29,Open the toaster oven door.,False,finished,65.01,492,24.6,8,12,0.0,83185,51752,719,0.40203,v61/c2/astra-spec
+released,2,mini-RUA,GPT-6 Astra,29,Open the toaster oven door.,False,finished,68.82,291,14.55,9,10,0.0,95155,61742,1330,0.46237,v61/c3/astra-spec
+earlier,1,Codex,GPT-6 Astra,30,Add the marshmallow to the tupperware that contains the kebab skewer.,True,finished,77.0,285,14.25,16,15,,349895,320874,1962,0.70918,v43/c1/codex
+earlier,2,Codex,GPT-6 Astra,30,Add the marshmallow to the tupperware that contains the kebab skewer.,True,finished,95.6,398,19.900000000000002,18,21,,464686,427751,3115,0.95285,v61o/x3/codex
+released,1,Codex,GPT-6 Astra,30,Add the marshmallow to the tupperware that contains the kebab skewer.,False,finished,168.51,555,27.75,38,25,,1021883,982161,2773,1.51803,v61/c2/codex
+released,2,Codex,GPT-6 Astra,30,Add the marshmallow to the tupperware that contains the kebab skewer.,False,finished,125.18,549,27.450000000000003,22,27,,609472,568936,2611,1.10485,v61/c3/codex
+earlier,1,mini-RUA,GPT-6 Astra,30,Add the marshmallow to the tupperware that contains the kebab skewer.,False,finished,263.72,935,46.75,34,45,0.0,478491,329993,2058,1.91787,v43/c1/astra-spec
+earlier,2,mini-RUA,GPT-6 Astra,30,Add the marshmallow to the tupperware that contains the kebab skewer.,True,finished,102.77,481,24.05,14,20,0.0,166595,113273,1140,0.70349,v61o/x3/astra-spec
+released,1,mini-RUA,GPT-6 Astra,30,Add the marshmallow to the tupperware that contains the kebab skewer.,True,finished,262.58,1469,73.45,29,67,0.0,398194,270773,2528,1.67138,v61/c2/astra-spec
+released,2,mini-RUA,GPT-6 Astra,30,Add the marshmallow to the tupperware that contains the kebab skewer.,False,finished,198.13,1048,52.400000000000006,20,33,0.0,257549,171050,2143,1.14319,v61/c3/astra-spec
+earlier,1,Codex,GPT-6 Astra,31,Pick the wine from the cabinet and place it on the counter.,True,finished,180.93,1075,53.75,43,20,,1106563,1067352,3239,1.62141,v43/c1/codex
+earlier,2,Codex,GPT-6 Astra,31,Pick the wine from the cabinet and place it on the counter.,True,finished,366.43,2093,104.65,69,42,,2473895,2417756,3820,3.17015,v61o/x3/codex
+released,1,Codex,GPT-6 Astra,31,Pick the wine from the cabinet and place it on the counter.,False,ended,533.18,3000,150.0,108,48,,4473861,4403358,7960,5.50639,v61/c2/codex
+released,2,Codex,GPT-6 Astra,31,Pick the wine from the cabinet and place it on the counter.,False,ended,488.61,3000,150.0,73,51,,2693931,2635954,4787,3.45507,v61/c3/codex
+earlier,1,mini-RUA,GPT-6 Astra,31,Pick the wine from the cabinet and place it on the counter.,True,finished,188.15,1318,65.9,17,19,0.0,211145,141395,1191,0.89845,v43/c1/astra-spec
+earlier,2,mini-RUA,GPT-6 Astra,31,Pick the wine from the cabinet and place it on the counter.,True,finished,313.0,2528,126.4,34,35,1.0,484356,332451,2038,1.9534,v61o/x3/astra-spec
+released,1,mini-RUA,GPT-6 Astra,31,Pick the wine from the cabinet and place it on the counter.,False,ended,378.76,3000,150.0,42,53,0.0,624899,434274,2541,2.46757,v61/c2/astra-spec
+released,2,mini-RUA,GPT-6 Astra,31,Pick the wine from the cabinet and place it on the counter.,False,ended,407.88,3000,150.0,44,54,0.0,654250,448231,2485,2.63267,v61/c3/astra-spec
+earlier,1,Codex,GPT-6 Astra,32,Pick the orange from the counter and place it in the blender.,True,finished,200.38,817,40.85,38,28,,1083399,1040051,3858,1.66643,v43/c1/codex
+earlier,2,Codex,GPT-6 Astra,32,Pick the orange from the counter and place it in the blender.,False,finished,195.7,1038,51.900000000000006,45,33,,1317991,1271777,4052,1.93652,v61o/x3/codex
+released,1,Codex,GPT-6 Astra,32,Pick the orange from the counter and place it in the blender.,True,finished,87.58,457,22.85,25,14,,576403,545270,2038,0.9585,v61/c2/codex
+released,2,Codex,GPT-6 Astra,32,Pick the orange from the counter and place it in the blender.,False,agent_exited_0,255.29,1712,85.60000000000001,39,35,,1271574,1217029,4512,1.98808,v61/c3/codex
+earlier,1,mini-RUA,GPT-6 Astra,32,Pick the orange from the counter and place it in the blender.,False,finished,268.67,1541,77.05000000000001,33,38,0.0,460861,314450,2021,1.87961,v43/c1/astra-spec
+earlier,2,mini-RUA,GPT-6 Astra,32,Pick the orange from the counter and place it in the blender.,True,finished,119.96,859,42.95,17,21,0.0,208408,139469,1041,0.88091,v61o/x3/astra-spec
+released,1,mini-RUA,GPT-6 Astra,32,Pick the orange from the counter and place it in the blender.,True,finished,109.78,641,32.050000000000004,16,18,0.0,194487,127937,1005,0.84369,v61/c2/astra-spec
+released,2,mini-RUA,GPT-6 Astra,32,Pick the orange from the counter and place it in the blender.,True,finished,142.54,962,48.1,19,22,0.0,243257,169566,1210,0.96698,v61/c3/astra-spec
+earlier,1,Codex,GPT-6 Astra,33,Pick the wine from the counter and place it in the cabinet.,False,agent_exited_0,224.63,1394,69.7,26,24,,728489,682087,3550,1.32361,v43/c1/codex
+earlier,2,Codex,GPT-6 Astra,33,Pick the wine from the counter and place it in the cabinet.,False,agent_exited_0,298.44,1503,75.15,54,40,,1651231,1604807,4022,2.27015,v61o/x3/codex
+released,1,Codex,GPT-6 Astra,33,Pick the wine from the counter and place it in the cabinet.,True,finished,486.81,2345,117.25,53,92,,2301849,2228007,7687,3.35078,v61/c2/codex
+released,2,Codex,GPT-6 Astra,33,Pick the wine from the counter and place it in the cabinet.,False,agent_exited_0,381.33,2820,141.0,40,48,,1500812,1441254,4069,2.24028,v61/c3/codex
+earlier,1,mini-RUA,GPT-6 Astra,33,Pick the wine from the counter and place it in the cabinet.,True,finished,314.25,1779,88.95,32,45,0.0,445369,301107,1972,1.84233,v43/c1/astra-spec
+earlier,2,mini-RUA,GPT-6 Astra,33,Pick the wine from the counter and place it in the cabinet.,False,ended,484.15,3000,150.0,57,76,1.0,909116,628618,3417,3.60445,v61o/x3/astra-spec
+released,1,mini-RUA,GPT-6 Astra,33,Pick the wine from the counter and place it in the cabinet.,False,ended,390.16,3000,150.0,42,74,0.0,619848,430755,2822,2.46278,v61/c2/astra-spec
+released,2,mini-RUA,GPT-6 Astra,33,Pick the wine from the counter and place it in the cabinet.,True,finished,121.1,680,34.0,13,25,0.0,151688,100421,1500,0.68809,v61/c3/astra-spec
+earlier,1,Codex,GPT-6 Astra,34,Pick the dish brush from the counter and place it in the drawer.,True,finished,60.4,284,14.200000000000001,13,12,,276350,248376,1254,0.59082,v43/c1/codex
+earlier,2,Codex,GPT-6 Astra,34,Pick the dish brush from the counter and place it in the drawer.,True,finished,118.13,612,30.6,21,25,,561086,522192,2399,1.03108,v61o/x3/codex
+released,1,Codex,GPT-6 Astra,34,Pick the dish brush from the counter and place it in the drawer.,True,finished,157.36,903,45.150000000000006,24,28,,675365,633419,3828,1.24428,v61/c2/codex
+released,2,Codex,GPT-6 Astra,34,Pick the dish brush from the counter and place it in the drawer.,True,finished,146.79,764,38.2,24,28,,659944,619253,3715,1.21191,v61/c3/codex
+earlier,1,mini-RUA,GPT-6 Astra,34,Pick the dish brush from the counter and place it in the drawer.,True,finished,81.33,418,20.900000000000002,9,16,0.0,96062,62315,868,0.44318,v43/c1/astra-spec
+earlier,2,mini-RUA,GPT-6 Astra,34,Pick the dish brush from the counter and place it in the drawer.,False,budget,539.28,2956,147.8,64,65,6.0,1081687,736723,4173,4.39501,v61o/x3/astra-spec
+released,1,mini-RUA,GPT-6 Astra,34,Pick the dish brush from the counter and place it in the drawer.,True,finished,101.32,447,22.35,14,19,0.0,166520,113225,1233,0.70783,v61/c2/astra-spec
+released,2,mini-RUA,GPT-6 Astra,34,Pick the dish brush from the counter and place it in the drawer.,True,finished,108.15,526,26.3,12,20,0.0,138384,89462,1284,0.64288,v61/c3/astra-spec
+earlier,1,Codex,GPT-6 Astra,35,Pick the hotdog bun from the counter and place it in the microwave.,True,finished,79.53,283,14.15,20,14,,433503,404695,1684,0.77697,v43/c1/codex
+earlier,2,Codex,GPT-6 Astra,35,Pick the hotdog bun from the counter and place it in the microwave.,True,finished,162.34,690,34.5,44,26,,1181952,1143118,2954,1.67916,v61o/x3/codex
+released,1,Codex,GPT-6 Astra,35,Pick the hotdog bun from the counter and place it in the microwave.,True,finished,248.0,1184,59.2,53,41,,1553094,1508938,3593,2.13015,v61/c2/codex
+released,2,Codex,GPT-6 Astra,35,Pick the hotdog bun from the counter and place it in the microwave.,True,finished,113.36,481,24.05,31,20,,764358,728358,1756,1.17616,v61/c3/codex
+earlier,1,mini-RUA,GPT-6 Astra,35,Pick the hotdog bun from the counter and place it in the microwave.,True,finished,95.19,326,16.3,11,14,0.0,127076,89102,779,0.50779,v43/c1/astra-spec
+earlier,2,mini-RUA,GPT-6 Astra,35,Pick the hotdog bun from the counter and place it in the microwave.,True,finished,84.89,467,23.35,11,16,0.0,127096,89099,796,0.50887,v61o/x3/astra-spec
+released,1,mini-RUA,GPT-6 Astra,35,Pick the hotdog bun from the counter and place it in the microwave.,True,finished,273.89,1674,83.7,32,55,0.0,444757,300642,2218,1.85269,v61/c2/astra-spec
+released,2,mini-RUA,GPT-6 Astra,35,Pick the hotdog bun from the counter and place it in the microwave.,False,finished,486.18,2629,131.45000000000002,61,77,0.0,976788,676422,3139,3.83703,v61/c3/astra-spec
+earlier,1,Codex,GPT-6 Astra,36,Place the potato on the top rack of the oven.,False,finished,133.31,587,29.35,19,24,,457983,422513,2510,0.90271,v43/c1/codex
+earlier,2,Codex,GPT-6 Astra,36,Place the potato on the top rack of the oven.,False,agent_exited_0,249.72,1496,74.8,44,32,,1189650,1151134,3130,1.69279,v61o/x3/codex
+released,1,Codex,GPT-6 Astra,36,Place the potato on the top rack of the oven.,True,finished,218.93,1118,55.900000000000006,29,36,,938125,886655,2468,1.52476,v61/c2/codex
+released,2,Codex,GPT-6 Astra,36,Place the potato on the top rack of the oven.,False,finished,155.41,781,39.050000000000004,23,28,,613813,573140,2897,1.12472,v61/c3/codex
+earlier,1,mini-RUA,GPT-6 Astra,36,Place the potato on the top rack of the oven.,False,ended,564.3,3000,150.0,56,102,0.0,909021,627122,3676,3.62991,v43/c1/astra-spec
+earlier,2,mini-RUA,GPT-6 Astra,36,Place the potato on the top rack of the oven.,False,ended,425.22,3000,150.0,42,62,3.0,641245,440845,3057,2.59769,v61o/x3/astra-spec
+released,1,mini-RUA,GPT-6 Astra,36,Place the potato on the top rack of the oven.,False,ended,455.42,3000,150.0,46,86,0.0,709739,494122,3683,2.83444,v61/c2/astra-spec
+released,2,mini-RUA,GPT-6 Astra,36,Place the potato on the top rack of the oven.,False,finished,391.78,2300,115.0,40,91,0.0,587207,399589,3256,2.43857,v61/c3/astra-spec
+earlier,1,Codex,GPT-6 Astra,37,Pick the cheese grater from the counter and place it in the sink.,True,finished,128.03,417,20.85,29,18,,711119,677397,2540,1.14162,v43/c1/codex
+earlier,2,Codex,GPT-6 Astra,37,Pick the cheese grater from the counter and place it in the sink.,True,finished,94.42,309,15.450000000000001,26,14,,603744,572303,2434,1.00841,v61o/x3/codex
+released,1,Codex,GPT-6 Astra,37,Pick the cheese grater from the counter and place it in the sink.,True,finished,93.21,259,12.950000000000001,26,14,,639393,604969,1920,1.04521,v61/c2/codex
+released,2,Codex,GPT-6 Astra,37,Pick the cheese grater from the counter and place it in the sink.,True,finished,88.89,311,15.55,25,15,,590610,558115,2147,0.99042,v61/c3/codex
+earlier,1,mini-RUA,GPT-6 Astra,37,Pick the cheese grater from the counter and place it in the sink.,True,finished,65.04,274,13.700000000000001,8,13,0.0,83270,51874,867,0.40918,v43/c1/astra-spec
+earlier,2,mini-RUA,GPT-6 Astra,37,Pick the cheese grater from the counter and place it in the sink.,True,finished,68.21,220,11.0,11,12,0.0,126931,89008,810,0.50874,v61o/x3/astra-spec
+released,1,mini-RUA,GPT-6 Astra,37,Pick the cheese grater from the counter and place it in the sink.,True,finished,74.59,317,15.850000000000001,10,12,0.0,110449,74631,871,0.47636,v61/c2/astra-spec
+released,2,mini-RUA,GPT-6 Astra,37,Pick the cheese grater from the counter and place it in the sink.,True,finished,51.33,207,10.350000000000001,8,9,0.0,82873,51654,674,0.39754,v61/c3/astra-spec
+earlier,1,Codex,GPT-6 Astra,38,Place the bread in the stand mixer bowl.,False,agent_exited_1,570.83,2533,126.65,66,60,,2461150,2392601,7719,3.46404,v43/c1/codex
+earlier,2,Codex,GPT-6 Astra,38,Place the bread in the stand mixer bowl.,False,agent_exited_0,354.71,1968,98.4,40,54,,1465339,1405448,7188,2.36376,v61o/x3/codex
+released,1,Codex,GPT-6 Astra,38,Place the bread in the stand mixer bowl.,False,agent_exited_0,564.46,2663,133.15,79,68,,3033791,2972261,7300,3.95256,v61/c2/codex
+released,2,Codex,GPT-6 Astra,38,Place the bread in the stand mixer bowl.,False,finished,198.57,1259,62.95,28,28,,826534,780773,3971,1.43693,v61/c3/codex
+earlier,1,mini-RUA,GPT-6 Astra,38,Place the bread in the stand mixer bowl.,False,ended,524.2,3000,150.0,54,56,4.0,847678,584196,2718,3.35492,v43/c1/astra-spec
+earlier,2,mini-RUA,GPT-6 Astra,38,Place the bread in the stand mixer bowl.,True,ended,453.61,3000,150.0,54,65,0.0,845003,589160,2773,3.28624,v61o/x3/astra-spec
+released,1,mini-RUA,GPT-6 Astra,38,Place the bread in the stand mixer bowl.,False,ended,422.53,3000,150.0,51,55,0.0,780650,547856,2673,3.00945,v61/c2/astra-spec
+released,2,mini-RUA,GPT-6 Astra,38,Place the bread in the stand mixer bowl.,False,ended,479.44,3000,150.0,53,62,0.0,812827,562389,2825,3.20802,v61/c3/astra-spec
+earlier,1,Codex,GPT-6 Astra,39,Pick the egg from the plate and place it in the pan.,False,finished,220.69,734,36.7,43,27,,1198619,1157128,3700,1.75704,v43/c1/codex
+earlier,2,Codex,GPT-6 Astra,39,Pick the egg from the plate and place it in the pan.,False,finished,95.59,374,18.7,29,20,,678836,647095,2251,1.07706,v61o/x3/codex
+released,1,Codex,GPT-6 Astra,39,Pick the egg from the plate and place it in the pan.,True,finished,231.75,724,36.2,51,31,,1517826,1472639,4345,2.14176,v61/c2/codex
+released,2,Codex,GPT-6 Astra,39,Pick the egg from the plate and place it in the pan.,True,finished,120.27,433,21.650000000000002,33,22,,822230,787635,2451,1.25614,v61/c3/codex
+earlier,1,mini-RUA,GPT-6 Astra,39,Pick the egg from the plate and place it in the pan.,False,finished,177.06,556,27.8,22,29,0.0,285132,195247,1965,1.19235,v43/c1/astra-spec
+earlier,2,mini-RUA,GPT-6 Astra,39,Pick the egg from the plate and place it in the pan.,True,finished,106.17,518,25.900000000000002,15,25,0.0,184312,128684,1192,0.74456,v61o/x3/astra-spec
+released,1,mini-RUA,GPT-6 Astra,39,Pick the egg from the plate and place it in the pan.,True,finished,179.72,1287,64.35000000000001,19,42,0.0,243806,169883,1426,0.98041,v61/c2/astra-spec
+released,2,mini-RUA,GPT-6 Astra,39,Pick the egg from the plate and place it in the pan.,True,finished,160.83,924,46.2,20,36,0.0,256179,170187,1587,1.10946,v61/c3/astra-spec
+earlier,1,Codex,GPT-6 Astra,40,Place the bread on the rack of the toaster oven.,True,finished,79.28,302,15.100000000000001,17,15,,371242,341185,2150,0.74926,v43/c1/codex
+earlier,2,Codex,GPT-6 Astra,40,Place the bread on the rack of the toaster oven.,False,finished,150.12,613,30.650000000000002,38,32,,994575,955981,3404,1.51212,v61o/x3/codex
+released,1,Codex,GPT-6 Astra,40,Place the bread on the rack of the toaster oven.,False,agent_exited_0,556.59,2603,130.15,57,70,,2669949,2588397,8181,3.81297,v61/c2/codex
+released,2,Codex,GPT-6 Astra,40,Place the bread on the rack of the toaster oven.,True,finished,284.66,1076,53.800000000000004,37,47,,1355905,1295515,5086,2.15372,v61/c3/codex
+earlier,1,mini-RUA,GPT-6 Astra,40,Place the bread on the rack of the toaster oven.,False,ended,586.47,3000,150.0,58,89,2.0,942005,654702,3965,3.72598,v43/c1/astra-spec
+earlier,2,mini-RUA,GPT-6 Astra,40,Place the bread on the rack of the toaster oven.,False,budget,485.85,2794,139.70000000000002,64,94,0.0,1059088,732907,4224,4.20592,v61o/x3/astra-spec
+released,1,mini-RUA,GPT-6 Astra,40,Place the bread on the rack of the toaster oven.,False,ended,477.42,3000,150.0,56,95,0.0,905756,624849,3982,3.63302,v61/c2/astra-spec
+released,2,mini-RUA,GPT-6 Astra,40,Place the bread on the rack of the toaster oven.,False,ended,503.96,3000,150.0,60,93,0.0,962890,664856,3664,3.8284,v61/c3/astra-spec
+earlier,1,Codex,GPT-6 Astra,41,Pick the rolling pin from the drawer and place it on the counter.,True,finished,104.72,276,13.8,25,12,,545903,516728,2051,0.91103,v43/c1/codex
+earlier,2,Codex,GPT-6 Astra,41,Pick the rolling pin from the drawer and place it on the counter.,True,finished,166.89,559,27.950000000000003,37,22,,931898,896671,2968,1.39734,v61o/x3/codex
+released,1,Codex,GPT-6 Astra,41,Pick the rolling pin from the drawer and place it on the counter.,False,agent_exited_0,267.85,1587,79.35000000000001,37,22,,1155837,1111168,3295,1.72261,v61/c2/codex
+released,2,Codex,GPT-6 Astra,41,Pick the rolling pin from the drawer and place it on the counter.,False,agent_exited_1,683.15,2548,127.4,54,81,,2509173,2430723,8178,3.62412,v61/c3/codex
+earlier,1,mini-RUA,GPT-6 Astra,41,Pick the rolling pin from the drawer and place it on the counter.,True,finished,221.53,777,38.85,22,28,0.0,285173,195305,1521,1.17003,v43/c1/astra-spec
+earlier,2,mini-RUA,GPT-6 Astra,41,Pick the rolling pin from the drawer and place it on the counter.,True,finished,399.86,2001,100.05000000000001,40,55,0.0,587643,400143,2597,2.40499,v61o/x3/astra-spec
+released,1,mini-RUA,GPT-6 Astra,41,Pick the rolling pin from the drawer and place it on the counter.,False,ended,575.81,3000,150.0,60,73,0.0,949919,655798,3027,3.74836,v61/c2/astra-spec
+released,2,mini-RUA,GPT-6 Astra,41,Pick the rolling pin from the drawer and place it on the counter.,False,budget,625.94,2779,138.95000000000002,64,72,0.0,1034285,715221,4288,4.12026,v61/c3/astra-spec
+earlier,1,Codex,GPT-6 Astra,42,Pick the potato from the fridge drawer and place it on a fridge shelf.,True,finished,195.34,986,49.300000000000004,45,28,,1229591,1187946,2276,1.7182,v43/c1/codex
+earlier,2,Codex,GPT-6 Astra,42,Pick the potato from the fridge drawer and place it on a fridge shelf.,True,finished,435.48,2073,103.65,87,62,,3412994,3349465,6061,4.2878,v61o/x3/codex
+released,1,Codex,GPT-6 Astra,42,Pick the potato from the fridge drawer and place it on a fridge shelf.,True,finished,171.94,1127,56.35,31,28,,994239,946060,3677,1.6117,v61/c2/codex
+released,2,Codex,GPT-6 Astra,42,Pick the potato from the fridge drawer and place it on a fridge shelf.,True,finished,150.4,1109,55.45,25,25,,703957,662367,2274,1.19197,v61/c3/codex
+earlier,1,mini-RUA,GPT-6 Astra,42,Pick the potato from the fridge drawer and place it on a fridge shelf.,False,budget,459.41,1994,99.7,64,80,0.0,1034614,715403,4317,4.12336,v43/c1/astra-spec
+earlier,2,mini-RUA,GPT-6 Astra,42,Pick the potato from the fridge drawer and place it on a fridge shelf.,True,finished,119.43,675,33.75,19,24,0.0,242854,169276,1471,0.97861,v61o/x3/astra-spec
+released,1,mini-RUA,GPT-6 Astra,42,Pick the potato from the fridge drawer and place it on a fridge shelf.,False,ended,372.86,3000,150.0,51,83,0.0,784092,550487,3057,3.03939,v61/c2/astra-spec
+released,2,mini-RUA,GPT-6 Astra,42,Pick the potato from the fridge drawer and place it on a fridge shelf.,False,ended,427.79,3000,150.0,64,78,0.0,1033525,714670,3581,4.08227,v61/c3/astra-spec
+earlier,1,Codex,GPT-6 Astra,43,Pick the potato from the fridge shelf and place it in the fridge drawer.,False,agent_exited_0,576.2,2752,137.6,77,52,,3121031,3055121,5141,3.97127,v43/c1/codex
+earlier,2,Codex,GPT-6 Astra,43,Pick the potato from the fridge shelf and place it in the fridge drawer.,True,finished,57.19,328,16.400000000000002,15,11,,337271,306553,1883,0.70788,v61o/x3/codex
+released,1,Codex,GPT-6 Astra,43,Pick the potato from the fridge shelf and place it in the fridge drawer.,True,finished,76.26,570,28.5,17,18,,396414,364588,2060,0.78585,v61/c2/codex
+released,2,Codex,GPT-6 Astra,43,Pick the potato from the fridge shelf and place it in the fridge drawer.,True,finished,72.39,288,14.4,26,14,,599930,568455,1437,0.95505,v61/c3/codex
+earlier,1,mini-RUA,GPT-6 Astra,43,Pick the potato from the fridge shelf and place it in the fridge drawer.,True,finished,183.41,964,48.2,21,26,2.0,273276,180985,1975,1.20264,v43/c1/astra-spec
+earlier,2,mini-RUA,GPT-6 Astra,43,Pick the potato from the fridge shelf and place it in the fridge drawer.,True,finished,100.23,444,22.200000000000003,18,17,0.0,223439,152550,1106,0.91674,v61o/x3/astra-spec
+released,1,mini-RUA,GPT-6 Astra,43,Pick the potato from the fridge shelf and place it in the fridge drawer.,True,finished,47.31,207,10.350000000000001,8,9,0.0,83072,51775,825,0.40599,v61/c2/astra-spec
+released,2,mini-RUA,GPT-6 Astra,43,Pick the potato from the fridge shelf and place it in the fridge drawer.,True,finished,69.57,344,17.2,11,17,0.0,127305,89279,1049,0.52199,v61/c3/astra-spec
+earlier,1,Codex,GPT-6 Astra,44,Pick the hotdog bun from the microwave and place it on plate located on the counter.,False,agent_exited_0,488.55,1871,93.55000000000001,68,44,,2529775,2470208,6874,3.40958,v43/c1/codex
+earlier,2,Codex,GPT-6 Astra,44,Pick the hotdog bun from the microwave and place it on plate located on the counter.,False,agent_exited_0,404.57,1846,92.30000000000001,71,52,,2591557,2533729,5122,3.36811,v61o/x3/codex
+released,1,Codex,GPT-6 Astra,44,Pick the hotdog bun from the microwave and place it on plate located on the counter.,True,finished,534.85,1896,94.80000000000001,91,68,,3913254,3841333,6103,4.86569,v61/c2/codex
+released,2,Codex,GPT-6 Astra,44,Pick the hotdog bun from the microwave and place it on plate located on the counter.,True,finished,503.34,2317,115.85000000000001,80,45,,3194096,3129987,6317,4.08693,v61/c3/codex
+earlier,1,mini-RUA,GPT-6 Astra,44,Pick the hotdog bun from the microwave and place it on plate located on the counter.,False,ended,466.71,3000,150.0,42,48,0.0,620014,430886,2513,2.44782,v43/c1/astra-spec
+earlier,2,mini-RUA,GPT-6 Astra,44,Pick the hotdog bun from the microwave and place it on plate located on the counter.,False,finished,322.3,2203,110.15,37,46,0.0,530816,363215,2153,2.14688,v61o/x3/astra-spec
+released,1,mini-RUA,GPT-6 Astra,44,Pick the hotdog bun from the microwave and place it on plate located on the counter.,False,ended,361.53,3000,150.0,34,34,0.0,482973,335020,1779,1.9035,v61/c2/astra-spec
+released,2,mini-RUA,GPT-6 Astra,44,Pick the hotdog bun from the microwave and place it on plate located on the counter.,False,ended,487.2,3000,150.0,58,65,0.0,912216,636502,3231,3.55519,v61/c3/astra-spec
+earlier,1,Codex,GPT-6 Astra,45,Pick the milk from the sink and place it on the plate located on the counter.,True,finished,55.61,217,10.850000000000001,12,11,,257189,228192,1680,0.60216,v43/c1/codex
+earlier,2,Codex,GPT-6 Astra,45,Pick the milk from the sink and place it on the plate located on the counter.,True,finished,91.2,376,18.8,28,16,,667551,634694,2148,1.07066,v61o/x3/codex
+released,1,Codex,GPT-6 Astra,45,Pick the milk from the sink and place it on the plate located on the counter.,False,finished,77.14,398,19.900000000000002,22,10,,494445,464384,1550,0.84249,v61/c2/codex
+released,2,Codex,GPT-6 Astra,45,Pick the milk from the sink and place it on the plate located on the counter.,True,finished,112.87,647,32.35,19,20,,464794,429400,2918,0.92924,v61/c3/codex
+earlier,1,mini-RUA,GPT-6 Astra,45,Pick the milk from the sink and place it on the plate located on the counter.,True,finished,209.02,990,49.5,22,46,2.0,291333,196176,2410,1.26825,v43/c1/astra-spec
+earlier,2,mini-RUA,GPT-6 Astra,45,Pick the milk from the sink and place it on the plate located on the counter.,True,finished,120.35,651,32.550000000000004,14,24,1.0,169733,113731,1907,0.7691,v61o/x3/astra-spec
+released,1,mini-RUA,GPT-6 Astra,45,Pick the milk from the sink and place it on the plate located on the counter.,True,finished,81.62,506,25.3,10,13,0.0,110717,74814,1038,0.48574,v61/c2/astra-spec
+released,2,mini-RUA,GPT-6 Astra,45,Pick the milk from the sink and place it on the plate located on the counter.,True,finished,166.18,989,49.45,17,25,1.0,212124,140340,1554,0.93588,v61/c3/astra-spec
+earlier,1,Codex,GPT-6 Astra,46,Pick the squash from the pan and place it in the bowl.,True,finished,89.94,281,14.05,18,13,,434742,400894,2266,0.85267,v43/c1/codex
+earlier,2,Codex,GPT-6 Astra,46,Pick the squash from the pan and place it in the bowl.,False,ended,504.16,3000,150.0,69,78,,2581999,2522969,7085,3.46752,v61o/x3/codex
+released,1,Codex,GPT-6 Astra,46,Pick the squash from the pan and place it in the bowl.,False,finished,75.74,372,18.6,17,13,,392611,360095,1965,0.78351,v61/c2/codex
+released,2,Codex,GPT-6 Astra,46,Pick the squash from the pan and place it in the bowl.,False,ended,961.55,3000,150.0,121,90,,5894339,5806837,10485,7.20611,v61/c3/codex
+earlier,1,mini-RUA,GPT-6 Astra,46,Pick the squash from the pan and place it in the bowl.,True,finished,320.66,1527,76.35000000000001,32,67,0.0,453805,306846,2890,1.92094,v43/c1/astra-spec
+earlier,2,mini-RUA,GPT-6 Astra,46,Pick the squash from the pan and place it in the bowl.,True,finished,314.29,1459,72.95,46,55,0.0,693540,480818,2677,2.74189,v61o/x3/astra-spec
+released,1,mini-RUA,GPT-6 Astra,46,Pick the squash from the pan and place it in the bowl.,True,finished,160.59,748,37.4,23,28,0.0,302432,210704,1342,1.19508,v61/c2/astra-spec
+released,2,mini-RUA,GPT-6 Astra,46,Pick the squash from the pan and place it in the bowl.,False,ended,407.99,3000,150.0,37,61,0.0,534664,367525,2616,2.16972,v61/c3/astra-spec
+earlier,1,Codex,GPT-6 Astra,47,Pick the bread from the rack and place it on the plate on the counter.,False,agent_exited_0,308.53,1455,72.75,49,38,,1412707,1368611,4000,2.00957,v43/c1/codex
+earlier,2,Codex,GPT-6 Astra,47,Pick the bread from the rack and place it on the plate on the counter.,False,agent_exited_0,355.59,1494,74.7,57,49,,1959606,1905158,5175,2.70839,v61o/x3/codex
+released,1,Codex,GPT-6 Astra,47,Pick the bread from the rack and place it on the plate on the counter.,True,finished,121.43,406,20.3,34,26,,860253,824030,2363,1.30441,v61/c2/codex
+released,2,Codex,GPT-6 Astra,47,Pick the bread from the rack and place it on the plate on the counter.,True,finished,93.28,392,19.6,20,22,,502462,464834,2127,0.94746,v61/c3/codex
+earlier,1,mini-RUA,GPT-6 Astra,47,Pick the bread from the rack and place it on the plate on the counter.,True,finished,120.04,395,19.75,15,23,1.0,186356,128439,1333,0.77426,v43/c1/astra-spec
+earlier,2,mini-RUA,GPT-6 Astra,47,Pick the bread from the rack and place it on the plate on the counter.,False,ended,491.29,3000,150.0,63,80,0.0,1029611,724551,3924,3.97135,v61o/x3/astra-spec
+released,1,mini-RUA,GPT-6 Astra,47,Pick the bread from the rack and place it on the plate on the counter.,False,finished,330.89,1764,88.2,39,89,1.0,576986,401248,2983,2.30778,v61/c2/astra-spec
+released,2,mini-RUA,GPT-6 Astra,47,Pick the bread from the rack and place it on the plate on the counter.,False,budget,494.52,2539,126.95,64,81,0.0,1044286,722453,3100,4.09578,v61/c3/astra-spec
+earlier,1,Codex,GPT-6 Astra,48,Place the toasted item on a plate.,False,agent_exited_0,876.03,2548,127.4,90,76,,4045170,3971135,13163,5.36963,v43/c1/codex
+earlier,2,Codex,GPT-6 Astra,48,Place the toasted item on a plate.,True,finished,726.85,2886,144.3,92,78,,4107454,4033369,8266,5.18752,v61o/x3/codex
+released,1,Codex,GPT-6 Astra,48,Place the toasted item on a plate.,True,finished,165.1,960,48.0,36,22,,922627,886144,2767,1.38932,v61/c2/codex
+released,2,Codex,GPT-6 Astra,48,Place the toasted item on a plate.,True,finished,99.43,558,27.900000000000002,20,17,,490799,455863,2375,0.92397,v61/c3/codex
+earlier,1,mini-RUA,GPT-6 Astra,48,Place the toasted item on a plate.,True,finished,423.09,2449,122.45,41,54,1.0,608609,416021,2602,2.472,v43/c1/astra-spec
+earlier,2,mini-RUA,GPT-6 Astra,48,Place the toasted item on a plate.,False,ended,483.15,3000,150.0,57,64,0.0,917224,636568,3816,3.63393,v61o/x3/astra-spec
+released,1,mini-RUA,GPT-6 Astra,48,Place the toasted item on a plate.,True,finished,450.09,2456,122.80000000000001,52,69,2.0,816015,556506,4306,3.3669,v61/c2/astra-spec
+released,2,mini-RUA,GPT-6 Astra,48,Place the toasted item on a plate.,True,finished,240.62,1452,72.60000000000001,27,39,1.0,366553,253670,2037,1.48435,v61/c3/astra-spec
+earlier,1,Codex,GPT-6 Astra,49,Preheat the oven by turning the temperature knob.,True,finished,431.14,2370,118.5,68,55,,2260300,2209554,5082,2.97111,v43/c1/codex
+earlier,2,Codex,GPT-6 Astra,49,Preheat the oven by turning the temperature knob.,False,ended,377.92,3000,150.0,65,69,,2112882,2062969,6182,2.8712,v61o/x3/codex
+released,1,Codex,GPT-6 Astra,49,Preheat the oven by turning the temperature knob.,False,ended,498.04,3000,150.0,82,60,,3054906,2995223,6829,3.9335,v61/c2/codex
+released,2,Codex,GPT-6 Astra,49,Preheat the oven by turning the temperature knob.,False,ended,473.39,3000,150.0,52,75,,2297432,2225712,5904,3.23811,v61/c3/codex
+earlier,1,mini-RUA,GPT-6 Astra,49,Preheat the oven by turning the temperature knob.,False,finished,120.76,636,31.8,15,24,0.0,184338,128707,1267,0.74837,v43/c1/astra-spec
+earlier,2,mini-RUA,GPT-6 Astra,49,Preheat the oven by turning the temperature knob.,False,finished,318.95,2204,110.2,43,84,1.0,646835,449976,3380,2.58757,v61o/x3/astra-spec
+released,1,mini-RUA,GPT-6 Astra,49,Preheat the oven by turning the temperature knob.,False,ended,301.07,3000,150.0,28,65,1.0,390776,262959,2330,1.65763,v61/c2/astra-spec
+released,2,mini-RUA,GPT-6 Astra,49,Preheat the oven by turning the temperature knob.,False,finished,104.66,790,39.5,12,20,0.0,138324,89320,1302,0.64446,v61/c3/astra-spec
+earlier,1,Codex,GPT-6 Astra,50,Fully slide the top dishwasher rack out.,False,ended,449.72,3000,150.0,66,63,,2105188,2057337,5129,2.7923,v43/c1/codex
+earlier,2,Codex,GPT-6 Astra,50,Fully slide the top dishwasher rack out.,False,ended,380.67,3000,150.0,43,66,,1591749,1528019,7043,2.51747,v61o/x3/codex
+released,1,Codex,GPT-6 Astra,50,Fully slide the top dishwasher rack out.,False,agent_exited_0,419.51,2943,147.15,43,62,,1654412,1587469,8488,2.6813,v61/c2/codex
+released,2,Codex,GPT-6 Astra,50,Fully slide the top dishwasher rack out.,False,agent_exited_0,461.42,2584,129.20000000000002,70,66,,2441008,2387720,7538,3.2975,v61/c3/codex
+earlier,1,mini-RUA,GPT-6 Astra,50,Fully slide the top dishwasher rack out.,True,ended,415.91,3000,150.0,37,98,0.0,540541,371407,3017,2.2136,v43/c1/astra-spec
+earlier,2,mini-RUA,GPT-6 Astra,50,Fully slide the top dishwasher rack out.,False,ended,411.43,3000,150.0,52,73,0.0,811310,558459,3092,3.24157,v61o/x3/astra-spec
+released,1,mini-RUA,GPT-6 Astra,50,Fully slide the top dishwasher rack out.,False,ended,352.24,3000,150.0,38,89,0.0,552042,383045,2349,2.19047,v61/c2/astra-spec
+released,2,mini-RUA,GPT-6 Astra,50,Fully slide the top dishwasher rack out.,False,ended,396.84,3000,150.0,46,76,0.0,694116,482862,3018,2.7463,v61/c3/astra-spec
+earlier,1,Codex,GPT-6 Astra,51,Fully slide the oven rack in.,True,finished,56.87,261,13.05,17,9,,343749,318029,1185,0.63448,v43/c1/codex
+earlier,2,Codex,GPT-6 Astra,51,Fully slide the oven rack in.,True,finished,53.56,358,17.900000000000002,16,7,,338530,311315,948,0.63087,v61o/x3/codex
+released,1,Codex,GPT-6 Astra,51,Fully slide the oven rack in.,True,finished,52.51,336,16.8,18,8,,368067,342662,807,0.63706,v61/c2/codex
+released,2,Codex,GPT-6 Astra,51,Fully slide the oven rack in.,True,finished,62.82,419,20.950000000000003,19,9,,408044,380268,976,0.70683,v61/c3/codex
+earlier,1,mini-RUA,GPT-6 Astra,51,Fully slide the oven rack in.,True,finished,68.56,360,18.0,9,10,0.0,95031,61670,861,0.43833,v43/c1/astra-spec
+earlier,2,mini-RUA,GPT-6 Astra,51,Fully slide the oven rack in.,False,finished,49.68,258,12.9,9,10,0.0,95111,61727,601,0.42562,v61o/x3/astra-spec
+released,1,mini-RUA,GPT-6 Astra,51,Fully slide the oven rack in.,True,finished,67.1,357,17.85,11,12,0.0,126943,89049,726,0.50429,v61/c2/astra-spec
+released,2,mini-RUA,GPT-6 Astra,51,Fully slide the oven rack in.,True,finished,43.04,206,10.3,7,6,0.0,72562,51585,645,0.29361,v61/c3/astra-spec
+earlier,1,Codex,GPT-6 Astra,52,Fully slide the toaster oven rack out.,False,agent_exited_0,340.25,1637,81.85000000000001,38,54,,1328255,1271181,5931,2.13847,v43/c1/codex
+earlier,2,Codex,GPT-6 Astra,52,Fully slide the toaster oven rack out.,False,ended,507.58,3000,150.0,53,98,,2450949,2374326,9205,3.60081,v61o/x3/codex
+released,1,Codex,GPT-6 Astra,52,Fully slide the toaster oven rack out.,False,ended,465.49,3000,150.0,71,61,,2576843,2519573,5216,3.35307,v61/c2/codex
+released,2,Codex,GPT-6 Astra,52,Fully slide the toaster oven rack out.,False,agent_exited_0,502.45,2987,149.35,74,55,,2670017,2614618,5325,3.43486,v61/c3/codex
+earlier,1,mini-RUA,GPT-6 Astra,52,Fully slide the toaster oven rack out.,False,ended,517.86,3000,150.0,61,87,1.0,993251,688312,3779,3.92665,v43/c1/astra-spec
+earlier,2,mini-RUA,GPT-6 Astra,52,Fully slide the toaster oven rack out.,True,ended,431.72,3000,150.0,61,102,0.0,981697,681595,3340,3.84962,v61o/x3/astra-spec
+released,1,mini-RUA,GPT-6 Astra,52,Fully slide the toaster oven rack out.,False,ended,398.02,3000,150.0,50,76,0.0,771859,537660,2994,3.02935,v61/c2/astra-spec
+released,2,mini-RUA,GPT-6 Astra,52,Fully slide the toaster oven rack out.,False,ended,386.09,3000,150.0,47,101,0.0,722314,507149,3130,2.8153,v61/c3/astra-spec
+earlier,1,Codex,GPT-6 Astra,53,Press the button on the coffee machine to serve coffee.,True,finished,68.53,328,16.400000000000002,18,9,,375977,348712,1094,0.67606,v43/c1/codex
+earlier,2,Codex,GPT-6 Astra,53,Press the button on the coffee machine to serve coffee.,True,finished,92.05,446,22.3,24,13,,582156,549046,1521,0.9562,v61o/x3/codex
+released,1,Codex,GPT-6 Astra,53,Press the button on the coffee machine to serve coffee.,True,finished,37.32,244,12.200000000000001,14,5,,262733,239329,993,0.52302,v61/c2/codex
+released,2,Codex,GPT-6 Astra,53,Press the button on the coffee machine to serve coffee.,True,finished,112.72,896,44.800000000000004,28,15,,611635,581394,1841,0.97585,v61/c3/codex
+earlier,1,mini-RUA,GPT-6 Astra,53,Press the button on the coffee machine to serve coffee.,True,ended,296.8,3000,150.0,11,22,1.0,127555,89413,1817,0.56168,v43/c1/astra-spec
+earlier,2,mini-RUA,GPT-6 Astra,53,Press the button on the coffee machine to serve coffee.,True,finished,74.09,466,23.3,8,11,0.0,83001,51717,1389,0.43401,v61o/x3/astra-spec
+released,1,mini-RUA,GPT-6 Astra,53,Press the button on the coffee machine to serve coffee.,False,ended,374.55,3000,150.0,40,48,0.0,585283,400133,2652,2.38423,v61/c2/astra-spec
+released,2,mini-RUA,GPT-6 Astra,53,Press the button on the coffee machine to serve coffee.,True,finished,306.05,2913,145.65,22,45,1.0,288596,196009,2752,1.25948,v61/c3/astra-spec
+earlier,1,Codex,GPT-6 Astra,54,Press the stop button on the microwave.,True,finished,219.64,1155,57.75,37,20,,912725,878120,2773,1.36282,v43/c1/codex
+earlier,2,Codex,GPT-6 Astra,54,Press the stop button on the microwave.,True,agent_exited_0,243.3,1424,71.2,36,35,,1112720,1066071,4421,1.75361,v61o/x3/codex
+released,1,Codex,GPT-6 Astra,54,Press the stop button on the microwave.,True,finished,141.96,911,45.550000000000004,31,24,,750047,717022,2519,1.17322,v61/c2/codex
+released,2,Codex,GPT-6 Astra,54,Press the stop button on the microwave.,True,finished,355.93,1996,99.80000000000001,67,57,,2221088,2171141,4873,2.91426,v61/c3/codex
+earlier,1,mini-RUA,GPT-6 Astra,54,Press the stop button on the microwave.,False,budget,555.92,2498,124.9,63,112,2.0,1058340,741521,4530,4.13621,v43/c1/astra-spec
+earlier,2,mini-RUA,GPT-6 Astra,54,Press the stop button on the microwave.,False,budget,436.75,2069,103.45,64,90,4.0,1060591,727623,3329,4.22375,v61o/x3/astra-spec
+released,1,mini-RUA,GPT-6 Astra,54,Press the stop button on the microwave.,False,ended,500.31,3000,150.0,63,103,2.0,1044469,731514,4157,4.06891,v61/c2/astra-spec
+released,2,mini-RUA,GPT-6 Astra,54,Press the stop button on the microwave.,False,budget,483.8,2454,122.7,64,68,2.0,1042779,717285,3310,4.13772,v61/c3/astra-spec
+earlier,1,Codex,GPT-6 Astra,55,Turn off the sink faucet.,True,finished,542.93,2118,105.9,78,47,,2844021,2787448,4904,3.59838,v43/c1/codex
+earlier,2,Codex,GPT-6 Astra,55,Turn off the sink faucet.,True,finished,307.71,1398,69.9,43,55,,1733859,1667266,6319,2.64915,v61o/x3/codex
+released,1,Codex,GPT-6 Astra,55,Turn off the sink faucet.,True,finished,389.19,1801,90.05000000000001,67,62,,2387524,2332870,5865,3.17266,v61/c2/codex
+released,2,Codex,GPT-6 Astra,55,Turn off the sink faucet.,False,agent_exited_0,454.64,1736,86.80000000000001,69,55,,2631021,2572694,5397,3.42581,v61/c3/codex
+earlier,1,mini-RUA,GPT-6 Astra,55,Turn off the sink faucet.,True,finished,75.36,401,20.05,9,8,0.0,95392,61873,733,0.43371,v43/c1/astra-spec
+earlier,2,mini-RUA,GPT-6 Astra,55,Turn off the sink faucet.,True,finished,98.76,443,22.150000000000002,15,23,0.0,182901,127661,912,0.72566,v61o/x3/astra-spec
+released,1,mini-RUA,GPT-6 Astra,55,Turn off the sink faucet.,True,finished,37.54,145,7.25,6,5,0.0,56139,37385,551,0.25248,v61/c2/astra-spec
+released,2,mini-RUA,GPT-6 Astra,55,Turn off the sink faucet.,True,finished,35.49,144,7.2,6,5,0.0,56188,37402,495,0.25001,v61/c3/astra-spec
+earlier,1,Codex,GPT-6 Astra,56,Turn off the front left burner of the stove.,False,ended,678.32,3000,150.0,84,128,,3269699,3204991,11116,4.40787,v43/c1/codex
+earlier,2,Codex,GPT-6 Astra,56,Turn off the front left burner of the stove.,False,agent_exited_0,382.83,2085,104.25,66,59,,2311517,2257735,5955,3.0933,v61o/x3/codex
+released,1,Codex,GPT-6 Astra,56,Turn off the front left burner of the stove.,False,agent_exited_0,529.6,2858,142.9,85,80,,3197507,3135810,9782,4.24188,v61/c2/codex
+released,2,Codex,GPT-6 Astra,56,Turn off the front left burner of the stove.,False,agent_exited_0,383.23,2110,105.5,64,73,,2176893,2123749,6984,3.00439,v61/c3/codex
+earlier,1,mini-RUA,GPT-6 Astra,56,Turn off the front left burner of the stove.,False,ended,416.39,3000,150.0,39,73,0.0,580785,407563,2694,2.27448,v43/c1/astra-spec
+earlier,2,mini-RUA,GPT-6 Astra,56,Turn off the front left burner of the stove.,False,ended,376.89,3000,150.0,40,95,0.0,604641,413590,3835,2.51585,v61o/x3/astra-spec
+released,1,mini-RUA,GPT-6 Astra,56,Turn off the front left burner of the stove.,False,ended,373.29,3000,150.0,40,107,0.0,593784,405732,3198,2.44615,v61/c2/astra-spec
+released,2,mini-RUA,GPT-6 Astra,56,Turn off the front left burner of the stove.,False,ended,310.18,3000,150.0,26,72,0.0,350824,242493,2205,1.43605,v61/c3/astra-spec
+earlier,1,Codex,GPT-6 Astra,57,Turn on the blender by pressing the power button.,True,ended,928.63,3000,150.0,112,90,,4699697,4630327,10477,5.84788,v43/c1/codex
+earlier,2,Codex,GPT-6 Astra,57,Turn on the blender by pressing the power button.,True,agent_exited_0,358.7,1443,72.15,66,49,,2213517,2162475,5516,2.94869,v61o/x3/codex
+released,1,Codex,GPT-6 Astra,57,Turn on the blender by pressing the power button.,False,agent_exited_0,607.15,2328,116.4,92,56,,3692068,3628589,5739,4.55033,v61/c2/codex
+released,2,Codex,GPT-6 Astra,57,Turn on the blender by pressing the power button.,True,agent_exited_0,446.64,2259,112.95,69,63,,2354900,2303574,6044,3.11903,v61/c3/codex
+earlier,1,mini-RUA,GPT-6 Astra,57,Turn on the blender by pressing the power button.,True,budget,521.46,2220,111.0,64,104,0.0,1050064,726091,4001,4.16587,v43/c1/astra-spec
+earlier,2,mini-RUA,GPT-6 Astra,57,Turn on the blender by pressing the power button.,True,budget,452.54,1870,93.5,64,85,1.0,1051704,726003,3997,4.18286,v61o/x3/astra-spec
+released,1,mini-RUA,GPT-6 Astra,57,Turn on the blender by pressing the power button.,False,budget,510.14,2789,139.45000000000002,64,96,0.0,1052033,727879,4319,4.18537,v61/c2/astra-spec
+released,2,mini-RUA,GPT-6 Astra,57,Turn on the blender by pressing the power button.,False,ended,500.89,3000,150.0,57,87,0.0,903727,626749,3710,3.58203,v61/c3/astra-spec
+earlier,1,Codex,GPT-6 Astra,58,Press down the lever to turn on the electric kettle.,False,agent_exited_0,682.38,2685,134.25,81,59,,3305891,3241542,6278,4.19893,v43/c1/codex
+earlier,2,Codex,GPT-6 Astra,58,Press down the lever to turn on the electric kettle.,True,agent_exited_0,223.55,1386,69.3,32,39,,1013376,964429,5003,1.70405,v61o/x3/codex
+released,1,Codex,GPT-6 Astra,58,Press down the lever to turn on the electric kettle.,True,agent_exited_0,367.82,1672,83.60000000000001,62,41,,2138983,2085279,5780,2.91132,v61/c2/codex
+released,2,Codex,GPT-6 Astra,58,Press down the lever to turn on the electric kettle.,False,agent_exited_0,214.28,1363,68.15,38,22,,1075661,1035126,3659,1.62343,v61/c3/codex
+earlier,1,mini-RUA,GPT-6 Astra,58,Press down the lever to turn on the electric kettle.,True,budget,465.81,1699,84.95,64,67,0.0,1041680,720442,3808,4.12322,v43/c1/astra-spec
+earlier,2,mini-RUA,GPT-6 Astra,58,Press down the lever to turn on the electric kettle.,True,ended,459.32,3000,150.0,62,96,1.0,1018874,710981,3707,3.97526,v61o/x3/astra-spec
+released,1,mini-RUA,GPT-6 Astra,58,Press down the lever to turn on the electric kettle.,False,ended,385.71,3000,150.0,45,71,0.0,670803,462796,2597,2.67272,v61/c2/astra-spec
+released,2,mini-RUA,GPT-6 Astra,58,Press down the lever to turn on the electric kettle.,False,budget,464.0,2818,140.9,64,83,0.0,1033639,714513,3257,4.06862,v61/c3/astra-spec
+earlier,1,Codex,GPT-6 Astra,59,Press the start button on the microwave.,True,agent_exited_0,488.39,1931,96.55000000000001,76,62,,2530047,2477514,6603,3.33299,v43/c1/codex
+earlier,2,Codex,GPT-6 Astra,59,Press the start button on the microwave.,True,agent_exited_0,453.98,2870,143.5,49,70,,1853308,1789208,6845,2.77246,v61o/x3/codex
+released,1,Codex,GPT-6 Astra,59,Press the start button on the microwave.,False,ended,456.52,3000,150.0,71,65,,2347237,2295020,6196,3.12699,v61/c2/codex
+released,2,Codex,GPT-6 Astra,59,Press the start button on the microwave.,True,agent_exited_0,520.6,2618,130.9,81,65,,2823443,2766927,5650,3.61459,v61/c3/codex
+earlier,1,mini-RUA,GPT-6 Astra,59,Press the start button on the microwave.,False,finished,153.69,444,22.200000000000003,19,21,1.0,245678,169680,2296,1.04446,v43/c1/astra-spec
+earlier,2,mini-RUA,GPT-6 Astra,59,Press the start button on the microwave.,False,finished,56.72,279,13.950000000000001,6,9,0.0,56547,37655,1169,0.28503,v61o/x3/astra-spec
+released,1,mini-RUA,GPT-6 Astra,59,Press the start button on the microwave.,False,ended,432.63,3000,150.0,48,78,2.0,740839,504971,3304,3.02885,v61/c2/astra-spec
+released,2,mini-RUA,GPT-6 Astra,59,Press the start button on the microwave.,False,ended,416.52,3000,150.0,43,88,1.0,641484,448113,2772,2.52042,v61/c3/astra-spec
+earlier,1,Codex,GPT-6 Astra,60,Turn on the sink faucet.,False,agent_exited_0,486.33,1692,84.60000000000001,73,51,,2606842,2550604,5736,3.39978,v43/c1/codex
+earlier,2,Codex,GPT-6 Astra,60,Turn on the sink faucet.,True,finished,583.16,2236,111.80000000000001,94,80,,3789634,3723778,9027,4.83369,v61o/x3/codex
+released,1,Codex,GPT-6 Astra,60,Turn on the sink faucet.,False,agent_exited_0,506.47,2515,125.75,57,98,,2585022,2507202,9423,3.75655,v61/c2/codex
+released,2,Codex,GPT-6 Astra,60,Turn on the sink faucet.,False,agent_exited_0,444.74,2277,113.85000000000001,45,88,,1976140,1903362,7233,2.99279,v61/c3/codex
+earlier,1,mini-RUA,GPT-6 Astra,60,Turn on the sink faucet.,True,finished,492.02,2343,117.15,59,88,0.0,946224,663554,2979,3.6392,v43/c1/astra-spec
+earlier,2,mini-RUA,GPT-6 Astra,60,Turn on the sink faucet.,True,finished,408.71,2500,125.0,56,86,0.0,897003,616975,3541,3.5943,v61o/x3/astra-spec
+released,1,mini-RUA,GPT-6 Astra,60,Turn on the sink faucet.,False,ended,442.52,3000,150.0,59,93,0.0,938970,659961,2753,3.5877,v61/c2/astra-spec
+released,2,mini-RUA,GPT-6 Astra,60,Turn on the sink faucet.,True,finished,217.01,1333,66.65,29,32,0.0,390534,265438,1471,1.58995,v61/c3/astra-spec
+earlier,1,Codex,GPT-6 Astra,61,Turn on the front left burner of the stove.,False,agent_exited_0,499.74,1783,89.15,67,73,,2456138,2396820,8610,3.4205,v43/c1/codex
+earlier,2,Codex,GPT-6 Astra,61,Turn on the front left burner of the stove.,False,agent_exited_0,457.51,2460,123.0,50,68,,2079786,2009846,7329,3.0757,v61o/x3/codex
+released,1,Codex,GPT-6 Astra,61,Turn on the front left burner of the stove.,False,agent_exited_0,293.53,2034,101.7,51,51,,1535551,1491393,4734,2.16967,v61/c2/codex
+released,2,Codex,GPT-6 Astra,61,Turn on the front left burner of the stove.,True,finished,79.73,386,19.3,24,12,,540334,510463,1913,0.90482,v61/c3/codex
+earlier,1,mini-RUA,GPT-6 Astra,61,Turn on the front left burner of the stove.,True,finished,246.78,1636,81.80000000000001,26,53,0.0,350951,240878,2158,1.44951,v43/c1/astra-spec
+earlier,2,mini-RUA,GPT-6 Astra,61,Turn on the front left burner of the stove.,False,ended,419.58,3000,150.0,57,110,0.0,925792,642600,4390,3.69402,v61o/x3/astra-spec
+released,1,mini-RUA,GPT-6 Astra,61,Turn on the front left burner of the stove.,False,ended,388.95,3000,150.0,48,66,0.0,732047,502586,3133,2.95385,v61/c2/astra-spec
+released,2,mini-RUA,GPT-6 Astra,61,Turn on the front left burner of the stove.,False,budget,453.99,2936,146.8,62,95,1.0,1031214,719706,4827,4.07614,v61/c3/astra-spec
+earlier,1,Codex,GPT-6 Astra,62,Push down the lever of the toaster to turn it on.,True,finished,115.16,372,18.6,24,16,,578948,545123,1919,0.97932,v43/c1/codex
+earlier,2,Codex,GPT-6 Astra,62,Push down the lever of the toaster to turn it on.,True,finished,98.25,277,13.850000000000001,26,13,,626970,593900,1985,1.02385,v61o/x3/codex
+released,1,Codex,GPT-6 Astra,62,Push down the lever of the toaster to turn it on.,True,finished,78.14,372,18.6,18,17,,420212,386049,2442,0.84978,v61/c2/codex
+released,2,Codex,GPT-6 Astra,62,Push down the lever of the toaster to turn it on.,True,finished,49.18,135,6.75,17,11,,370008,339763,1840,0.73421,v61/c3/codex
+earlier,1,mini-RUA,GPT-6 Astra,62,Push down the lever of the toaster to turn it on.,True,finished,49.4,102,5.1000000000000005,7,6,0.0,72818,51763,757,0.30016,v43/c1/astra-spec
+earlier,2,mini-RUA,GPT-6 Astra,62,Push down the lever of the toaster to turn it on.,True,finished,44.91,192,9.600000000000001,7,6,0.0,72761,51722,612,0.29271,v61o/x3/astra-spec
+released,1,mini-RUA,GPT-6 Astra,62,Push down the lever of the toaster to turn it on.,True,finished,58.56,186,9.3,9,11,0.0,95583,62044,825,0.43868,v61/c2/astra-spec
+released,2,mini-RUA,GPT-6 Astra,62,Push down the lever of the toaster to turn it on.,True,finished,74.41,447,22.35,10,11,0.0,109737,74154,678,0.46388,v61/c3/astra-spec
+earlier,1,Codex,GPT-6 Astra,63,Turn on the toaster oven by setting the timer.,True,agent_exited_0,393.9,1991,99.55000000000001,61,60,,1878276,1831967,4953,2.54271,v43/c1/codex
+earlier,2,Codex,GPT-6 Astra,63,Turn on the toaster oven by setting the timer.,False,agent_exited_0,414.8,2127,106.35000000000001,60,77,,1846275,1801899,5768,2.53406,v61o/x3/codex
+released,1,Codex,GPT-6 Astra,63,Turn on the toaster oven by setting the timer.,True,finished,216.97,1368,68.4,43,55,,1191409,1151021,3624,1.7361,v61/c2/codex
+released,2,Codex,GPT-6 Astra,63,Turn on the toaster oven by setting the timer.,True,finished,152.57,951,47.550000000000004,23,39,,679032,635973,3049,1.21901,v61/c3/codex
+earlier,1,mini-RUA,GPT-6 Astra,63,Turn on the toaster oven by setting the timer.,True,finished,108.69,682,34.1,9,16,0.0,96024,62168,1655,0.48348,v43/c1/astra-spec
+earlier,2,mini-RUA,GPT-6 Astra,63,Turn on the toaster oven by setting the timer.,True,ended,394.52,3000,150.0,45,134,0.0,700358,483830,4154,2.85681,v61o/x3/astra-spec
+released,1,mini-RUA,GPT-6 Astra,63,Turn on the toaster oven by setting the timer.,True,finished,180.36,1368,68.4,20,33,0.0,255502,169282,1664,1.11468,v61/c2/astra-spec
+released,2,mini-RUA,GPT-6 Astra,63,Turn on the toaster oven by setting the timer.,True,ended,387.47,3000,150.0,32,91,3.0,464701,310926,6125,2.15493,v61/c3/astra-spec
+earlier,1,Codex,GPT-6 Astra,64,Turn the sink spout to the right.,True,finished,39.75,153,7.65,12,8,,235743,210374,1143,0.52121,v43/c1/codex
+earlier,2,Codex,GPT-6 Astra,64,Turn the sink spout to the right.,True,finished,53.43,217,10.850000000000001,14,8,,285047,259425,985,0.5649,v61o/x3/codex
+released,1,Codex,GPT-6 Astra,64,Turn the sink spout to the right.,True,finished,51.54,302,15.100000000000001,15,7,,306733,281424,1153,0.59216,v61/c2/codex
+released,2,Codex,GPT-6 Astra,64,Turn the sink spout to the right.,True,finished,106.45,817,40.85,17,18,,407269,375051,2132,0.80383,v61/c3/codex
+earlier,1,mini-RUA,GPT-6 Astra,64,Turn the sink spout to the right.,True,finished,57.68,212,10.600000000000001,7,8,0.0,72547,51533,661,0.29472,v43/c1/astra-spec
+earlier,2,mini-RUA,GPT-6 Astra,64,Turn the sink spout to the right.,True,finished,50.78,183,9.15,8,10,0.0,82653,51480,794,0.40291,v61o/x3/astra-spec
+released,1,mini-RUA,GPT-6 Astra,64,Turn the sink spout to the right.,True,finished,66.39,316,15.8,10,11,0.0,109785,74151,765,0.46874,v61/c2/astra-spec
+released,2,mini-RUA,GPT-6 Astra,64,Turn the sink spout to the right.,False,finished,32.55,94,4.7,6,5,0.0,56138,37379,393,0.24462,v61/c3/astra-spec

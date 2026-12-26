@@ -1,0 +1,433 @@
+setting,run,robot,task,seed,success,exit,steps,commands,calls,input,cached,output,cost,wall,checks,doubts
+"24-32 turns, JPEG",v45/a4/opus-24-turns-jpeg,Kinova3,Lift,0,True,finished,110,8,8,64282,30337,2520,0.20585,50.16,1.0,0.0
+"24-32 turns, JPEG",v45/a4/opus-24-turns-jpeg,Kinova3,Lift,1,True,finished,434,33,15,249763,180527,5403,0.45267,117.9,1.0,0.0
+"24-32 turns, JPEG",v45/a4/opus-24-turns-jpeg,Kinova3,Lift,2,True,finished,133,10,8,64624,31451,3914,0.23002,68.55,1.0,0.0
+"24-32 turns, JPEG",v45/a4/opus-24-turns-jpeg,Kinova3,Stack,0,True,finished,2053,116,39,1714180,1467488,23857,1.90768,502.32,1.0,0.0
+"24-32 turns, JPEG",v45/a4/opus-24-turns-jpeg,Kinova3,Stack,1,True,finished,652,47,20,456805,363760,8042,0.64902,176.16,1.0,0.0
+"24-32 turns, JPEG",v45/a4/opus-24-turns-jpeg,Kinova3,Stack,2,True,finished,234,20,8,64953,30659,3318,0.22353,63.64,1.0,0.0
+"24-32 turns, JPEG",v45/a4/opus-24-turns-jpeg,Kinova3,PickPlaceCan,0,True,finished,1304,31,19,413731,323751,8121,0.62919,209.34,1.0,0.0
+"24-32 turns, JPEG",v45/a4/opus-24-turns-jpeg,Kinova3,PickPlaceCan,1,True,finished,547,19,12,155440,100967,2760,0.31724,85.78,1.0,0.0
+"24-32 turns, JPEG",v45/a4/opus-24-turns-jpeg,Kinova3,PickPlaceCan,2,True,finished,1668,39,34,1302951,1139716,11154,1.18164,320.85,2.0,2.0
+"24-32 turns, JPEG",v45/a4/opus-24-turns-jpeg,Kinova3,NutAssemblySquare,0,False,finished,2896,111,57,2857311,2404724,29280,3.18621,672.06,4.0,4.0
+"24-32 turns, JPEG",v45/a4/opus-24-turns-jpeg,Kinova3,NutAssemblySquare,1,False,ended,3000,151,46,2307371,1964551,18064,2.35477,517.87,0.0,0.0
+"24-32 turns, JPEG",v45/a4/opus-24-turns-jpeg,Kinova3,NutAssemblySquare,2,False,ended,3000,117,60,3317992,2786947,24185,3.54839,664.73,0.0,0.0
+"24-32 turns, JPEG",v45/a4/opus-24-turns-jpeg,Panda,Lift,0,True,finished,111,10,9,68202,30908,4485,0.25891,77.77,2.0,1.0
+"24-32 turns, JPEG",v45/a4/opus-24-turns-jpeg,Panda,Lift,1,False,ended,3000,129,50,2615760,2189899,22778,2.89916,583.74,0.0,0.0
+"24-32 turns, JPEG",v45/a4/opus-24-turns-jpeg,Panda,Lift,2,True,finished,132,12,9,83665,45420,4173,0.26086,72.43,1.0,0.0
+"24-32 turns, JPEG",v45/a4/opus-24-turns-jpeg,Panda,Stack,0,True,finished,1560,135,42,1940852,1619666,22176,2.26961,471.46,1.0,0.0
+"24-32 turns, JPEG",v45/a4/opus-24-turns-jpeg,Panda,Stack,1,True,finished,194,21,10,104800,61565,4322,0.2896,82.35,1.0,0.0
+"24-32 turns, JPEG",v45/a4/opus-24-turns-jpeg,Panda,Stack,2,True,finished,248,25,13,183944,124868,5044,0.38856,97.73,1.0,0.0
+"24-32 turns, JPEG",v45/a4/opus-24-turns-jpeg,Panda,PickPlaceCan,0,True,finished,1949,60,36,1369965,1141154,12113,1.52412,354.87,3.0,2.0
+"24-32 turns, JPEG",v45/a4/opus-24-turns-jpeg,Panda,PickPlaceCan,1,True,finished,1574,57,25,676917,559089,9098,0.81992,254.25,2.0,1.0
+"24-32 turns, JPEG",v45/a4/opus-24-turns-jpeg,Panda,PickPlaceCan,2,True,finished,557,18,15,248114,178980,4538,0.43448,117.71,1.0,0.0
+"24-32 turns, JPEG",v45/a4/opus-24-turns-jpeg,Panda,NutAssemblySquare,0,False,budget,2203,119,67,3764471,3140330,24539,4.07416,642.25,1.0,1.0
+"24-32 turns, JPEG",v45/a4/opus-24-turns-jpeg,Panda,NutAssemblySquare,1,False,ended,3000,122,55,2977022,2529908,24861,3.10302,636.72,0.0,0.0
+"24-32 turns, JPEG",v45/a4/opus-24-turns-jpeg,Panda,NutAssemblySquare,2,True,finished,608,26,20,415474,322973,7720,0.63086,167.76,2.0,1.0
+"24-32 turns, JPEG",v45/a4/opus-24-turns-jpeg,Sawyer,Lift,0,True,finished,408,19,11,128506,79397,3158,0.29685,81.09,1.0,0.0
+"24-32 turns, JPEG",v45/a4/opus-24-turns-jpeg,Sawyer,Lift,1,True,finished,1922,97,35,1444242,1215451,16667,1.63355,385.87,1.0,0.0
+"24-32 turns, JPEG",v45/a4/opus-24-turns-jpeg,Sawyer,Lift,2,True,finished,1031,32,19,411379,322966,7527,0.60967,183.45,1.0,0.0
+"24-32 turns, JPEG",v45/a4/opus-24-turns-jpeg,Sawyer,Stack,0,False,ended,3000,79,49,2521897,2103828,14309,2.67608,491.6,0.0,0.0
+"24-32 turns, JPEG",v45/a4/opus-24-turns-jpeg,Sawyer,Stack,1,False,ended,3000,117,53,2805193,2369415,16992,2.86185,534.01,0.0,0.0
+"24-32 turns, JPEG",v45/a4/opus-24-turns-jpeg,Sawyer,Stack,2,False,ended,3000,134,59,3260734,2731848,21822,3.48165,614.06,0.0,0.0
+"24-32 turns, JPEG",v45/a4/opus-24-turns-jpeg,Sawyer,PickPlaceCan,0,False,ended,3000,65,44,2075788,1744704,14385,2.18238,483.25,1.0,1.0
+"24-32 turns, JPEG",v45/a4/opus-24-turns-jpeg,Sawyer,PickPlaceCan,1,False,ended,3000,136,46,2308197,1964351,19333,2.38523,545.8,0.0,0.0
+"24-32 turns, JPEG",v45/a4/opus-24-turns-jpeg,Sawyer,PickPlaceCan,2,False,ended,3000,118,53,2804080,2367484,20080,2.92735,600.42,0.0,0.0
+"24-32 turns, JPEG",v45/a4/opus-24-turns-jpeg,Sawyer,NutAssemblySquare,0,False,budget,2438,132,68,3909544,3280083,20282,4.04183,622.5,0.0,0.0
+"24-32 turns, JPEG",v45/a4/opus-24-turns-jpeg,Sawyer,NutAssemblySquare,1,True,finished,1647,107,37,1661820,1405053,14068,1.74734,366.94,1.0,0.0
+"24-32 turns, JPEG",v45/a4/opus-24-turns-jpeg,Sawyer,NutAssemblySquare,2,False,ended,3000,97,58,3172284,2651585,16089,3.31251,571.35,0.0,0.0
+"24-32 turns, JPEG",v45/a4/opus-24-turns-jpeg,UR5e,Lift,0,True,finished,2808,168,45,2045180,1709551,22546,2.35867,534.05,3.0,2.0
+"24-32 turns, JPEG",v45/a4/opus-24-turns-jpeg,UR5e,Lift,1,True,finished,382,27,12,154990,100765,4070,0.3424,90.45,1.0,0.0
+"24-32 turns, JPEG",v45/a4/opus-24-turns-jpeg,UR5e,Lift,2,True,finished,185,14,8,64955,31737,2801,0.2081,58.78,1.0,0.0
+"24-32 turns, JPEG",v45/a4/opus-24-turns-jpeg,UR5e,Stack,0,True,finished,1201,81,27,856357,727163,12401,0.97237,277.05,1.0,0.0
+"24-32 turns, JPEG",v45/a4/opus-24-turns-jpeg,UR5e,Stack,1,True,finished,2565,212,54,2958400,2488691,20866,3.12192,551.82,2.0,1.0
+"24-32 turns, JPEG",v45/a4/opus-24-turns-jpeg,UR5e,Stack,2,True,finished,732,58,22,558043,454040,7944,0.71498,186.6,1.0,0.0
+"24-32 turns, JPEG",v45/a4/opus-24-turns-jpeg,UR5e,PickPlaceCan,0,False,finished,936,25,19,409632,320282,5686,0.57674,164.09,1.0,1.0
+"24-32 turns, JPEG",v45/a4/opus-24-turns-jpeg,UR5e,PickPlaceCan,1,True,finished,1361,64,27,857297,727904,11179,0.94897,279.64,1.0,0.0
+"24-32 turns, JPEG",v45/a4/opus-24-turns-jpeg,UR5e,PickPlaceCan,2,True,finished,1096,45,25,669940,552733,9691,0.82746,240.86,2.0,1.0
+"24-32 turns, JPEG",v45/a4/opus-24-turns-jpeg,UR5e,NutAssemblySquare,0,False,ended,3000,165,50,2616398,2191503,32716,3.09385,697.18,0.0,0.0
+"24-32 turns, JPEG",v45/a4/opus-24-turns-jpeg,UR5e,NutAssemblySquare,1,True,finished,2597,122,63,3544865,2993607,22142,3.63937,615.1,1.0,0.0
+"24-32 turns, JPEG",v45/a4/opus-24-turns-jpeg,UR5e,NutAssemblySquare,2,True,finished,415,32,27,848501,720084,7701,0.87302,182.89,1.0,0.0
+"images of 8-12 turns, run 2",v45/a4/opus-8-turns-b,Kinova3,Lift,0,True,finished,91,7,5,24144,5645,1996,0.12039,39.89,1.0,0.0
+"images of 8-12 turns, run 2",v45/a4/opus-8-turns-b,Kinova3,Lift,1,True,finished,120,11,12,111552,62203,8719,0.40229,144.38,3.0,2.0
+"images of 8-12 turns, run 2",v45/a4/opus-8-turns-b,Kinova3,Lift,2,True,finished,90,7,7,48835,20475,3337,0.19456,64.05,1.0,0.0
+"images of 8-12 turns, run 2",v45/a4/opus-8-turns-b,Kinova3,Stack,0,True,finished,138,13,11,127524,79614,3456,0.29685,88.61,1.0,0.0
+"images of 8-12 turns, run 2",v45/a4/opus-8-turns-b,Kinova3,Stack,1,False,ended,3000,198,55,1436676,949890,28212,3.05279,813.98,0.0,0.0
+"images of 8-12 turns, run 2",v45/a4/opus-8-turns-b,Kinova3,Stack,2,True,finished,1452,126,47,1104104,712258,16486,2.315,535.61,2.0,1.0
+"images of 8-12 turns, run 2",v45/a4/opus-8-turns-b,Kinova3,PickPlaceCan,0,False,finished,764,19,21,387244,248844,6386,0.81373,223.25,2.0,2.0
+"images of 8-12 turns, run 2",v45/a4/opus-8-turns-b,Kinova3,PickPlaceCan,1,True,ended,3000,100,44,1075904,708003,16107,2.19352,599.42,1.0,1.0
+"images of 8-12 turns, run 2",v45/a4/opus-8-turns-b,Kinova3,PickPlaceCan,2,True,finished,1456,38,31,639920,406616,9871,1.36741,363.23,2.0,1.0
+"images of 8-12 turns, run 2",v45/a4/opus-8-turns-b,Kinova3,NutAssemblySquare,0,False,finished,1282,36,31,595680,383276,9853,1.25695,334.88,4.0,4.0
+"images of 8-12 turns, run 2",v45/a4/opus-8-turns-b,Kinova3,NutAssemblySquare,1,False,finished,2619,126,59,1541304,1001400,20884,3.16711,733.74,2.0,2.0
+"images of 8-12 turns, run 2",v45/a4/opus-8-turns-b,Kinova3,NutAssemblySquare,2,False,ended,3000,129,56,1577966,1043423,23169,3.19163,789.36,0.0,0.0
+"images of 8-12 turns, run 2",v45/a4/opus-8-turns-b,Panda,Lift,0,True,finished,61,5,5,23795,5518,1758,0.11462,34.01,1.0,0.0
+"images of 8-12 turns, run 2",v45/a4/opus-8-turns-b,Panda,Lift,1,False,ended,3000,136,51,1317339,870673,25739,2.79625,743.88,0.0,0.0
+"images of 8-12 turns, run 2",v45/a4/opus-8-turns-b,Panda,Lift,2,True,finished,159,14,12,131940,80776,5812,0.35756,117.93,2.0,1.0
+"images of 8-12 turns, run 2",v45/a4/opus-8-turns-b,Panda,Stack,0,False,ended,3000,214,59,1567796,1038045,27612,3.2633,836.97,0.0,0.0
+"images of 8-12 turns, run 2",v45/a4/opus-8-turns-b,Panda,Stack,1,True,finished,950,88,29,609330,403770,12665,1.28996,361.33,1.0,0.0
+"images of 8-12 turns, run 2",v45/a4/opus-8-turns-b,Panda,Stack,2,True,finished,214,23,15,228845,144239,4891,0.51218,140.71,1.0,0.0
+"images of 8-12 turns, run 2",v45/a4/opus-8-turns-b,Panda,PickPlaceCan,0,True,finished,2020,97,34,740593,489328,15658,1.58233,460.35,2.0,1.0
+"images of 8-12 turns, run 2",v45/a4/opus-8-turns-b,Panda,PickPlaceCan,1,False,ended,3000,118,49,1240445,806957,23155,2.67081,720.23,0.0,0.0
+"images of 8-12 turns, run 2",v45/a4/opus-8-turns-b,Panda,PickPlaceCan,2,True,ended,3000,124,45,1091933,724022,19323,2.25895,658.27,1.0,1.0
+"images of 8-12 turns, run 2",v45/a4/opus-8-turns-b,Panda,NutAssemblySquare,0,True,finished,1029,74,44,1003683,650270,22149,2.23091,566.36,2.0,1.0
+"images of 8-12 turns, run 2",v45/a4/opus-8-turns-b,Panda,NutAssemblySquare,1,True,finished,702,40,24,465062,303286,7635,0.96258,250.07,1.0,0.0
+"images of 8-12 turns, run 2",v45/a4/opus-8-turns-b,Panda,NutAssemblySquare,2,False,budget,2522,178,69,1906800,1252873,35479,4.05908,978.85,0.0,0.0
+"images of 8-12 turns, run 2",v45/a4/opus-8-turns-b,Sawyer,Lift,0,True,finished,518,16,12,154322,100317,3354,0.32696,112.6,1.0,0.0
+"images of 8-12 turns, run 2",v45/a4/opus-8-turns-b,Sawyer,Lift,1,True,finished,911,39,19,334713,213770,7892,0.75788,226.29,1.0,0.0
+"images of 8-12 turns, run 2",v45/a4/opus-8-turns-b,Sawyer,Lift,2,True,finished,2208,109,45,1061202,695588,20388,2.26297,596.83,2.0,1.0
+"images of 8-12 turns, run 2",v45/a4/opus-8-turns-b,Sawyer,Stack,0,False,ended,3000,135,50,1263874,827803,23520,2.69289,743.12,0.0,0.0
+"images of 8-12 turns, run 2",v45/a4/opus-8-turns-b,Sawyer,Stack,1,False,ended,3000,121,47,1176513,775780,21776,2.47831,686.66,0.0,0.0
+"images of 8-12 turns, run 2",v45/a4/opus-8-turns-b,Sawyer,Stack,2,False,ended,3000,118,42,1019163,665209,18890,2.17691,622.79,0.0,0.0
+"images of 8-12 turns, run 2",v45/a4/opus-8-turns-b,Sawyer,PickPlaceCan,0,False,ended,3000,57,42,1013822,661579,15285,2.09491,596.2,0.0,0.0
+"images of 8-12 turns, run 2",v45/a4/opus-8-turns-b,Sawyer,PickPlaceCan,1,False,ended,3000,114,43,1064431,702269,23479,2.31454,683.79,0.0,0.0
+"images of 8-12 turns, run 2",v45/a4/opus-8-turns-b,Sawyer,PickPlaceCan,2,False,ended,3000,142,47,1169243,770547,20499,2.44156,673.43,0.0,0.0
+"images of 8-12 turns, run 2",v45/a4/opus-8-turns-b,Sawyer,NutAssemblySquare,0,True,finished,1343,73,46,1068284,704833,18457,2.2131,539.21,2.0,1.0
+"images of 8-12 turns, run 2",v45/a4/opus-8-turns-b,Sawyer,NutAssemblySquare,1,False,ended,3000,152,63,1696319,1124722,22575,3.3792,813.55,0.0,0.0
+"images of 8-12 turns, run 2",v45/a4/opus-8-turns-b,Sawyer,NutAssemblySquare,2,False,ended,3000,135,54,1444506,943385,22359,3.00197,754.61,0.0,0.0
+"images of 8-12 turns, run 2",v45/a4/opus-8-turns-b,UR5e,Lift,0,True,finished,125,8,7,48512,20319,2528,0.17763,54.43,1.0,0.0
+"images of 8-12 turns, run 2",v45/a4/opus-8-turns-b,UR5e,Lift,1,True,finished,85,6,6,35196,11806,2685,0.1574,52.97,1.0,0.0
+"images of 8-12 turns, run 2",v45/a4/opus-8-turns-b,UR5e,Lift,2,True,finished,89,6,5,23939,5541,2120,0.12239,41.25,1.0,0.0
+"images of 8-12 turns, run 2",v45/a4/opus-8-turns-b,UR5e,Stack,0,False,ended,3000,216,63,1677697,1110540,26641,3.4358,830.81,0.0,0.0
+"images of 8-12 turns, run 2",v45/a4/opus-8-turns-b,UR5e,Stack,1,True,finished,366,32,15,228850,145052,4738,0.50522,141.15,1.0,0.0
+"images of 8-12 turns, run 2",v45/a4/opus-8-turns-b,UR5e,Stack,2,True,finished,149,13,10,104096,61092,2910,0.26014,80.33,1.0,0.0
+"images of 8-12 turns, run 2",v45/a4/opus-8-turns-b,UR5e,PickPlaceCan,0,False,finished,757,30,22,413398,259755,7851,0.92222,244.96,1.0,1.0
+"images of 8-12 turns, run 2",v45/a4/opus-8-turns-b,UR5e,PickPlaceCan,1,True,finished,331,15,14,204812,125954,3718,0.45856,124.15,1.0,0.0
+"images of 8-12 turns, run 2",v45/a4/opus-8-turns-b,UR5e,PickPlaceCan,2,True,finished,914,46,18,292488,194376,8137,0.64653,223.12,2.0,1.0
+"images of 8-12 turns, run 2",v45/a4/opus-8-turns-b,UR5e,NutAssemblySquare,0,True,finished,1357,88,38,866026,557357,17366,1.9081,481.4,1.0,0.0
+"images of 8-12 turns, run 2",v45/a4/opus-8-turns-b,UR5e,NutAssemblySquare,1,True,finished,274,25,15,228998,145270,5561,0.52128,145.42,1.0,0.0
+"images of 8-12 turns, run 2",v45/a4/opus-8-turns-b,UR5e,NutAssemblySquare,2,True,finished,248,20,17,284388,190890,4466,0.55246,150.13,1.0,0.0
+"released, run 2",v45/a4/opus-spec-b,Kinova3,Lift,0,True,finished,101,7,5,23912,4634,2016,0.12457,41.17,1.0,0.0
+"released, run 2",v45/a4/opus-spec-b,Kinova3,Lift,1,True,finished,79,6,5,23769,5551,1908,0.11738,39.43,1.0,0.0
+"released, run 2",v45/a4/opus-spec-b,Kinova3,Lift,2,True,finished,2072,106,56,867260,510757,28090,2.30452,643.19,9.0,9.0
+"released, run 2",v45/a4/opus-spec-b,Kinova3,Stack,0,False,ended,3000,194,58,1070270,650617,23832,2.56221,666.54,0.0,0.0
+"released, run 2",v45/a4/opus-spec-b,Kinova3,Stack,1,False,ended,3000,153,42,683743,400457,23341,1.85946,596.09,1.0,1.0
+"released, run 2",v45/a4/opus-spec-b,Kinova3,Stack,2,True,finished,308,21,12,126049,66296,4149,0.36483,106.56,1.0,0.0
+"released, run 2",v45/a4/opus-spec-b,Kinova3,PickPlaceCan,0,True,ended,3000,117,56,1002608,607846,16183,2.2796,593.07,1.0,1.0
+"released, run 2",v45/a4/opus-spec-b,Kinova3,PickPlaceCan,1,True,ended,3000,85,53,923116,561661,19386,2.17549,620.34,1.0,1.0
+"released, run 2",v45/a4/opus-spec-b,Kinova3,PickPlaceCan,2,False,finished,778,21,24,322921,177138,6060,0.82267,209.84,2.0,2.0
+"released, run 2",v45/a4/opus-spec-b,Kinova3,NutAssemblySquare,0,False,ended,3000,129,62,1121896,680026,25385,2.70034,718.86,0.0,0.0
+"released, run 2",v45/a4/opus-spec-b,Kinova3,NutAssemblySquare,1,False,ended,3000,144,56,1021541,627851,26168,2.47934,686.89,0.0,0.0
+"released, run 2",v45/a4/opus-spec-b,Kinova3,NutAssemblySquare,2,False,finished,2438,87,44,696252,408312,14214,1.6959,482.62,2.0,2.0
+"released, run 2",v45/a4/opus-spec-b,Panda,Lift,0,True,finished,73,6,6,34774,10673,1695,0.14107,39.74,1.0,0.0
+"released, run 2",v45/a4/opus-spec-b,Panda,Lift,1,True,finished,70,9,8,65120,31753,3644,0.22555,73.14,1.0,0.0
+"released, run 2",v45/a4/opus-spec-b,Panda,Lift,2,True,finished,91,8,7,48324,20224,2078,0.16822,51.0,1.0,0.0
+"released, run 2",v45/a4/opus-spec-b,Panda,Stack,0,False,ended,3000,203,79,1579168,982140,46031,3.90795,1031.95,0.0,0.0
+"released, run 2",v45/a4/opus-spec-b,Panda,Stack,1,True,finished,119,13,10,94627,45935,3094,0.28924,77.47,1.0,0.0
+"released, run 2",v45/a4/opus-spec-b,Panda,Stack,2,False,ended,3000,198,68,1294013,800877,36477,3.18733,871.21,0.0,0.0
+"released, run 2",v45/a4/opus-spec-b,Panda,PickPlaceCan,0,True,ended,3000,131,45,756363,456223,21137,1.90294,599.64,1.0,1.0
+"released, run 2",v45/a4/opus-spec-b,Panda,PickPlaceCan,1,True,ended,3000,131,46,787112,466341,21164,2.0061,597.09,1.0,1.0
+"released, run 2",v45/a4/opus-spec-b,Panda,PickPlaceCan,2,False,finished,1150,37,28,393513,221120,7409,0.98177,267.18,2.0,2.0
+"released, run 2",v45/a4/opus-spec-b,Panda,NutAssemblySquare,0,True,finished,565,38,22,291751,161494,7626,0.78109,207.78,1.0,0.0
+"released, run 2",v45/a4/opus-spec-b,Panda,NutAssemblySquare,1,True,finished,335,33,23,307855,172047,7422,0.80392,198.08,1.0,0.0
+"released, run 2",v45/a4/opus-spec-b,Panda,NutAssemblySquare,2,False,ended,3000,201,80,1607014,1005300,42648,3.86517,996.78,0.0,0.0
+"released, run 2",v45/a4/opus-spec-b,Sawyer,Lift,0,True,finished,1807,85,34,524375,302081,14611,1.37988,407.58,1.0,0.0
+"released, run 2",v45/a4/opus-spec-b,Sawyer,Lift,1,True,finished,502,28,15,162833,83799,6008,0.49413,149.25,2.0,1.0
+"released, run 2",v45/a4/opus-spec-b,Sawyer,Lift,2,True,finished,2664,122,66,1203176,739676,28143,2.86494,746.49,2.0,1.0
+"released, run 2",v45/a4/opus-spec-b,Sawyer,Stack,0,False,ended,3000,154,54,989194,599855,31062,2.55488,752.69,0.0,0.0
+"released, run 2",v45/a4/opus-spec-b,Sawyer,Stack,1,True,finished,2005,60,39,624478,366772,15551,1.57599,450.23,1.0,0.0
+"released, run 2",v45/a4/opus-spec-b,Sawyer,Stack,2,False,ended,3000,99,61,1114967,673059,21959,2.63281,670.23,0.0,0.0
+"released, run 2",v45/a4/opus-spec-b,Sawyer,PickPlaceCan,0,False,ended,3000,73,43,716336,428236,19648,1.81246,569.95,0.0,0.0
+"released, run 2",v45/a4/opus-spec-b,Sawyer,PickPlaceCan,1,False,ended,3000,94,41,674377,395676,19736,1.76585,566.96,0.0,0.0
+"released, run 2",v45/a4/opus-spec-b,Sawyer,PickPlaceCan,2,False,ended,3000,88,46,782865,466559,20549,1.97183,589.03,0.0,0.0
+"released, run 2",v45/a4/opus-spec-b,Sawyer,NutAssemblySquare,0,False,ended,3000,90,62,1114896,674628,20543,2.59406,662.37,0.0,0.0
+"released, run 2",v45/a4/opus-spec-b,Sawyer,NutAssemblySquare,1,False,ended,3000,112,66,1236794,754439,20035,2.8003,666.56,0.0,0.0
+"released, run 2",v45/a4/opus-spec-b,Sawyer,NutAssemblySquare,2,False,ended,3000,184,54,976177,589997,37547,2.66684,801.31,0.0,0.0
+"released, run 2",v45/a4/opus-spec-b,UR5e,Lift,0,True,finished,479,34,17,212786,120896,7969,0.60048,183.18,1.0,0.0
+"released, run 2",v45/a4/opus-spec-b,UR5e,Lift,1,True,finished,94,7,5,24111,5624,2729,0.13499,48.01,1.0,0.0
+"released, run 2",v45/a4/opus-spec-b,UR5e,Lift,2,True,finished,117,10,8,64925,31645,2827,0.20878,63.99,1.0,0.0
+"released, run 2",v45/a4/opus-spec-b,UR5e,Stack,0,True,finished,546,36,20,257002,144648,8520,0.71132,204.31,1.0,0.0
+"released, run 2",v45/a4/opus-spec-b,UR5e,Stack,1,True,finished,466,39,18,223023,120696,6377,0.6184,166.23,1.0,0.0
+"released, run 2",v45/a4/opus-spec-b,UR5e,Stack,2,True,finished,1302,87,32,474445,275520,14687,1.26422,368.77,1.0,0.0
+"released, run 2",v45/a4/opus-spec-b,UR5e,PickPlaceCan,0,True,finished,745,36,20,242030,131455,6270,0.65411,186.29,2.0,1.0
+"released, run 2",v45/a4/opus-spec-b,UR5e,PickPlaceCan,1,True,finished,303,15,13,145532,80670,3731,0.3822,107.08,1.0,0.0
+"released, run 2",v45/a4/opus-spec-b,UR5e,PickPlaceCan,2,True,finished,944,46,20,259684,145460,7407,0.69828,212.44,1.0,0.0
+"released, run 2",v45/a4/opus-spec-b,UR5e,NutAssemblySquare,0,False,finished,2870,139,79,1484662,903384,31042,3.51194,840.24,2.0,1.0
+"released, run 2",v45/a4/opus-spec-b,UR5e,NutAssemblySquare,1,True,finished,718,47,24,327513,187111,8892,0.85753,235.08,1.0,0.0
+"released, run 2",v45/a4/opus-spec-b,UR5e,NutAssemblySquare,2,False,ended,3000,178,53,953147,571336,33046,2.55374,757.66,0.0,0.0
+"8-12 turns, two cameras",v45/a4/opus-2-cameras,Kinova3,Lift,0,True,finished,94,7,9,48532,22519,3828,0.19487,73.54,2.0,1.0
+"8-12 turns, two cameras",v45/a4/opus-2-cameras,Kinova3,Lift,1,True,finished,87,8,7,34521,14293,2264,0.13695,48.09,1.0,0.0
+"8-12 turns, two cameras",v45/a4/opus-2-cameras,Kinova3,Lift,2,True,finished,215,20,14,113944,73079,7698,0.34804,141.7,3.0,2.0
+"8-12 turns, two cameras",v45/a4/opus-2-cameras,Kinova3,Stack,0,True,finished,163,15,11,90194,56381,3653,0.23438,84.49,1.0,0.0
+"8-12 turns, two cameras",v45/a4/opus-2-cameras,Kinova3,Stack,1,True,finished,2200,133,47,838475,553720,20197,1.85889,551.34,1.0,0.0
+"8-12 turns, two cameras",v45/a4/opus-2-cameras,Kinova3,Stack,2,False,ended,3000,194,53,1019990,674276,32435,2.42366,769.21,0.0,0.0
+"8-12 turns, two cameras",v45/a4/opus-2-cameras,Kinova3,PickPlaceCan,0,True,ended,3000,109,44,776144,516027,18469,1.69874,592.53,1.0,1.0
+"8-12 turns, two cameras",v45/a4/opus-2-cameras,Kinova3,PickPlaceCan,1,True,finished,1535,28,25,358793,239917,8997,0.77927,287.41,1.0,0.0
+"8-12 turns, two cameras",v45/a4/opus-2-cameras,Kinova3,PickPlaceCan,2,True,ended,3000,89,37,623373,417812,14542,1.33909,482.96,1.0,1.0
+"8-12 turns, two cameras",v45/a4/opus-2-cameras,Kinova3,NutAssemblySquare,0,False,ended,3000,161,65,1287554,854507,26917,2.76611,754.07,0.0,0.0
+"8-12 turns, two cameras",v45/a4/opus-2-cameras,Kinova3,NutAssemblySquare,1,False,finished,1876,80,44,717050,465231,15264,1.58244,461.73,3.0,3.0
+"8-12 turns, two cameras",v45/a4/opus-2-cameras,Kinova3,NutAssemblySquare,2,True,finished,2454,119,48,863698,575433,20906,1.89379,581.51,1.0,0.0
+"8-12 turns, two cameras",v45/a4/opus-2-cameras,Panda,Lift,0,True,finished,65,6,5,17504,3784,1600,0.09223,32.74,1.0,0.0
+"8-12 turns, two cameras",v45/a4/opus-2-cameras,Panda,Lift,1,True,finished,499,49,18,227145,140834,10246,0.63246,207.47,1.0,0.0
+"8-12 turns, two cameras",v45/a4/opus-2-cameras,Panda,Lift,2,True,finished,68,7,7,34743,15315,2667,0.14117,50.97,1.0,0.0
+"8-12 turns, two cameras",v45/a4/opus-2-cameras,Panda,Stack,0,True,finished,166,18,10,74285,43722,3241,0.20899,74.8,1.0,0.0
+"8-12 turns, two cameras",v45/a4/opus-2-cameras,Panda,Stack,1,True,finished,255,24,11,90970,57841,3191,0.22197,86.98,1.0,0.0
+"8-12 turns, two cameras",v45/a4/opus-2-cameras,Panda,Stack,2,True,finished,548,51,28,406539,267425,9687,0.89564,256.92,1.0,0.0
+"8-12 turns, two cameras",v45/a4/opus-2-cameras,Panda,PickPlaceCan,0,True,ended,3000,82,37,620618,403709,15741,1.4177,501.24,0.0,0.0
+"8-12 turns, two cameras",v45/a4/opus-2-cameras,Panda,PickPlaceCan,1,False,ended,3000,102,56,1071078,722084,18566,2.16678,616.7,0.0,0.0
+"8-12 turns, two cameras",v45/a4/opus-2-cameras,Panda,PickPlaceCan,2,True,ended,3000,103,48,857759,570461,22716,1.92382,628.55,1.0,1.0
+"8-12 turns, two cameras",v45/a4/opus-2-cameras,Panda,NutAssemblySquare,0,True,finished,2183,99,53,954800,640615,20751,2.02503,587.19,1.0,0.0
+"8-12 turns, two cameras",v45/a4/opus-2-cameras,Panda,NutAssemblySquare,1,True,finished,790,49,25,350986,235482,7613,0.7345,224.9,1.0,0.0
+"8-12 turns, two cameras",v45/a4/opus-2-cameras,Panda,NutAssemblySquare,2,False,ended,3000,130,75,1557974,1049143,33101,3.29019,896.93,0.0,0.0
+"8-12 turns, two cameras",v45/a4/opus-2-cameras,Sawyer,Lift,0,True,finished,1193,33,23,310595,200531,6985,0.69106,226.52,1.0,0.0
+"8-12 turns, two cameras",v45/a4/opus-2-cameras,Sawyer,Lift,1,True,finished,1016,44,21,277343,186021,9702,0.65223,237.77,1.0,0.0
+"8-12 turns, two cameras",v45/a4/opus-2-cameras,Sawyer,Lift,2,False,ended,3000,132,46,825698,541508,22338,1.89862,598.54,1.0,1.0
+"8-12 turns, two cameras",v45/a4/opus-2-cameras,Sawyer,Stack,0,False,ended,3000,113,44,805781,543065,21103,1.77048,585.64,0.0,0.0
+"8-12 turns, two cameras",v45/a4/opus-2-cameras,Sawyer,Stack,1,False,ended,3000,105,37,629283,410862,24058,1.59332,592.81,0.0,0.0
+"8-12 turns, two cameras",v45/a4/opus-2-cameras,Sawyer,Stack,2,False,ended,3000,101,50,938980,623165,24969,2.11931,657.2,0.0,0.0
+"8-12 turns, two cameras",v45/a4/opus-2-cameras,Sawyer,PickPlaceCan,0,False,ended,3000,79,50,913102,599956,21566,2.03233,637.87,1.0,1.0
+"8-12 turns, two cameras",v45/a4/opus-2-cameras,Sawyer,PickPlaceCan,1,False,ended,3000,76,49,909837,598285,18069,1.95646,594.27,0.0,0.0
+"8-12 turns, two cameras",v45/a4/opus-2-cameras,Sawyer,PickPlaceCan,2,False,ended,3000,122,43,773467,516151,20963,1.73698,592.82,0.0,0.0
+"8-12 turns, two cameras",v45/a4/opus-2-cameras,Sawyer,NutAssemblySquare,0,False,ended,3000,146,68,1374710,930199,25215,2.79953,761.34,0.0,0.0
+"8-12 turns, two cameras",v45/a4/opus-2-cameras,Sawyer,NutAssemblySquare,1,False,ended,3000,121,54,1029918,685830,24017,2.24756,665.75,0.0,0.0
+"8-12 turns, two cameras",v45/a4/opus-2-cameras,Sawyer,NutAssemblySquare,2,False,ended,3000,138,61,1191233,788783,23056,2.52923,691.59,0.0,0.0
+"8-12 turns, two cameras",v45/a4/opus-2-cameras,UR5e,Lift,0,True,finished,92,6,6,25448,8311,2286,0.12223,44.36,1.0,0.0
+"8-12 turns, two cameras",v45/a4/opus-2-cameras,UR5e,Lift,1,True,finished,529,33,15,162538,103597,5786,0.40555,144.43,1.0,0.0
+"8-12 turns, two cameras",v45/a4/opus-2-cameras,UR5e,Lift,2,True,finished,99,8,7,34559,15179,2370,0.13496,49.49,1.0,0.0
+"8-12 turns, two cameras",v45/a4/opus-2-cameras,UR5e,Stack,0,True,finished,351,35,18,216838,136189,7097,0.5418,170.29,1.0,0.0
+"8-12 turns, two cameras",v45/a4/opus-2-cameras,UR5e,Stack,1,True,finished,1058,94,25,354212,237598,9548,0.77924,258.23,1.0,0.0
+"8-12 turns, two cameras",v45/a4/opus-2-cameras,UR5e,Stack,2,True,finished,204,18,13,128353,87782,4823,0.29458,108.3,1.0,0.0
+"8-12 turns, two cameras",v45/a4/opus-2-cameras,UR5e,PickPlaceCan,0,True,ended,3000,158,55,1038040,689091,23754,2.26553,672.62,1.0,1.0
+"8-12 turns, two cameras",v45/a4/opus-2-cameras,UR5e,PickPlaceCan,1,True,finished,470,30,15,162592,103540,4321,0.37652,129.29,1.0,0.0
+"8-12 turns, two cameras",v45/a4/opus-2-cameras,UR5e,PickPlaceCan,2,True,finished,2122,129,39,635313,411070,15209,1.44125,449.89,2.0,1.0
+"8-12 turns, two cameras",v45/a4/opus-2-cameras,UR5e,NutAssemblySquare,0,True,finished,2753,176,77,1593716,1080578,40132,3.4559,958.54,1.0,0.0
+"8-12 turns, two cameras",v45/a4/opus-2-cameras,UR5e,NutAssemblySquare,1,False,ended,3000,160,79,1672423,1130493,24116,3.28652,787.08,0.0,0.0
+"8-12 turns, two cameras",v45/a4/opus-2-cameras,UR5e,NutAssemblySquare,2,False,finished,1335,62,40,639710,417803,12003,1.36539,375.46,2.0,2.0
+"8-12 turns, JPEG",v45/a4/opus-8-turns-jpeg,Kinova3,Lift,0,True,finished,247,17,12,131849,79687,4581,0.33762,88.91,2.0,1.0
+"8-12 turns, JPEG",v45/a4/opus-8-turns-jpeg,Kinova3,Lift,1,True,finished,99,10,7,48805,20491,2474,0.17715,47.71,1.0,0.0
+"8-12 turns, JPEG",v45/a4/opus-8-turns-jpeg,Kinova3,Lift,2,True,finished,78,6,6,35244,11804,2519,0.15431,45.21,1.0,0.0
+"8-12 turns, JPEG",v45/a4/opus-8-turns-jpeg,Kinova3,Stack,0,True,finished,836,50,22,415816,262655,7661,0.91683,183.13,1.0,0.0
+"8-12 turns, JPEG",v45/a4/opus-8-turns-jpeg,Kinova3,Stack,1,False,finished,1404,66,46,956663,615954,13372,1.97707,333.88,7.0,7.0
+"8-12 turns, JPEG",v45/a4/opus-8-turns-jpeg,Kinova3,Stack,2,True,finished,159,15,9,83351,44233,3111,0.24377,62.32,1.0,0.0
+"8-12 turns, JPEG",v45/a4/opus-8-turns-jpeg,Kinova3,PickPlaceCan,0,True,finished,1787,34,29,560082,355507,10754,1.23572,290.97,3.0,3.0
+"8-12 turns, JPEG",v45/a4/opus-8-turns-jpeg,Kinova3,PickPlaceCan,1,False,ended,3000,97,44,1092232,725702,18602,2.24087,495.67,0.0,0.0
+"8-12 turns, JPEG",v45/a4/opus-8-turns-jpeg,Kinova3,PickPlaceCan,2,True,finished,1684,43,30,617370,406345,9612,1.25329,279.08,2.0,1.0
+"8-12 turns, JPEG",v45/a4/opus-8-turns-jpeg,Kinova3,NutAssemblySquare,0,False,ended,3000,156,53,1374597,897133,23727,2.91071,558.54,0.0,0.0
+"8-12 turns, JPEG",v45/a4/opus-8-turns-jpeg,Kinova3,NutAssemblySquare,1,True,finished,636,36,13,185015,126538,4968,0.38422,117.97,1.0,0.0
+"8-12 turns, JPEG",v45/a4/opus-8-turns-jpeg,Kinova3,NutAssemblySquare,2,False,finished,874,33,21,417982,274583,6074,0.83616,167.08,1.0,0.0
+"8-12 turns, JPEG",v45/a4/opus-8-turns-jpeg,Panda,Lift,0,True,finished,184,16,9,83725,44521,4794,0.27789,84.57,1.0,0.0
+"8-12 turns, JPEG",v45/a4/opus-8-turns-jpeg,Panda,Lift,1,True,finished,64,7,7,48500,19366,2558,0.18272,46.95,1.0,0.0
+"8-12 turns, JPEG",v45/a4/opus-8-turns-jpeg,Panda,Lift,2,True,finished,629,48,22,396034,262113,10736,0.88149,208.74,2.0,1.0
+"8-12 turns, JPEG",v45/a4/opus-8-turns-jpeg,Panda,Stack,0,False,ended,3000,249,67,1845973,1225348,31075,3.80489,683.83,0.0,0.0
+"8-12 turns, JPEG",v45/a4/opus-8-turns-jpeg,Panda,Stack,1,True,finished,136,17,12,153548,100672,4004,0.3344,81.54,1.0,0.0
+"8-12 turns, JPEG",v45/a4/opus-8-turns-jpeg,Panda,Stack,2,True,finished,496,35,16,257049,167059,5901,0.56139,130.49,1.0,0.0
+"8-12 turns, JPEG",v45/a4/opus-8-turns-jpeg,Panda,PickPlaceCan,0,True,finished,424,12,10,104459,60289,3167,0.27085,79.24,1.0,0.0
+"8-12 turns, JPEG",v45/a4/opus-8-turns-jpeg,Panda,PickPlaceCan,1,False,finished,594,24,22,379366,241316,6485,0.81064,159.42,3.0,3.0
+"8-12 turns, JPEG",v45/a4/opus-8-turns-jpeg,Panda,PickPlaceCan,2,False,finished,895,42,21,389174,258270,9098,0.83577,205.95,1.0,0.0
+"8-12 turns, JPEG",v45/a4/opus-8-turns-jpeg,Panda,NutAssemblySquare,0,False,ended,3000,116,62,1685437,1107480,28886,3.53262,661.98,0.0,0.0
+"8-12 turns, JPEG",v45/a4/opus-8-turns-jpeg,Panda,NutAssemblySquare,1,False,ended,3000,128,55,1437579,950545,22670,2.94266,556.62,0.0,0.0
+"8-12 turns, JPEG",v45/a4/opus-8-turns-jpeg,Panda,NutAssemblySquare,2,False,ended,3000,146,59,1583588,1048791,21017,3.15854,553.29,0.0,0.0
+"8-12 turns, JPEG",v45/a4/opus-8-turns-jpeg,Sawyer,Lift,0,True,finished,349,14,12,155263,101014,3410,0.32925,82.3,1.0,0.0
+"8-12 turns, JPEG",v45/a4/opus-8-turns-jpeg,Sawyer,Lift,1,True,finished,1485,59,30,621634,409785,13998,1.34616,313.34,2.0,1.0
+"8-12 turns, JPEG",v45/a4/opus-8-turns-jpeg,Sawyer,Lift,2,True,finished,1295,62,27,553043,356136,12387,1.23628,274.15,1.0,0.0
+"8-12 turns, JPEG",v45/a4/opus-8-turns-jpeg,Sawyer,Stack,0,False,ended,3000,117,53,1357705,884171,26792,2.94968,601.39,0.0,0.0
+"8-12 turns, JPEG",v45/a4/opus-8-turns-jpeg,Sawyer,Stack,1,False,ended,3000,104,44,1093165,727359,27191,2.40953,578.86,0.0,0.0
+"8-12 turns, JPEG",v45/a4/opus-8-turns-jpeg,Sawyer,Stack,2,True,finished,2103,81,38,872882,561011,15089,1.87913,380.54,1.0,0.0
+"8-12 turns, JPEG",v45/a4/opus-8-turns-jpeg,Sawyer,PickPlaceCan,0,False,ended,3000,66,48,1204632,799918,20075,2.46613,523.47,0.0,0.0
+"8-12 turns, JPEG",v45/a4/opus-8-turns-jpeg,Sawyer,PickPlaceCan,1,False,ended,3000,98,48,1203904,799688,14524,2.35279,457.69,0.0,0.0
+"8-12 turns, JPEG",v45/a4/opus-8-turns-jpeg,Sawyer,PickPlaceCan,2,False,ended,3000,130,39,943193,620556,19520,2.03117,485.09,0.0,0.0
+"8-12 turns, JPEG",v45/a4/opus-8-turns-jpeg,Sawyer,NutAssemblySquare,0,True,finished,1678,71,44,1048035,687898,13598,2.101,363.21,1.0,0.0
+"8-12 turns, JPEG",v45/a4/opus-8-turns-jpeg,Sawyer,NutAssemblySquare,1,True,finished,861,57,24,470521,307092,8453,0.98788,199.62,1.0,0.0
+"8-12 turns, JPEG",v45/a4/opus-8-turns-jpeg,Sawyer,NutAssemblySquare,2,False,ended,3000,97,45,1119516,726254,15695,2.31411,448.63,0.0,0.0
+"8-12 turns, JPEG",v45/a4/opus-8-turns-jpeg,UR5e,Lift,0,True,finished,82,5,5,23991,4623,2377,0.13215,41.68,1.0,0.0
+"8-12 turns, JPEG",v45/a4/opus-8-turns-jpeg,UR5e,Lift,1,True,finished,263,21,12,154686,100656,4090,0.34194,84.79,1.0,0.0
+"8-12 turns, JPEG",v45/a4/opus-8-turns-jpeg,UR5e,Lift,2,True,finished,99,7,7,48413,20282,2298,0.17278,44.33,1.0,0.0
+"8-12 turns, JPEG",v45/a4/opus-8-turns-jpeg,UR5e,Stack,0,True,finished,139,12,8,64578,30488,2390,0.20395,51.74,1.0,0.0
+"8-12 turns, JPEG",v45/a4/opus-8-turns-jpeg,UR5e,Stack,1,True,finished,389,36,17,287104,192779,6482,0.59723,137.25,1.0,0.0
+"8-12 turns, JPEG",v45/a4/opus-8-turns-jpeg,UR5e,Stack,2,True,finished,244,22,14,204733,124970,4673,0.48219,99.12,1.0,0.0
+"8-12 turns, JPEG",v45/a4/opus-8-turns-jpeg,UR5e,PickPlaceCan,0,True,finished,364,16,10,105126,60874,2975,0.2675,75.39,1.0,0.0
+"8-12 turns, JPEG",v45/a4/opus-8-turns-jpeg,UR5e,PickPlaceCan,1,True,finished,503,31,19,330745,210081,5764,0.71314,143.42,1.0,0.0
+"8-12 turns, JPEG",v45/a4/opus-8-turns-jpeg,UR5e,PickPlaceCan,2,False,finished,718,23,19,313735,193123,5798,0.70934,152.59,2.0,2.0
+"8-12 turns, JPEG",v45/a4/opus-8-turns-jpeg,UR5e,NutAssemblySquare,0,True,finished,1485,99,42,986141,635682,19713,2.16984,410.12,1.0,0.0
+"8-12 turns, JPEG",v45/a4/opus-8-turns-jpeg,UR5e,NutAssemblySquare,1,True,finished,1996,113,63,1595744,1038925,20789,3.25193,512.87,2.0,1.0
+"8-12 turns, JPEG",v45/a4/opus-8-turns-jpeg,UR5e,NutAssemblySquare,2,False,finished,937,57,33,719608,475205,13615,1.50752,283.38,1.0,1.0
+loop alone,v44/a3/opus-loop,Kinova3,Lift,0,True,finished,93,6,3,17777,4403,674,0.07386,20.44,,0.0
+loop alone,v44/a3/opus-loop,Kinova3,Lift,1,True,finished,89,6,4,28687,10390,915,0.10205,27.22,,0.0
+loop alone,v44/a3/opus-loop,Kinova3,Lift,2,True,finished,2054,118,35,580833,349942,22835,1.59447,509.98,,0.0
+loop alone,v44/a3/opus-loop,Kinova3,Stack,0,True,finished,732,51,23,336537,197538,9303,0.86423,241.92,,0.0
+loop alone,v44/a3/opus-loop,Kinova3,Stack,1,True,finished,615,40,16,215343,119062,5978,0.58552,164.05,,0.0
+loop alone,v44/a3/opus-loop,Kinova3,Stack,2,True,finished,216,17,10,118252,64635,2919,0.3149,82.09,,0.0
+loop alone,v44/a3/opus-loop,Kinova3,PickPlaceCan,0,True,finished,611,15,13,164356,89362,2788,0.41653,116.91,,0.0
+loop alone,v44/a3/opus-loop,Kinova3,PickPlaceCan,1,True,finished,469,17,11,138128,79168,2118,0.32583,94.83,,0.0
+loop alone,v44/a3/opus-loop,Kinova3,PickPlaceCan,2,False,finished,729,15,13,164631,89516,3442,0.43022,129.49,,0.0
+loop alone,v44/a3/opus-loop,Kinova3,NutAssemblySquare,0,True,finished,609,30,16,214573,117837,6669,0.60139,178.03,,0.0
+loop alone,v44/a3/opus-loop,Kinova3,NutAssemblySquare,1,False,finished,1384,56,26,386512,225189,8223,0.95231,278.67,,0.0
+loop alone,v44/a3/opus-loop,Kinova3,NutAssemblySquare,2,False,ended,3000,138,54,976966,593892,28525,2.47203,708.69,,0.0
+loop alone,v44/a3/opus-loop,Panda,Lift,0,True,finished,148,14,6,58214,29912,1667,0.16612,47.51,,0.0
+loop alone,v44/a3/opus-loop,Panda,Lift,1,True,finished,66,7,5,42014,18775,1388,0.13545,35.18,,0.0
+loop alone,v44/a3/opus-loop,Panda,Lift,2,True,finished,87,7,5,41987,19702,1535,0.13381,38.58,,0.0
+loop alone,v44/a3/opus-loop,Panda,Stack,0,True,finished,627,53,15,204427,118697,7508,0.56576,179.21,,0.0
+loop alone,v44/a3/opus-loop,Panda,Stack,1,True,finished,189,19,9,101785,54058,2783,0.28305,77.01,,0.0
+loop alone,v44/a3/opus-loop,Panda,Stack,2,True,finished,426,46,18,249399,143142,7094,0.65769,178.82,,0.0
+loop alone,v44/a3/opus-loop,Panda,PickPlaceCan,0,True,finished,864,49,18,256246,146118,9322,0.72133,228.67,,0.0
+loop alone,v44/a3/opus-loop,Panda,PickPlaceCan,1,True,finished,398,17,8,88235,44313,2185,0.25247,75.36,,0.0
+loop alone,v44/a3/opus-loop,Panda,PickPlaceCan,2,False,ended,3000,108,44,771306,458253,23002,2.00849,604.75,,0.0
+loop alone,v44/a3/opus-loop,Panda,NutAssemblySquare,0,False,finished,2883,81,56,1015945,608498,21058,2.44055,636.77,,0.0
+loop alone,v44/a3/opus-loop,Panda,NutAssemblySquare,1,False,ended,3000,95,54,976012,593460,22294,2.34428,640.28,,0.0
+loop alone,v44/a3/opus-loop,Panda,NutAssemblySquare,2,False,ended,3000,163,69,1330154,811366,28983,3.16248,791.74,,0.0
+loop alone,v44/a3/opus-loop,Sawyer,Lift,0,True,finished,728,27,12,152434,81301,3953,0.42144,133.67,,0.0
+loop alone,v44/a3/opus-loop,Sawyer,Lift,1,True,finished,198,7,5,42123,18808,1246,0.13297,40.69,,0.0
+loop alone,v44/a3/opus-loop,Sawyer,Lift,2,False,ended,3000,165,65,1257604,770889,29559,3.01832,774.96,,0.0
+loop alone,v44/a3/opus-loop,Sawyer,Stack,0,False,ended,3000,113,48,826486,490222,23161,2.12449,626.49,,0.0
+loop alone,v44/a3/opus-loop,Sawyer,Stack,1,False,ended,3000,111,40,670324,394917,21631,1.79017,575.65,,0.0
+loop alone,v44/a3/opus-loop,Sawyer,Stack,2,False,ended,3000,113,47,817233,496220,28583,2.16049,699.27,,0.0
+loop alone,v44/a3/opus-loop,Sawyer,PickPlaceCan,0,False,finished,1450,36,19,273725,160181,7800,0.7088,242.19,,0.0
+loop alone,v44/a3/opus-loop,Sawyer,PickPlaceCan,1,False,ended,3000,89,42,711800,425620,19666,1.80576,565.61,,0.0
+loop alone,v44/a3/opus-loop,Sawyer,PickPlaceCan,2,False,ended,3000,139,40,674843,397149,16679,1.70308,522.98,,0.0
+loop alone,v44/a3/opus-loop,Sawyer,NutAssemblySquare,0,False,finished,651,30,18,246226,139773,5695,0.62992,174.19,,0.0
+loop alone,v44/a3/opus-loop,Sawyer,NutAssemblySquare,1,False,ended,3000,133,43,732834,444038,16611,1.75932,525.52,,0.0
+loop alone,v44/a3/opus-loop,Sawyer,NutAssemblySquare,2,False,ended,3000,134,58,1076103,656830,27444,2.63323,719.72,,0.0
+loop alone,v44/a3/opus-loop,UR5e,Lift,0,True,finished,91,7,4,28719,10395,819,0.10027,26.03,,0.0
+loop alone,v44/a3/opus-loop,UR5e,Lift,1,True,finished,89,7,5,41951,18749,1105,0.1296,34.04,,0.0
+loop alone,v44/a3/opus-loop,UR5e,Lift,2,True,finished,176,12,6,58047,30722,1327,0.1546,43.77,,0.0
+loop alone,v44/a3/opus-loop,UR5e,Stack,0,True,finished,530,43,20,280097,156147,7316,0.74829,193.54,,0.0
+loop alone,v44/a3/opus-loop,UR5e,Stack,1,True,finished,1070,69,24,355499,202709,10641,0.95847,274.33,,0.0
+loop alone,v44/a3/opus-loop,UR5e,Stack,2,True,finished,148,13,7,76168,43055,2124,0.1995,58.64,,0.0
+loop alone,v44/a3/opus-loop,UR5e,PickPlaceCan,0,True,finished,446,23,9,102773,53739,2580,0.28542,85.7,,0.0
+loop alone,v44/a3/opus-loop,UR5e,PickPlaceCan,1,True,finished,358,18,10,118770,65011,2749,0.31224,89.5,,0.0
+loop alone,v44/a3/opus-loop,UR5e,PickPlaceCan,2,True,finished,655,31,17,227540,126529,4600,0.58066,159.71,,0.0
+loop alone,v44/a3/opus-loop,UR5e,NutAssemblySquare,0,True,finished,792,41,22,322299,185074,5843,0.78446,197.64,,0.0
+loop alone,v44/a3/opus-loop,UR5e,NutAssemblySquare,1,True,finished,457,29,16,212926,117668,5144,0.56347,149.77,,0.0
+loop alone,v44/a3/opus-loop,UR5e,NutAssemblySquare,2,True,finished,1399,79,29,439899,253853,13287,1.17569,346.17,,0.0
+"images of 8-12 turns, run 1",v44/a3/opus-8-turns,Kinova3,Lift,0,True,finished,98,8,7,48541,19409,2697,0.18554,57.81,1.0,0.0
+"images of 8-12 turns, run 1",v44/a3/opus-8-turns,Kinova3,Lift,1,True,finished,575,39,15,230662,146269,7384,0.56133,185.19,1.0,0.0
+"images of 8-12 turns, run 1",v44/a3/opus-8-turns,Kinova3,Lift,2,True,finished,1076,77,27,552174,355856,13634,1.25832,349.37,1.0,0.0
+"images of 8-12 turns, run 1",v44/a3/opus-8-turns,Kinova3,Stack,0,True,finished,283,26,12,154582,101409,4366,0.34321,116.59,1.0,0.0
+"images of 8-12 turns, run 1",v44/a3/opus-8-turns,Kinova3,Stack,1,True,finished,138,13,11,128071,80030,3429,0.29702,86.97,1.0,0.0
+"images of 8-12 turns, run 1",v44/a3/opus-8-turns,Kinova3,Stack,2,True,finished,308,29,16,232394,144642,4577,0.51877,134.85,2.0,1.0
+"images of 8-12 turns, run 1",v44/a3/opus-8-turns,Kinova3,PickPlaceCan,0,True,finished,1810,32,34,712463,461452,13751,1.53644,440.82,3.0,3.0
+"images of 8-12 turns, run 1",v44/a3/opus-8-turns,Kinova3,PickPlaceCan,1,True,finished,816,19,17,285936,190803,5002,0.57115,185.85,1.0,0.0
+"images of 8-12 turns, run 1",v44/a3/opus-8-turns,Kinova3,PickPlaceCan,2,True,finished,596,18,16,256553,166402,3510,0.51386,149.16,1.0,0.0
+"images of 8-12 turns, run 1",v44/a3/opus-8-turns,Kinova3,NutAssemblySquare,0,False,finished,1392,52,34,730162,481502,12689,1.50822,394.59,2.0,2.0
+"images of 8-12 turns, run 1",v44/a3/opus-8-turns,Kinova3,NutAssemblySquare,1,True,finished,570,37,20,362162,236305,7389,0.77427,211.39,1.0,0.0
+"images of 8-12 turns, run 1",v44/a3/opus-8-turns,Kinova3,NutAssemblySquare,2,False,ended,3000,148,56,1465753,976478,29014,3.084,805.09,0.0,0.0
+"images of 8-12 turns, run 1",v44/a3/opus-8-turns,Panda,Lift,0,True,finished,92,9,6,34891,10731,3309,0.17366,59.76,1.0,0.0
+"images of 8-12 turns, run 1",v44/a3/opus-8-turns,Panda,Lift,1,True,finished,1920,130,42,1005766,649696,18492,2.17628,553.31,1.0,0.0
+"images of 8-12 turns, run 1",v44/a3/opus-8-turns,Panda,Lift,2,True,finished,87,8,8,64586,31458,3261,0.21677,67.35,1.0,0.0
+"images of 8-12 turns, run 1",v44/a3/opus-8-turns,Panda,Stack,0,True,finished,271,29,13,183094,125063,5137,0.38526,130.44,1.0,0.0
+"images of 8-12 turns, run 1",v44/a3/opus-8-turns,Panda,Stack,1,True,finished,205,23,12,154471,101436,4027,0.33579,107.7,1.0,0.0
+"images of 8-12 turns, run 1",v44/a3/opus-8-turns,Panda,Stack,2,True,finished,177,18,12,153914,100051,4320,0.34553,110.02,1.0,0.0
+"images of 8-12 turns, run 1",v44/a3/opus-8-turns,Panda,PickPlaceCan,0,True,finished,472,20,13,183064,123984,3168,0.35079,119.37,1.0,0.0
+"images of 8-12 turns, run 1",v44/a3/opus-8-turns,Panda,PickPlaceCan,1,True,finished,2697,67,40,872222,571967,14754,1.80925,529.14,4.0,4.0
+"images of 8-12 turns, run 1",v44/a3/opus-8-turns,Panda,PickPlaceCan,2,True,finished,1986,79,31,652023,413779,10603,1.40824,393.04,2.0,1.0
+"images of 8-12 turns, run 1",v44/a3/opus-8-turns,Panda,NutAssemblySquare,0,True,finished,917,61,29,612504,406117,13376,1.30862,353.68,1.0,0.0
+"images of 8-12 turns, run 1",v44/a3/opus-8-turns,Panda,NutAssemblySquare,1,True,finished,1723,91,42,973056,643612,18519,2.04182,537.19,2.0,1.0
+"images of 8-12 turns, run 1",v44/a3/opus-8-turns,Panda,NutAssemblySquare,2,False,finished,386,20,16,261267,169423,5834,0.56813,165.85,1.0,0.0
+"images of 8-12 turns, run 1",v44/a3/opus-8-turns,Sawyer,Lift,0,False,ended,3000,121,49,1253377,816275,23983,2.70728,719.8,0.0,0.0
+"images of 8-12 turns, run 1",v44/a3/opus-8-turns,Sawyer,Lift,1,True,finished,1320,47,24,472797,308517,10893,1.04117,311.54,1.0,0.0
+"images of 8-12 turns, run 1",v44/a3/opus-8-turns,Sawyer,Lift,2,True,finished,2049,84,38,869844,560063,19164,1.95008,547.92,1.0,0.0
+"images of 8-12 turns, run 1",v44/a3/opus-8-turns,Sawyer,Stack,0,False,ended,3000,116,49,1228331,798839,19215,2.57048,684.41,0.0,0.0
+"images of 8-12 turns, run 1",v44/a3/opus-8-turns,Sawyer,Stack,1,False,ended,3000,97,48,1221884,813199,27909,2.64537,747.99,0.0,0.0
+"images of 8-12 turns, run 1",v44/a3/opus-8-turns,Sawyer,Stack,2,False,ended,3000,110,53,1370437,893492,26225,2.95705,772.56,0.0,0.0
+"images of 8-12 turns, run 1",v44/a3/opus-8-turns,Sawyer,PickPlaceCan,0,False,ended,3000,54,55,1423943,940768,22614,2.92007,763.88,0.0,0.0
+"images of 8-12 turns, run 1",v44/a3/opus-8-turns,Sawyer,PickPlaceCan,1,False,ended,3000,119,49,1256370,817865,23106,2.69711,727.11,0.0,0.0
+"images of 8-12 turns, run 1",v44/a3/opus-8-turns,Sawyer,PickPlaceCan,2,False,ended,3000,92,42,1021093,666357,16597,2.13465,602.49,0.0,0.0
+"images of 8-12 turns, run 1",v44/a3/opus-8-turns,Sawyer,NutAssemblySquare,0,False,ended,3000,153,50,1380548,906223,31071,3.04129,817.8,0.0,0.0
+"images of 8-12 turns, run 1",v44/a3/opus-8-turns,Sawyer,NutAssemblySquare,1,False,ended,3000,132,46,1146784,749955,18295,2.38629,628.86,0.0,0.0
+"images of 8-12 turns, run 1",v44/a3/opus-8-turns,Sawyer,NutAssemblySquare,2,False,ended,3000,158,62,1771057,1162912,34272,3.79479,947.22,0.0,0.0
+"images of 8-12 turns, run 1",v44/a3/opus-8-turns,UR5e,Lift,0,True,finished,88,7,7,48743,19499,2124,0.17456,50.29,1.0,0.0
+"images of 8-12 turns, run 1",v44/a3/opus-8-turns,UR5e,Lift,1,True,finished,87,7,7,48343,19284,2413,0.17946,51.77,1.0,0.0
+"images of 8-12 turns, run 1",v44/a3/opus-8-turns,UR5e,Lift,2,True,finished,122,12,15,189108,125222,4933,0.4047,122.52,3.0,2.0
+"images of 8-12 turns, run 1",v44/a3/opus-8-turns,UR5e,Stack,0,True,finished,172,19,12,153458,99676,3744,0.3336,102.5,1.0,0.0
+"images of 8-12 turns, run 1",v44/a3/opus-8-turns,UR5e,Stack,1,True,finished,1778,128,49,1215070,806934,24526,2.57172,651.14,1.0,0.0
+"images of 8-12 turns, run 1",v44/a3/opus-8-turns,UR5e,Stack,2,True,finished,357,30,14,205186,125114,4341,0.4771,133.97,1.0,0.0
+"images of 8-12 turns, run 1",v44/a3/opus-8-turns,UR5e,PickPlaceCan,0,True,finished,511,23,15,230412,145204,3841,0.49417,137.57,1.0,0.0
+"images of 8-12 turns, run 1",v44/a3/opus-8-turns,UR5e,PickPlaceCan,1,True,finished,799,44,24,444842,282400,7397,0.95622,248.11,2.0,1.0
+"images of 8-12 turns, run 1",v44/a3/opus-8-turns,UR5e,PickPlaceCan,2,True,finished,849,42,20,365534,234908,5040,0.74867,211.1,1.0,0.0
+"images of 8-12 turns, run 1",v44/a3/opus-8-turns,UR5e,NutAssemblySquare,0,False,ended,3000,166,63,1732821,1148493,29119,3.57545,856.64,0.0,0.0
+"images of 8-12 turns, run 1",v44/a3/opus-8-turns,UR5e,NutAssemblySquare,1,True,finished,265,22,17,284741,191152,4969,0.56298,156.36,1.0,0.0
+"images of 8-12 turns, run 1",v44/a3/opus-8-turns,UR5e,NutAssemblySquare,2,False,budget,2449,131,74,2009431,1318017,31248,4.16329,935.21,1.0,1.0
+"released (images of 4-8 turns), run 1",v44/a2/opus-spec,Kinova3,Lift,0,True,finished,77,5,4,15424,940,1313,0.08815,27.81,1.0,0.0
+"released (images of 4-8 turns), run 1",v44/a2/opus-spec,Kinova3,Lift,1,True,finished,182,14,8,64650,30543,4069,0.23764,81.94,1.0,0.0
+"released (images of 4-8 turns), run 1",v44/a2/opus-spec,Kinova3,Lift,2,True,finished,624,52,27,337654,187920,14166,1.00133,293.1,4.0,3.0
+"released (images of 4-8 turns), run 1",v44/a2/opus-spec,Kinova3,Stack,0,True,finished,241,23,11,109858,54760,5092,0.3605,109.46,1.0,0.0
+"released (images of 4-8 turns), run 1",v44/a2/opus-spec,Kinova3,Stack,1,True,finished,327,31,16,188962,104038,4846,0.50238,133.16,1.0,0.0
+"released (images of 4-8 turns), run 1",v44/a2/opus-spec,Kinova3,Stack,2,True,finished,899,58,24,328439,186822,11778,0.92138,283.3,1.0,0.0
+"released (images of 4-8 turns), run 1",v44/a2/opus-spec,Kinova3,PickPlaceCan,0,False,ended,3000,76,41,671945,403054,15630,1.63534,509.18,1.0,1.0
+"released (images of 4-8 turns), run 1",v44/a2/opus-spec,Kinova3,PickPlaceCan,1,False,ended,3000,116,53,946372,565976,18890,2.2619,597.42,0.0,0.0
+"released (images of 4-8 turns), run 1",v44/a2/opus-spec,Kinova3,PickPlaceCan,2,False,ended,3000,100,51,887307,530704,18230,2.12689,581.04,1.0,1.0
+"released (images of 4-8 turns), run 1",v44/a2/opus-spec,Kinova3,NutAssemblySquare,0,False,finished,1853,93,52,886169,532398,19550,2.13776,561.77,1.0,1.0
+"released (images of 4-8 turns), run 1",v44/a2/opus-spec,Kinova3,NutAssemblySquare,1,True,finished,530,32,17,210943,120447,5448,0.54293,159.09,1.0,0.0
+"released (images of 4-8 turns), run 1",v44/a2/opus-spec,Kinova3,NutAssemblySquare,2,False,ended,3000,121,51,899788,544044,22951,2.22079,629.64,0.0,0.0
+"released (images of 4-8 turns), run 1",v44/a2/opus-spec,Panda,Lift,0,True,finished,616,58,20,258546,144781,10313,0.7542,230.75,1.0,0.0
+"released (images of 4-8 turns), run 1",v44/a2/opus-spec,Panda,Lift,1,True,finished,594,50,19,240912,131919,10071,0.7254,214.2,1.0,0.0
+"released (images of 4-8 turns), run 1",v44/a2/opus-spec,Panda,Lift,2,True,finished,288,28,15,172518,92213,9096,0.56437,175.2,1.0,0.0
+"released (images of 4-8 turns), run 1",v44/a2/opus-spec,Panda,Stack,0,True,finished,206,24,14,148076,80427,4479,0.40842,112.51,2.0,1.0
+"released (images of 4-8 turns), run 1",v44/a2/opus-spec,Panda,Stack,1,True,finished,1896,174,67,1274225,780330,26320,2.98695,674.42,1.0,0.0
+"released (images of 4-8 turns), run 1",v44/a2/opus-spec,Panda,Stack,2,True,finished,546,42,21,278885,160194,10851,0.79023,237.48,1.0,0.0
+"released (images of 4-8 turns), run 1",v44/a2/opus-spec,Panda,PickPlaceCan,0,False,ended,3000,154,50,896123,539385,29260,2.35334,706.66,0.0,0.0
+"released (images of 4-8 turns), run 1",v44/a2/opus-spec,Panda,PickPlaceCan,1,True,finished,368,17,11,109785,54665,3820,0.33504,100.64,1.0,0.0
+"released (images of 4-8 turns), run 1",v44/a2/opus-spec,Panda,PickPlaceCan,2,True,ended,3000,105,46,777038,458221,20545,1.98215,591.0,1.0,1.0
+"released (images of 4-8 turns), run 1",v44/a2/opus-spec,Panda,NutAssemblySquare,0,True,finished,688,37,26,358479,201088,9073,0.94397,254.13,1.0,0.0
+"released (images of 4-8 turns), run 1",v44/a2/opus-spec,Panda,NutAssemblySquare,1,False,ended,3000,165,62,1159880,706733,24224,2.73854,699.49,0.0,0.0
+"released (images of 4-8 turns), run 1",v44/a2/opus-spec,Panda,NutAssemblySquare,2,True,finished,2718,133,57,1018683,622436,21579,2.39632,633.36,1.0,0.0
+"released (images of 4-8 turns), run 1",v44/a2/opus-spec,Sawyer,Lift,0,False,ended,3000,132,46,804545,481741,21506,2.02702,597.78,0.0,0.0
+"released (images of 4-8 turns), run 1",v44/a2/opus-spec,Sawyer,Lift,1,True,finished,709,35,15,162599,82623,8078,0.53993,181.04,2.0,1.0
+"released (images of 4-8 turns), run 1",v44/a2/opus-spec,Sawyer,Lift,2,False,ended,3000,131,47,827670,500619,22004,2.05933,608.52,0.0,0.0
+"released (images of 4-8 turns), run 1",v44/a2/opus-spec,Sawyer,Stack,0,False,ended,3000,73,40,665645,400426,16607,1.63908,514.39,0.0,0.0
+"released (images of 4-8 turns), run 1",v44/a2/opus-spec,Sawyer,Stack,1,False,ended,3000,108,40,672065,406329,25229,1.81564,618.43,0.0,0.0
+"released (images of 4-8 turns), run 1",v44/a2/opus-spec,Sawyer,Stack,2,False,ended,3000,132,45,787029,468024,22117,2.01985,595.52,0.0,0.0
+"released (images of 4-8 turns), run 1",v44/a2/opus-spec,Sawyer,PickPlaceCan,0,False,ended,3000,78,42,693769,406357,14540,1.70452,499.61,1.0,1.0
+"released (images of 4-8 turns), run 1",v44/a2/opus-spec,Sawyer,PickPlaceCan,1,False,ended,3000,111,45,761296,449945,21600,1.96751,600.81,0.0,0.0
+"released (images of 4-8 turns), run 1",v44/a2/opus-spec,Sawyer,PickPlaceCan,2,False,ended,3000,89,47,803276,482071,23444,2.05503,631.41,0.0,0.0
+"released (images of 4-8 turns), run 1",v44/a2/opus-spec,Sawyer,NutAssemblySquare,0,False,ended,3000,158,54,977329,590361,32435,2.56851,761.65,0.0,0.0
+"released (images of 4-8 turns), run 1",v44/a2/opus-spec,Sawyer,NutAssemblySquare,1,False,ended,3000,195,77,1519504,934189,23580,3.39563,765.88,0.0,0.0
+"released (images of 4-8 turns), run 1",v44/a2/opus-spec,Sawyer,NutAssemblySquare,2,False,ended,3000,108,66,1289472,781578,24909,3.02015,734.39,0.0,0.0
+"released (images of 4-8 turns), run 1",v44/a2/opus-spec,UR5e,Lift,0,True,finished,1630,112,34,517207,296769,19381,1.46508,441.2,1.0,0.0
+"released (images of 4-8 turns), run 1",v44/a2/opus-spec,UR5e,Lift,1,True,finished,98,9,8,64790,30604,2361,0.20376,57.82,1.0,0.0
+"released (images of 4-8 turns), run 1",v44/a2/opus-spec,UR5e,Lift,2,True,finished,91,7,8,64521,31410,3233,0.21606,68.34,1.0,0.0
+"released (images of 4-8 turns), run 1",v44/a2/opus-spec,UR5e,Stack,0,True,finished,612,41,18,224926,120812,7723,0.65427,192.97,1.0,0.0
+"released (images of 4-8 turns), run 1",v44/a2/opus-spec,UR5e,Stack,1,True,finished,727,58,26,359797,201713,9264,0.95148,254.34,1.0,0.0
+"released (images of 4-8 turns), run 1",v44/a2/opus-spec,UR5e,Stack,2,True,finished,559,46,19,227779,120727,7004,0.65171,183.47,2.0,1.0
+"released (images of 4-8 turns), run 1",v44/a2/opus-spec,UR5e,PickPlaceCan,0,False,ended,3000,112,47,792802,470673,24458,2.0773,633.64,1.0,1.0
+"released (images of 4-8 turns), run 1",v44/a2/opus-spec,UR5e,PickPlaceCan,1,True,ended,3000,132,47,815251,489558,21295,2.03535,609.41,0.0,0.0
+"released (images of 4-8 turns), run 1",v44/a2/opus-spec,UR5e,PickPlaceCan,2,True,finished,776,38,19,240663,131772,7694,0.67718,205.27,1.0,0.0
+"released (images of 4-8 turns), run 1",v44/a2/opus-spec,UR5e,NutAssemblySquare,0,True,finished,914,48,29,414478,241563,9171,1.0243,268.54,1.0,0.0
+"released (images of 4-8 turns), run 1",v44/a2/opus-spec,UR5e,NutAssemblySquare,1,True,finished,231,16,14,157409,82378,4976,0.45598,124.2,1.0,0.0
+"released (images of 4-8 turns), run 1",v44/a2/opus-spec,UR5e,NutAssemblySquare,2,False,ended,3000,181,47,815546,491044,24703,2.09894,634.61,0.0,0.0
+Claude Code,v44/a2/claude-code,Kinova3,Lift,0,True,finished,72,5,8,160444,148122,1383,0.11888,28.5,,
+Claude Code,v44/a2/claude-code,Kinova3,Lift,1,True,finished,66,5,8,163824,150335,1495,0.1274,27.1,,
+Claude Code,v44/a2/claude-code,Kinova3,Lift,2,True,finished,667,51,29,935337,898493,8845,0.54076,180.75,,
+Claude Code,v44/a2/claude-code,Kinova3,Stack,0,True,finished,833,58,36,1391829,1343739,11513,0.73939,248.99,,
+Claude Code,v44/a2/claude-code,Kinova3,Stack,1,True,finished,211,18,17,435594,412123,4252,0.28479,84.45,,
+Claude Code,v44/a2/claude-code,Kinova3,Stack,2,True,finished,247,15,13,308661,288812,3191,0.2208,63.58,,
+Claude Code,v44/a2/claude-code,Kinova3,PickPlaceCan,0,True,finished,1483,38,30,990730,954050,7987,0.53389,221.32,,
+Claude Code,v44/a2/claude-code,Kinova3,PickPlaceCan,1,True,finished,2829,96,56,2505200,2443749,16119,1.11827,452.61,,
+Claude Code,v44/a2/claude-code,Kinova3,PickPlaceCan,2,True,finished,2086,64,49,1957471,1901663,12968,0.91863,358.04,,
+Claude Code,v44/a2/claude-code,Kinova3,NutAssemblySquare,0,True,finished,478,18,16,409469,386017,3894,0.27231,89.84,,
+Claude Code,v44/a2/claude-code,Kinova3,NutAssemblySquare,1,True,finished,1948,99,52,2632409,2556438,22162,1.33428,482.16,,
+Claude Code,v44/a2/claude-code,Kinova3,NutAssemblySquare,2,True,finished,887,33,26,836356,800237,7243,0.48545,175.96,,
+Claude Code,v44/a2/claude-code,Panda,Lift,0,True,finished,62,7,8,165694,141156,2312,0.19715,37.09,,
+Claude Code,v44/a2/claude-code,Panda,Lift,1,True,finished,76,7,10,213066,198465,1885,0.15038,36.02,,
+Claude Code,v44/a2/claude-code,Panda,Lift,2,True,finished,271,25,15,382281,359065,4637,0.2806,81.32,,
+Claude Code,v44/a2/claude-code,Panda,Stack,0,True,finished,156,16,16,392982,361206,3907,0.30923,72.83,,
+Claude Code,v44/a2/claude-code,Panda,Stack,1,True,finished,501,46,30,1073035,1031842,9462,0.60151,190.9,,
+Claude Code,v44/a2/claude-code,Panda,Stack,2,True,finished,138,17,12,285832,265773,3476,0.22295,57.64,,
+Claude Code,v44/a2/claude-code,Panda,PickPlaceCan,0,True,finished,581,22,17,438277,414849,3632,0.27272,101.24,,
+Claude Code,v44/a2/claude-code,Panda,PickPlaceCan,1,True,finished,593,20,17,436366,413067,4552,0.29011,102.36,,
+Claude Code,v44/a2/claude-code,Panda,PickPlaceCan,2,True,finished,360,17,23,556752,535827,3337,0.27848,90.1,,
+Claude Code,v44/a2/claude-code,Panda,NutAssemblySquare,0,True,finished,327,19,18,492613,455659,5475,0.38537,105.84,,
+Claude Code,v44/a2/claude-code,Panda,NutAssemblySquare,1,True,finished,1654,133,71,3891565,3810255,23677,1.642,538.46,,
+Claude Code,v44/a2/claude-code,Panda,NutAssemblySquare,2,True,finished,462,23,24,732571,700337,7188,0.44495,150.86,,
+Claude Code,v44/a2/claude-code,Sawyer,Lift,0,False,ended,3000,120,61,3101150,3033209,18311,1.31244,531.93,,
+Claude Code,v44/a2/claude-code,Sawyer,Lift,1,True,finished,2294,83,80,3621575,3554600,17618,1.398,503.9,,
+Claude Code,v44/a2/claude-code,Sawyer,Lift,2,True,finished,1778,75,49,2453015,2381330,17881,1.19221,397.8,,
+Claude Code,v44/a2/claude-code,Sawyer,Stack,0,False,ended,3000,77,63,3435116,3350499,22459,1.54224,534.71,,
+Claude Code,v44/a2/claude-code,Sawyer,Stack,1,True,finished,2265,82,55,3038375,2958567,20797,1.40658,483.44,,
+Claude Code,v44/a2/claude-code,Sawyer,Stack,2,False,ended,3000,97,58,3088372,3007053,21865,1.44519,514.62,,
+Claude Code,v44/a2/claude-code,Sawyer,PickPlaceCan,0,False,ended,3000,69,48,1748028,1698399,13154,0.85081,413.15,,
+Claude Code,v44/a2/claude-code,Sawyer,PickPlaceCan,1,False,ended,3000,78,53,2277962,2219152,14570,1.02917,442.2,,
+Claude Code,v44/a2/claude-code,Sawyer,PickPlaceCan,2,False,finished,2358,66,52,2356520,2295947,14380,1.04955,418.67,,
+Claude Code,v44/a2/claude-code,Sawyer,NutAssemblySquare,0,True,finished,1501,57,48,2150878,2090656,15417,1.02749,395.52,,
+Claude Code,v44/a2/claude-code,Sawyer,NutAssemblySquare,1,True,finished,254,18,13,319237,298002,3649,0.23873,70.67,,
+Claude Code,v44/a2/claude-code,Sawyer,NutAssemblySquare,2,False,ended,3000,86,60,3606567,3505418,21333,1.63337,545.69,,
+Claude Code,v44/a2/claude-code,UR5e,Lift,0,True,finished,609,44,32,1055101,1007918,8070,0.59883,184.98,,
+Claude Code,v44/a2/claude-code,UR5e,Lift,1,True,finished,73,5,8,160831,148313,1414,0.12052,26.44,,
+Claude Code,v44/a2/claude-code,UR5e,Lift,2,True,finished,74,5,8,160460,148161,1425,0.11961,27.22,,
+Claude Code,v44/a2/claude-code,UR5e,Stack,0,True,finished,157,13,14,352739,319291,3885,0.30877,67.21,,
+Claude Code,v44/a2/claude-code,UR5e,Stack,1,True,finished,559,31,25,745756,712945,6608,0.43875,142.98,,
+Claude Code,v44/a2/claude-code,UR5e,Stack,2,True,finished,539,37,29,973990,933852,9451,0.57642,176.51,,
+Claude Code,v44/a2/claude-code,UR5e,PickPlaceCan,0,False,ended,3000,115,65,3134808,3067078,23228,1.4165,602.17,,
+Claude Code,v44/a2/claude-code,UR5e,PickPlaceCan,1,True,finished,329,16,13,294468,276774,2722,0.19824,64.17,,
+Claude Code,v44/a2/claude-code,UR5e,PickPlaceCan,2,True,finished,623,26,21,586790,557972,5316,0.36196,124.79,,
+Claude Code,v44/a2/claude-code,UR5e,NutAssemblySquare,0,False,ended,3000,133,72,4244586,4143980,23102,1.79372,610.9,,
+Claude Code,v44/a2/claude-code,UR5e,NutAssemblySquare,1,True,finished,385,22,18,504980,477012,5100,0.33721,100.9,,
+Claude Code,v44/a2/claude-code,UR5e,NutAssemblySquare,2,False,finished,340,19,21,602117,572787,5580,0.37277,112.14,,

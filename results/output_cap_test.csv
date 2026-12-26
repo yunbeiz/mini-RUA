@@ -1,0 +1,7 @@
+task,system,episodes,solved,$ per episode,mean s,median s,"at the 1,500 s limit",robot time used up,turns,output tokens per episode,largest reply (output tokens),loop calls,calls cut at the cap,model s per turn
+LIBERO-Goal task 0: open the middle drawer of the cabinet,"mini-RUA, cap 4,096 (the 400-episode run)",10,0,3.45,1526,1525,10,0,42.5,131997.0,4096.0,425.0,178.0,34.2
+LIBERO-Goal task 0: open the middle drawer of the cabinet,"mini-RUA, cap 16,384 (rerun)",10,6,2.71,1169,1239,2,2,38.8,93654.0,9499.0,388.0,0.0,26.8
+LIBERO-Goal task 0: open the middle drawer of the cabinet,Claude Code,10,9,1.16,345,314,0,0,29.1,,,0.0,0.0,
+LIBERO-10 task 3,"mini-RUA, cap 4,096 (the 400-episode run)",10,7,1.93,701,746,0,3,44.5,48073.0,4096.0,445.0,6.0,12.8
+LIBERO-10 task 3,"mini-RUA, cap 16,384 (rerun)",10,4,1.9,704,701,0,6,44.8,46644.0,4270.0,448.0,0.0,12.5
+LIBERO-10 task 3,Claude Code,10,5,1.41,442,449,0,0,36.1,,,0.0,0.0,

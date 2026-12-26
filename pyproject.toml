@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "minirua"
+version = "0.1.0"
+description = "A minimal robot-use agent: one model, one conversation, one loop."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+dependencies = ["requests", "pillow"]
+
+[project.optional-dependencies]
+litellm = ["litellm"]
+libero = ["numpy", "scipy"]
+test = ["pytest", "numpy", "scipy"]  # numpy and scipy for the tests of the benchmark adapters, which are skipped without them
+
+[project.scripts]
+minirua = "minirua.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["minirua*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

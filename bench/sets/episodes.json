@@ -1,0 +1,17 @@
+{
+ "t40-libero10": {"suite": "libero_10", "tasks": "0-9", "inits": "0", "needs": "plain LIBERO"},
+ "t40-pro": {"suite": "libero_10_swap", "tasks": "0-9", "inits": "0", "needs": "LIBERO-PRO: source bench_pro.sh"},
+ "t40-plus": {"suite": "libero_10", "tasks": "1978,1980,401,600,1325,1218,847,2340,118,1507", "inits": "0",
+              "needs": "LIBERO-Plus: source bench_plus.sh"},
+ "t40-max": {"suite": "libero_10", "tasks": "235,955,1434,594,1788,88,671,876,302,1133", "inits": "0",
+             "needs": "LIBERO-Plus and LIBERO-MAX: source bench_max.sh, with LIBERO_MAX_CASES=bench/sets/max10.json"},
+ "t-ext": {"suite": "libero_10", "tasks": "0-9", "inits": "1-4", "needs": "plain LIBERO"},
+ "d-dev-goal": {"suite": "libero_goal", "tasks": "0-9", "inits": "0", "needs": "plain LIBERO"},
+ "d-dev-spatial": {"suite": "libero_spatial", "tasks": "0-9", "inits": "0", "needs": "plain LIBERO"},
+ "d-hard-libero10": {"suite": "libero_10", "tasks": "3,8,9", "inits": "0", "needs": "plain LIBERO"},
+ "d-hard-pro": {"suite": "libero_10_swap", "tasks": "3,8,9", "inits": "0", "needs": "LIBERO-PRO: source bench_pro.sh"},
+ "d-hard-plus": {"suite": "libero_10", "tasks": "1978,1980,1218,2340,118", "inits": "0",
+                 "needs": "LIBERO-Plus: source bench_plus.sh"},
+ "d-hard-max": {"suite": "libero_10", "tasks": "88,671,1434", "inits": "0",
+                "needs": "LIBERO-Plus and LIBERO-MAX: source bench_max.sh, with LIBERO_MAX_CASES=bench/sets/max10.json"}
+}

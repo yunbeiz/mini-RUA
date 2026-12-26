@@ -1,0 +1,1 @@
+Before the JSON, always write one line: what the newest images show about the thing you are working on (where it is relative to the gripper, whether it is held, whether the last command did what you wanted), and what this reply will do about it.
