@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>mini-RUA: the whole harness</title>
+<style>
+/* A 1920 x 1080 stage whose picture is a function of time only: show(scene, t) draws second t of a scene.
+   Filmed frame by frame by film.js; nothing here runs on its own clock. */
+:root{ --ink:#1f1f1f; --sub:#5f5f5f; --faint:#8a8a8a; --line:#d9d9d9; --grid:#ececec; --blue:#1764C4; --tint:#EEF4FC; --well:#f6f6f4; }
+*{box-sizing:border-box}
+html,body{margin:0; background:#fff}
+body{width:1920px; height:1080px; overflow:hidden; font-family:"Inter",system-ui,sans-serif; color:var(--ink); -webkit-font-smoothing:antialiased}
+.scene{position:absolute; inset:0; width:1920px; height:1080px; display:none; background:#fff}
+.abs{position:absolute}
+.mono{font-family:"DejaVu Sans Mono","Liberation Mono",monospace}
+
+/* ---------- scene A: the title */
+#A .name{left:0; right:0; top:318px; text-align:center; font-size:176px; font-weight:700; letter-spacing:-.035em}
+#A .what{left:0; right:0; top:548px; text-align:center; font-size:58px; font-weight:500; color:var(--ink)}
+#A .chips{left:0; right:0; top:690px; display:flex; justify-content:center; gap:26px}
+#A .chip{font-size:36px; padding:16px 34px; border:2.5px solid var(--ink); border-radius:999px; background:#fff}
+#A .chip.b{border-color:var(--blue); color:var(--blue); background:var(--tint); font-weight:600}
+
+/* ---------- scene B: the harness with a real episode */
+#B h1{left:96px; top:54px; margin:0; font-size:60px; font-weight:700; letter-spacing:-.02em}
+#B .where{right:96px; top:78px; font-size:27px; color:var(--sub)}
+.box{position:absolute; top:236px; height:104px; border:2.5px solid var(--ink); border-radius:18px; background:#fff; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center}
+.box b{font-size:31px; font-weight:600; line-height:1.15}
+.box span{font-size:20px; color:var(--sub); margin-top:5px}
+.box.opt{border-style:dashed; border-color:var(--faint)}
+.box.opt b{color:var(--sub)} 
+.box.on{border-color:var(--blue); background:var(--tint)}
+.box.on b{color:var(--blue)}
+.box.done.on{background:var(--blue)} .box.done.on b{color:#fff}
+#loop{position:absolute; left:640px; top:164px; width:760px; height:204px; border:2.5px solid var(--blue); border-radius:24px; background:var(--tint)}
+#loop .lab{position:absolute; left:26px; top:14px; font-size:27px; font-weight:700; color:var(--blue)}
+#loop .lab small{font-size:21px; font-weight:400; color:var(--sub); margin-left:12px}
+.arr{position:absolute; height:0; border-top:2.5px solid var(--ink)}
+.arr::after{content:""; position:absolute; right:-2px; top:-9.5px; border-left:15px solid var(--ink); border-top:8px solid transparent; border-bottom:8px solid transparent}
+.arr.rev::after{right:auto; left:-2px; border-left:none; border-right:15px solid var(--ink)}
+.arr.on{border-color:var(--blue)} .arr.on::after{border-left-color:var(--blue)} .arr.rev.on::after{border-right-color:var(--blue)}
+.albl{position:absolute; font-size:20px; color:var(--sub); text-align:center; width:200px}
+.albl.on{color:var(--blue); font-weight:600}
+.dot{position:absolute; width:22px; height:22px; margin:-11px 0 0 -11px; border-radius:50%; background:var(--blue); opacity:0}
+#says{left:96px; right:96px; top:392px; font-size:31px; line-height:1.3; color:var(--ink)}
+#says b{color:var(--blue); font-weight:700; margin-right:14px}
+.card{position:absolute; top:470px; height:548px; border:2px solid var(--line); border-radius:22px; background:#fff}
+.card h3{position:absolute; left:28px; top:18px; margin:0; font-size:25px; font-weight:600; color:var(--ink)}
+.card h3 small{font-weight:400; color:var(--sub); font-size:22px; margin-left:10px}
+#sees{left:96px; width:880px}
+#sayc{left:1008px; width:816px}
+.cam{position:absolute; border-radius:12px; overflow:hidden; border:1.5px solid var(--line); background:#eee}
+.cam img{position:absolute; inset:0; width:100%; height:100%; object-fit:cover; opacity:0}
+#front{left:28px; top:66px; width:452px; height:452px}
+#wrist{left:500px; top:66px; width:352px; height:352px}
+.camlab{position:absolute; font-size:20px; color:#fff; background:rgba(0,0,0,.55); padding:4px 12px; border-radius:8px; left:12px; bottom:12px}
+#turn{left:500px; top:438px; font-size:25px; color:var(--sub)}
+#turn b{font-size:50px; font-weight:700; color:var(--ink); margin-right:8px; letter-spacing:-.02em}
+#reply{left:28px; right:28px; top:70px; font-size:25px; line-height:1.5; white-space:pre-wrap; color:var(--ink)}
+#reply .say{font-family:"Inter",sans-serif; color:var(--sub); font-size:25px}
+#log{left:28px; right:28px; top:66px}
+.past{display:flex; align-items:center; gap:14px; height:40px; font-size:20px; color:var(--faint)}
+.past i,.now i{flex:none; width:30px; height:30px; border-radius:50%; border:1.5px solid var(--line); font-style:normal; font-family:"Inter",sans-serif; font-size:17px; display:grid; place-items:center; color:var(--sub)}
+.past code{font-family:inherit; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; flex:1}
+.past em{flex:none; font-style:normal; font-family:"Inter",sans-serif; font-size:19px}
+.now{display:flex; gap:14px; margin-top:8px; font-size:25px; line-height:1.5; color:var(--ink)}
+.now i{background:var(--blue); border-color:var(--blue); color:#fff; margin-top:4px; font-weight:600}
+.now .txt{white-space:pre-wrap; flex:1}
+.now .say{font-family:"Inter",sans-serif; color:var(--sub)}
+.now .res{font-family:"Inter",sans-serif; font-size:22px; color:var(--sub)} .now .res b{color:var(--ink); font-weight:600}
+#solved{left:28px; right:28px; top:70px; opacity:0}
+#solved .big{font-size:86px; font-weight:700; color:var(--blue); letter-spacing:-.02em}
+#solved .nums{display:flex; gap:44px; margin-top:26px}
+#solved .n b{display:block; font-size:54px; font-weight:700; letter-spacing:-.02em}
+#solved .n span{font-size:23px; color:var(--sub)}
+#solved .note{margin-top:34px; font-size:25px; color:var(--sub); line-height:1.4}
+
+/* ---------- scene C: the result */
+#C h1{left:96px; top:70px; margin:0; font-size:60px; font-weight:700; letter-spacing:-.02em}
+#C .sub{left:96px; top:158px; font-size:29px; color:var(--sub)}
+#C .legend{right:96px; top:92px; font-size:26px; color:var(--sub); display:flex; gap:30px; align-items:center}
+#C .sw{display:inline-block; width:26px; height:26px; border-radius:6px; vertical-align:-5px; margin-right:10px}
+#C .heads{left:96px; right:96px; top:250px; font-size:25px; color:var(--sub); font-weight:600; letter-spacing:.02em}
+#C .row{left:96px; right:96px; height:118px}
+#C .row .m{position:absolute; left:0; top:22px; font-size:38px; font-weight:600}
+#C .bar{position:absolute; left:400px; height:36px; border-radius:7px}
+#C .bar.own{top:14px; background:#D9D9D9; border:1.5px solid #8a8a8a}
+#C .bar.mine{top:58px; background:var(--blue)}
+#C .val{position:absolute; font-size:27px; font-variant-numeric:tabular-nums}
+#C .val.own{top:13px; color:var(--sub)} #C .val.mine{top:57px; font-weight:700}
+#C .cost{position:absolute; right:0; top:18px; width:330px; text-align:right; font-size:46px; font-weight:700; font-variant-numeric:tabular-nums}
+#C .cost small{display:block; font-size:22px; font-weight:400; color:var(--sub); margin-top:2px}
+#C .line{left:96px; right:96px; top:806px; font-size:54px; font-weight:700; letter-spacing:-.015em}
+#C .line em{font-style:normal; color:var(--blue)}
+#C .foot{left:96px; right:96px; top:928px; font-size:31px; color:var(--sub); display:flex; justify-content:space-between}
+#C .foot b{color:var(--ink); font-weight:600}
+</style>
+</head>
+<body>
+<div class="scene" id="A">
+  <div class="abs name">mini-RUA</div>
+  <div class="abs what">A minimal robot-use agent</div>
+  <div class="abs chips"><div class="chip">any vision model</div><div class="chip">any robot</div><div class="chip b">one loop of 100 lines</div></div>
+</div>
+
+<div class="scene" id="B">
+  <h1 class="abs">The whole harness</h1>
+  <div class="abs where">a real episode: Opus 5.6 on LIBERO</div>
+  <div class="box" id="bTask" style="left:96px; width:204px"><b>Task</b><span>one sentence</span></div>
+  <div class="arr" id="a1" style="left:306px; width:40px; top:288px"></div>
+  <div class="box" id="bGoal" style="left:352px; width:238px"><b>Goal step</b><span>one call first</span></div>
+  <div class="arr" id="a2" style="left:596px; width:40px; top:288px"></div>
+  <div id="loop"><div class="lab">The loop<small>100 lines, one conversation</small></div></div>
+  <div class="box" id="bModel" style="left:668px; width:250px"><b>Model</b><span>any vision LLM</span></div>
+  <div class="arr" id="aCmd" style="left:928px; width:182px; top:268px"></div>
+  <div class="albl" id="lCmd" style="left:919px; top:236px">JSON commands</div>
+  <div class="arr rev" id="aObs" style="left:928px; width:182px; top:310px"></div>
+  <div class="albl" id="lObs" style="left:919px; top:318px">images, state</div>
+  <div class="box" id="bRobot" style="left:1122px; width:250px"><b>Robot</b><span>any adapter</span></div>
+  <div class="arr" id="a3" style="left:1406px; width:40px; top:288px"></div>
+  <div class="box opt" id="bCheck" style="left:1452px; width:208px"><b>Finish check</b><span>optional</span></div>
+  <div class="arr" id="a4" style="left:1666px; width:40px; top:288px"></div>
+  <div class="box done" id="bDone" style="left:1712px; width:112px"><b>Done</b></div>
+  <div class="dot" id="dot"></div>
+  <div class="abs" id="says"></div>
+
+  <div class="card" id="sees">
+    <h3>What the model sees<small id="seesN"></small></h3>
+    <div class="cam" id="front"><div class="camlab" style="z-index:2">front camera</div></div>
+    <div class="cam" id="wrist"><div class="camlab" style="z-index:2">wrist camera</div></div>
+    <div class="abs" id="turn"></div>
+  </div>
+  <div class="card" id="sayc">
+    <h3 id="saycH">What the model says</h3>
+    <div class="abs mono" id="reply"></div>
+    <div class="abs mono" id="log"></div>
+    <div class="abs" id="solved">
+      <div class="big">Solved</div>
+      <div class="nums"><div class="n"><b>7</b><span>turns</span></div><div class="n"><b>13</b><span>commands</span></div><div class="n"><b>46 s</b><span>start to finish</span></div><div class="n"><b>$0.13</b><span>model cost</span></div></div>
+      <div class="note">The model said finish by itself.<br>The benchmark then checked the final state.</div>
+    </div>
+  </div>
+</div>
+
+<div class="scene" id="C">
+  <h1 class="abs">Against each model's default harness</h1>
+  <div class="abs sub">Codex for GPT models, Claude Code for Opus models. Seven benchmarks, 2,562 episodes a model.</div>
+  <div class="abs legend"><span><i class="sw" style="background:#D9D9D9; border:1.5px solid #8a8a8a"></i>default harness</span><span><i class="sw" style="background:var(--blue)"></i>mini-RUA</span></div>
+  <div class="abs heads"><span style="position:absolute; left:400px">TASKS SOLVED</span><span style="position:absolute; right:0">COST OF MINI-RUA</span></div>
+  <div id="rows"></div>
+  <div class="abs line">About as many tasks solved, for <em>82% to 101%</em> of the cost.</div>
+  <div class="abs foot"><span><b>github.com/yunbeiz/mini-RUA</b> &nbsp;·&nbsp; MIT</span><span>100 lines &nbsp;·&nbsp; 14 models run in the same loop</span></div>
+</div>
+
+<script>
+/* ---------- the episode: Opus 5.6, LIBERO-Object task 0, initial state 1 (its own replies and results, unchanged) */
+const TASK = "pick up the alphabet soup and place it in the basket";
+const GOAL = "Alphabet soup: the blue can with yellow/orange lettering and a grey metal lid, standing behind the red milk carton \u2026 It must end up fully inside the basket, below the rim and within its four walls, resting there and released from the gripper.";
+const TURNS = [
+  {say:"Moving above the can's estimated position to localize it.", cmds:['{"move": {"x": -0.08, "y": -0.24, "z": 0.3}}'], res:["done"]},
+  {cmds:['{"move": {"x": -0.1, "y": -0.243, "z": 0.17}}'], res:["done"]},
+  {cmds:['{"move": {"x": -0.115, "y": -0.244, "z": 0.11}}'], res:["done"]},
+  {cmds:['{"move": {"x": -0.115, "y": -0.241, "z": 0.05}}', '{"move": {"grip": 1.0}}', '{"move": {"z": 0.3}}', '{"move": {"x": -0.05, "y": 0.2, "z": 0.3}}'], res:["done","done","done","done"]},
+  {cmds:['{"move": {"x": 0.015, "y": 0.268, "z": 0.3}}'], res:["done"]},
+  {cmds:['{"move": {"x": 0.0, "y": 0.257, "z": 0.3}}', '{"move": {"z": 0.15}}', '{"move": {"grip": -1.0}}', '{"move": {"z": 0.32}}', '{"move": {"x": -0.1}}'], res:["done","done","done","done","done"]},
+  {finish:true}
+];
+/* each model over its seven benchmarks: success in the default harness and in mini-RUA (percent), mini-RUA's cost as a share */
+const RESULTS = [["GPT-6 Astra", 62.1, 71.1, 82], ["Opus 5.5", 42.7, 47.8, 87], ["GPT-6.2 Astra", 77.0, 77.2, 90], ["Opus 5.6", 92.3, 92.7, 101]];
+const DUR = {A: 3.4, B: 26.0, C: 7.0};
+const $ = id => document.getElementById(id);
+const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+const ease = x => { x = clamp(x); return x * x * (3 - 2 * x); };
+const ramp = (t, t0, d) => ease((t - t0) / d);
+const esc = s => s.replace(/&/g, "&amp;").replace(/</g, "&lt;");
+const replyText = k => { const u = TURNS[k]; return u.finish ? '{"finish": true}' : (u.cmds.length === 1 ? "[" + u.cmds[0] + "]" : "[" + u.cmds.join(",\n ") + "]"); };
+
+/* the camera images, all loaded up front and stacked; opacity picks the turn */
+for (const cam of ["front", "wrist"]) for (let k = 1; k <= 7; k++) {
+  const im = new Image(); im.src = `ep/00${k}-${cam}.jpg`; im.id = `${cam}${k}`; $(cam).appendChild(im);
+}
+/* the rows of scene C */
+RESULTS.forEach(([m, own, mine, cost], i) => {
+  const d = cost - 100, r = document.createElement("div"); r.className = "abs row"; r.style.top = (300 + i * 122) + "px";
+  r.innerHTML = `<div class="m">${m}</div><div class="bar own" data-v="${own}"></div><div class="val own">${own.toFixed(1)}%</div><div class="bar mine" data-v="${mine}"></div><div class="val mine">${mine.toFixed(1)}%</div>` +
+    `<div class="cost" style="color:${d < 0 ? "var(--blue)" : "var(--ink)"}">${d < 0 ? "\u2212" + (-d) : "+" + d}%<small>${d < 0 ? "cheaper" : "more"}</small></div>`;
+  $("rows").appendChild(r);
+});
+
+const T = {row: 0.2, task: 1.3, goal: 3.6, loop: 7.4, per: 2.1, done: 0};      // when each stage of scene B begins
+T.done = T.loop + 7 * T.per - 0.5;
+function sceneA(t) {
+  const q = (sel, t0, d = 0.5, dy = 26) => { const e = document.querySelector(sel), a = ramp(t, t0, d); e.style.opacity = a; e.style.transform = `translateY(${(1 - a) * dy}px)`; };
+  q("#A .name", 0.1, 0.6); q("#A .what", 0.6);
+  document.querySelectorAll("#A .chip").forEach((c, i) => { const a = ramp(t, 1.15 + i * 0.28, 0.4); c.style.opacity = a; c.style.transform = `translateY(${(1 - a) * 22}px)`; });
+}
+function sceneB(t) {
+  const parts = ["bTask", "a1", "bGoal", "a2", "loop", "bModel", "aCmd", "lCmd", "aObs", "lObs", "bRobot", "a3", "bCheck", "a4", "bDone"];
+  parts.forEach((id, i) => { const a = ramp(t, T.row + i * 0.055, 0.35); $(id).style.opacity = a; });
+  const stage = t < T.task ? "" : t < T.goal ? "task" : t < T.loop ? "goal" : t < T.done ? "loop" : "done";
+  const k = stage === "loop" ? Math.min(6, Math.floor((t - T.loop) / T.per)) : stage === "done" ? 6 : 0, u = stage === "loop" ? t - T.loop - k * T.per : 0;
+  $("bTask").classList.toggle("on", stage === "task"); $("bGoal").classList.toggle("on", stage === "goal"); $("bDone").classList.toggle("on", stage === "done");
+  // the line under the row: what is happening now
+  const line = {"": "", task: `<b>Task</b>\u201c${TASK}\u201d`, goal: "<b>Goal step</b>Before anything moves, one call writes down what done will look like.",
+                loop: "<b>The loop</b>The model sees the cameras and replies with JSON commands. The robot runs them.", done: "<b>Done</b>The model says finish, and the episode ends."}[stage];
+  const start = {task: T.task, goal: T.goal, loop: T.loop, done: T.done}[stage] || 0;
+  $("says").innerHTML = line; $("says").style.opacity = ramp(t, start, 0.3);
+  // the two cards
+  const cards = ramp(t, T.goal + 0.1, 0.5); $("sees").style.opacity = cards; $("sayc").style.opacity = cards;
+  const shown = stage === "loop" || stage === "done" ? k + 1 : 1, fadeIn = stage === "loop" && k > 0 ? ramp(u, 0, 0.35) : 1;
+  for (const cam of ["front", "wrist"]) for (let j = 1; j <= 7; j++)
+    $(cam + j).style.opacity = j === shown ? 1 : (j === shown - 1 && fadeIn < 1 ? 1 : 0), $(cam + j).style.zIndex = j === shown ? 1 : 0, j === shown && ($(cam + j).style.opacity = fadeIn);
+  if (shown > 1) for (const cam of ["front", "wrist"]) $(cam + (shown - 1)).style.opacity = fadeIn < 1 ? 1 : 0;
+  $("turn").innerHTML = stage === "loop" || stage === "done" ? `<b>Turn ${k + 1}</b>of 7` : stage === "goal" ? "the first images" : "";
+  $("seesN").textContent = "";
+  // goal text, then the replies
+  const solved = stage === "done" ? ramp(t, T.done + 0.25, 0.45) : 0;
+  $("solved").style.opacity = solved; $("solved").style.transform = `translateY(${(1 - solved) * 18}px)`;
+  let reply = "", log = "", head = stage === "done" ? "The result" : "What the model says";
+  if (stage === "goal") {
+    head = "What done will look like <small>written by the model</small>";
+    const n = Math.floor(GOAL.length * clamp((t - T.goal - 0.5) / 2.2));
+    reply = `<span class="say" style="color:var(--ink); line-height:1.45">${esc(GOAL.slice(0, n))}</span>`;
+  } else if (stage === "loop") {
+    for (let j = 0; j < k; j++) {                                // the conversation so far, one line a turn
+      const past = TURNS[j], more = past.cmds.length - 1;
+      log += `<div class="past"><i>${j + 1}</i><code>[${esc(past.cmds[0])}${more ? `, \u2026 ${more} more` : ""}]</code><em>robot: done${more ? " \u00d7" + (more + 1) : ""}</em></div>`;
+    }
+    const turn = TURNS[k], text = replyText(k), n = Math.floor(text.length * clamp((u - 0.62) / 0.62));
+    log += `<div class="now"><i>${k + 1}</i><div class="txt">` + (turn.say ? `<span class="say">${esc(turn.say)}</span>\n` : "") + esc(text.slice(0, n)) +
+           (!turn.finish && u > 1.72 ? `\n<span class="res"><b>Robot:</b> ${turn.res.join("; ")}</span>` : "") + "</div></div>";
+  }
+  $("saycH").innerHTML = head; $("reply").innerHTML = reply; $("log").innerHTML = solved > 0 ? "" : log;
+  // the loop: a dot carries images to the model, then commands to the robot
+  const last = stage === "loop" && TURNS[k].finish;
+  const obs = stage === "loop" && u < 0.62, cmd = stage === "loop" && !last && u >= 1.24 && u < 1.72;
+  $("aObs").classList.toggle("on", obs); $("lObs").classList.toggle("on", obs); $("aCmd").classList.toggle("on", cmd); $("lCmd").classList.toggle("on", cmd);
+  $("bRobot").classList.toggle("on", stage === "loop" && !last && (u < 0.12 || u >= 1.6));
+  $("bModel").classList.toggle("on", stage === "loop" && u >= 0.5 && u < 1.3);
+  const dot = $("dot"); dot.style.opacity = 0;
+  if (stage === "loop") {
+    if (u >= 0.1 && u < 0.52) { const a = ease((u - 0.1) / 0.42); dot.style.left = (1110 - a * 182) + "px"; dot.style.top = "311px"; dot.style.opacity = 1; }
+    else if (!last && u >= 1.24 && u < 1.66) { const a = ease((u - 1.24) / 0.42); dot.style.left = (928 + a * 182) + "px"; dot.style.top = "269px"; dot.style.opacity = 1; }
+    else if (last && u >= 1.3 && u < 1.62) { const a = ease((u - 1.3) / 0.32); dot.style.left = (1380 + a * 330) + "px"; dot.style.top = "289px"; dot.style.opacity = 1; }
+  }
+  $("a3").classList.toggle("on", last && u >= 1.3 || stage === "done"); $("a4").classList.toggle("on", last && u >= 1.3 || stage === "done");
+}
+function sceneC(t) {
+  const q = (sel, t0, d = 0.45) => { const e = document.querySelector(sel), a = ramp(t, t0, d); e.style.opacity = a; e.style.transform = `translateY(${(1 - a) * 20}px)`; };
+  q("#C h1", 0.05); q("#C .sub", 0.3); q("#C .legend", 0.5); q("#C .heads", 0.6);
+  document.querySelectorAll("#C .row").forEach((r, i) => {
+    const t0 = 0.75 + i * 0.32, a = ramp(t, t0, 0.35); r.style.opacity = a;
+    r.querySelectorAll(".bar").forEach(b => { const w = 9.2 * +b.dataset.v * ramp(t, t0 + 0.05, 0.75); b.style.width = w + "px"; b.nextElementSibling.style.left = (400 + w + 16) + "px"; });
+    r.querySelector(".cost").style.opacity = ramp(t, t0 + 0.55, 0.4);
+  });
+  q("#C .line", 2.75, 0.55); q("#C .foot", 3.5, 0.5);
+}
+window.DUR = DUR;
+window.show = (scene, t) => {
+  for (const s of ["A", "B", "C"]) $(s).style.display = s === scene ? "block" : "none";
+  ({A: sceneA, B: sceneB, C: sceneC})[scene](t);
+};
+window.ready = () => Promise.all([...document.images].map(im => im.decode ? im.decode().catch(() => {}) : 0)).then(() => document.fonts.ready);
+const P = new URLSearchParams(location.search);
+window.ready().then(() => window.show(P.get("s") || "B", +(P.get("t") || 12)));
+</script>
+</body>
+</html>

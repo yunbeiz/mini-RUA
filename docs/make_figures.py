@@ -57,12 +57,6 @@ def style(sizes=(10, 9, 8)):
         "savefig.pad_inches": 0.06, "figure.facecolor": "white"})
 
 
-def wilson(solved, n, z=1.96):
-    """95% interval of a share, in percent."""
-    p, d = solved / n, 1 + z * z / n
-    half = z * np.sqrt(p * (1 - p) / n + z * z / (4 * n * n)) / d
-    return 100 * ((p + z * z / (2 * n)) / d - half), 100 * ((p + z * z / (2 * n)) / d + half)
-
 def summary(episodes):
     """One row per panel, model and system: episodes, success rate in percent, mean cost per episode."""
     panel = {b: title for _, panels in ROWS for title, benchmarks in panels for b in benchmarks}
@@ -129,26 +123,23 @@ def place(ax, fig, names, pairs, size, own=5.0, mine=4.4):
                 path_effects=[effects.withStroke(linewidth=2.2, foreground="white")])
 
 
-def headline(episodes, style_it=True, sizes=(12, 10, 9)):
-    """Figure 1: LIBERO's test set as one chart of success rate against cost per episode (log scale), laid out the way
-    model releases plot score against cost per task. Each model is an open circle (its default harness) and a blue
-    one (mini-RUA), with an arrow between them and its name beside them."""
-    if style_it:
-        style(sizes)
-    here = summary(episodes); here = here[here.panel == "LIBERO"]
-    most = int(here.episodes.max())
-    fig, ax = plt.subplots(figsize=(7.2, 5.7))
-    fig.subplots_adjust(left=0.1, right=0.975, top=0.8, bottom=0.17)
-    fig.text(0.022, 0.955, "LIBERO test set", ha="left", va="center", fontsize=sizes[0], fontweight="bold")
-    fig.text(0.975, 0.955, "Success rate vs. cost", ha="right", va="center", fontsize=sizes[1], color=SUB)
-    ax.set_xscale("log"); ax.set_xlim(0.3, 1.8); ax.set_ylim(35, 100)
-    ax.set_xticks([0.4, 0.6, 0.8, 1, 1.5]); ax.set_xticklabels(["0.40", "0.60", "0.80", "1", "1.50"]); ax.minorticks_off()
-    ax.set_yticks(range(40, 101, 10))
+def headline_axes(ax, fig, here, sizes, scale="log"):
+    """The LIBERO chart on one axes: per model an open circle (default harness) and a blue one (mini-RUA), an arrow between
+    them and the name beside them. scale is "log" or "linear" for the cost axis. Returns the two marker styles."""
+    if scale == "log":
+        ax.set_xscale("log"); ax.set_xlim(0.31, 1.7)
+        ax.set_xticks([0.4, 0.6, 0.8, 1, 1.5]); ax.set_xticklabels(["0.40", "0.60", "0.80", "1", "1.50"]); ax.minorticks_off()
+        ax.set_xlabel("Cost per episode (USD, log scale)", fontsize=sizes[1], labelpad=8)
+    else:
+        ax.set_xlim(0.2, 1.6); ax.set_xticks([0.4, 0.6, 0.8, 1.0, 1.2, 1.4]); ax.set_xticklabels(["0.40", "0.60", "0.80", "1", "1.20", "1.40"])
+        ax.set_xlabel("Cost per episode (USD)", fontsize=sizes[1], labelpad=8)
+    ax.set_ylim(35, 100); ax.set_yticks(range(40, 101, 10))
     ax.yaxis.grid(True, color=GRID, linewidth=0.9, zorder=0); ax.set_axisbelow(True)
-    ax.set_xlabel("Cost per episode (USD, log scale)", fontsize=sizes[1], labelpad=8); ax.set_ylabel("Success rate (%)", fontsize=sizes[1], labelpad=8)
+    ax.set_ylabel("Success rate (%)", fontsize=sizes[1], labelpad=8)
     own_style = dict(markerfacecolor="white", markeredgecolor=FAINT, markeredgewidth=1.9, linestyle="none")
     mine_style = dict(markerfacecolor=BLUE, markeredgecolor="white", markeredgewidth=0.8, linestyle="none")
-    pt, names, pairs, starred = fig.dpi / 72, [], [], False
+    fig.canvas.draw()                                             # so that the axes has its place before lengths are measured
+    pt, names, pairs = fig.dpi / 72, [], []
     for model in MODELS:
         g = here[here.model == model]
         own, mine = g[~g.mine].iloc[0], g[g.mine].iloc[0]
@@ -158,14 +149,26 @@ def headline(episodes, style_it=True, sizes=(12, 10, 9)):
                         arrowprops=dict(arrowstyle="-|>", color=SUB, linewidth=1.6, mutation_scale=12, shrinkA=7, shrinkB=6.5))
         ax.plot(own.usd, own.solved, "o", markersize=11.5, zorder=4, **own_style)
         ax.plot(mine.usd, mine.solved, "o", markersize=9.5, zorder=5, **mine_style)
-        names.append(model + "*" * bool(mine.episodes < most)); pairs.append((a, b))
-        starred = starred or mine.episodes < most
+        names.append(model); pairs.append((a, b))
     place(ax, fig, names, pairs, sizes[1], own=7.8, mine=6.6)
+    return own_style, mine_style
+
+
+def headline(episodes, style_it=True, sizes=(12, 10, 9), scale="log"):
+    """Figure 1: LIBERO's test set as one chart of success rate against cost per episode (log scale), laid out the way
+    model releases plot score against cost per task. Each model is an open circle (its default harness) and a blue
+    one (mini-RUA), with an arrow between them and its name beside them."""
+    if style_it:
+        style(sizes)
+    here = summary(episodes); here = here[here.panel == "LIBERO"]
+    fig, ax = plt.subplots(figsize=(7.2, 5.4))
+    fig.subplots_adjust(left=0.1, right=0.975, top=0.79, bottom=0.125)
+    fig.text(0.022, 0.952, "LIBERO test set", ha="left", va="center", fontsize=sizes[0], fontweight="bold")
+    fig.text(0.975, 0.952, "Success rate vs. cost", ha="right", va="center", fontsize=sizes[1], color=SUB)
+    own_style, mine_style = headline_axes(ax, fig, here, sizes, scale)
     handles = [ax.plot([], [], "o", markersize=9.5, **mine_style)[0], ax.plot([], [], "o", markersize=11.5, **own_style)[0]]
-    fig.legend(handles, ["mini-RUA", "Default harness (Codex for GPT models, Claude Code for Opus models)"], loc="upper left", bbox_to_anchor=(0.008, 0.925),
+    fig.legend(handles, ["mini-RUA", "Default harness (Codex for GPT models, Claude Code for Opus models)"], loc="upper left", bbox_to_anchor=(0.008, 0.92),
                ncols=2, frameon=False, fontsize=sizes[1], handletextpad=0.2, columnspacing=1.8)
-    note = f"n = {most:,} episodes per model" + ("; * 400 of them" if starred else "") + ". GPT-6 Astra runs in mini-RUA with its finish check on."
-    fig.text(0.022, 0.03, note, ha="left", va="center", fontsize=sizes[2], color=SUB)
     return fig
 
 
@@ -182,7 +185,8 @@ def pooled(episodes, style_it=True, sizes=(10, 9, 8)):
     fig, axes = plt.subplots(1, 2, figsize=(7.2, 4.1))
     fig.subplots_adjust(left=0.03, right=0.985, top=0.67, bottom=0.2, wspace=0.1)
     fig.text(0.03, 0.95, "Each model over all of its benchmarks", ha="left", va="center", fontsize=sizes[0], fontweight="bold")
-    fig.text(0.985, 0.95, "Same model, same episodes", ha="right", va="center", fontsize=sizes[1], color=SUB)
+    counts = sorted(set(r[1] for r in rows))
+    fig.text(0.985, 0.95, f"Same model, same {counts[0]:,} episodes" if len(counts) == 1 else "Same model, same episodes", ha="right", va="center", fontsize=sizes[1], color=SUB)
     fig.legend([Patch(facecolor=GREY, edgecolor=FAINT, linewidth=0.8), Patch(facecolor=BLUE)], ["Default harness (Codex or Claude Code)", "mini-RUA"],
                loc="upper left", bbox_to_anchor=(0.018, 0.915), ncols=2, frameon=False, fontsize=sizes[1], handlelength=1.1, handletextpad=0.5, columnspacing=1.8)
     panels = (("Success rate (%)", "Higher is better", 2, "{:.1f}", 100), ("Cost per episode ($)", "Lower is better", 4, "{:.2f}", 1.5))
@@ -200,7 +204,7 @@ def pooled(episodes, style_it=True, sizes=(10, 9, 8)):
                 change = f"{abs(share)}% " + ("cheaper" if share < 0 else "more") if share else "same"
             ax.text(k, max(own, mine) + 0.15 * limit, change, ha="center", va="bottom", fontsize=sizes[1], fontweight="bold")
         ax.set_xlim(-0.6, len(rows) - 0.4); ax.set_ylim(0, 1.36 * limit); ax.set_yticks([])
-        ax.set_xticks(range(len(rows))); ax.set_xticklabels([f"{r[0]}\nn = {r[1]:,}" for r in rows], fontsize=sizes[2])
+        ax.set_xticks(range(len(rows))); ax.set_xticklabels([r[0] if len(counts) == 1 else f"{r[0]}\nn = {r[1]:,}" for r in rows], fontsize=sizes[2])
         ax.spines["left"].set_visible(False); ax.tick_params(axis="x", length=0, pad=6)
         ax.text(0.0, 1.2, title, transform=ax.transAxes, ha="left", va="bottom", fontsize=sizes[0], fontweight="bold")
         ax.text(0.0, 1.09, cue, transform=ax.transAxes, ha="left", va="bottom", fontsize=sizes[2], color=SUB, fontstyle="italic")
@@ -274,26 +278,21 @@ def components(episodes, settings, style_it=True, sizes=(10, 9, 8)):
     for name, setting in (("Codex (default harness)", "own agent (Codex)"), ("mini-RUA: the loop alone", "loop alone"),
                           ("+ finish check", "loop + finish check"), ("+ goal step", "loop + goal step + finish check")):
         r = s.loc[setting]
-        rows.append((name, r["solved %"], r["solved lo"], r["solved hi"], r["$ per episode, as run"], r["$ lo"], r["$ hi"], r["median s"], r["time lo"], r["time hi"]))
+        rows.append((name, r["solved %"], r["$ per episode, as run"], r["median s"]))
     g = episodes[(episodes.benchmark == "LIBERO, 400 episodes") & (episodes.model == "GPT-6 Astra") & (episodes.system == "mini-RUA")]
-    pick = np.random.default_rng(0).integers(0, len(g), (2000, len(g)))
-    usd, wall = g.usd.to_numpy()[pick].mean(1), np.median(g.wall.to_numpy()[pick], 1)
-    lo, hi = wilson(g.success.sum(), len(g))
-    rows.append(("+ images kept longer (released)", 100 * g.success.mean(), lo, hi, g.usd.mean(), *np.percentile(usd, [2.5, 97.5]),
-                 g.wall.median(), *np.percentile(wall, [2.5, 97.5])))
+    rows.append(("+ images kept longer (released)", 100 * g.success.mean(), g.usd.mean(), g.wall.median()))
     fig, axes = plt.subplots(1, 3, figsize=(7.2, 2.6), sharey=True)
     fig.subplots_adjust(left=0.335, right=0.985, top=0.89, bottom=0.2, wspace=0.24)
     y = np.arange(len(rows))[::-1]
-    measures = ((1, "Success rate (%)", 100, "{:.1f}", "higher is better \u2192", BLUE), (4, "Cost per episode ($)", 1.75, "{:.2f}", "\u2190 lower is better", RED),
-                (7, "Median time (s)", 190, "{:.0f}", "\u2190 lower is better", GREEN))
+    measures = ((1, "Success rate (%)", 100, "{:.1f}", "higher is better \u2192", BLUE), (2, "Cost per episode ($)", 1.75, "{:.2f}", "\u2190 lower is better", RED),
+                (3, "Median time (s)", 190, "{:.0f}", "\u2190 lower is better", GREEN))
     for ax, (col, name, limit, fmt, cue, color) in zip(axes, measures):
         pale = tuple(1 - 0.36 * (1 - np.array(to_rgb(color))))                 # the same colour, lighter, for the settings before the released one
         for i, row in enumerate(rows):
             own, last = i == 0, i == len(rows) - 1
             ax.barh(y[i], row[col], height=0.62, zorder=2, color=GREY if own else (color if last else pale),
                     edgecolor=FAINT if own else color, linewidth=0.8 if own else 0.6)
-            ax.plot([row[col + 1], row[col + 2]], [y[i]] * 2, color=INK, linewidth=0.8, zorder=3)
-            ax.text(row[col + 2] + 0.025 * limit, y[i], fmt.format(row[col]), ha="left", va="center", fontsize=sizes[1], zorder=4)
+            ax.text(row[col] + 0.025 * limit, y[i], fmt.format(row[col]), ha="left", va="center", fontsize=sizes[1], zorder=4)
         ax.set_xlim(0, limit); ax.set_xlabel(name, fontsize=sizes[1]); ax.set_ylim(-0.6, len(rows) - 0.4)
         ax.xaxis.grid(True, color=GRID, linewidth=0.7, zorder=0); ax.set_axisbelow(True)
         ax.spines["bottom"].set_visible(False); ax.tick_params(axis="x", length=0); ax.tick_params(axis="y", length=0)
