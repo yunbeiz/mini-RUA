@@ -1,7 +1,7 @@
 # Results with the release setting
 
 All 28 pairs of model and benchmark behind the figures in the [README](../README.md), the reading of them, and the
-table of fourteen models. Runs of 2026-12-24 and 2026-12-25. What was measured before, with other settings, is in
+table of fourteen models. Runs of 2026-12-24 to 2026-12-26. What was measured before, with other settings, is in
 [results.md](results.md).
 
 
@@ -21,9 +21,9 @@ it says finish too early (229 of the 400 LIBERO episodes instead of 277).
 | Benchmark | Model | Episodes | Solved: mini-RUA / own agent | Difference, points | Cost, % of own agent's | Median time, % |
 |---|---|---|---|---|---|---|
 | LIBERO | GPT-6 Astra + check | 2000 | 1430 / 1272 | +7.9 (+5.7 to +10.2) | 82 (79 to 85) | 115 (110 to 121) |
-|  | GPT-6.2 Astra | 400 | 305 / 311 | -1.5 (-6.0 to +3.0) | 103 (93 to 113) | 102 (95 to 112) |
+|  | GPT-6.2 Astra | 2000 | 1584 / 1561 | +1.2 (-1.0 to +3.2) | 89 (85 to 93) | 110 (107 to 112) |
 |  | Opus 5.5 | 2000 | 979 / 849 | +6.5 (+4.1 to +9.0) | 83 (80 to 87) | 90 (84 to 98) |
-|  | Opus 5.6 | 400 | 376 / 377 | -0.3 (-2.7 to +2.2) | 103 (94 to 113) | 125 (117 to 133) |
+|  | Opus 5.6 | 2000 | 1871 / 1864 | +0.3 (-0.8 to +1.5) | 101 (97 to 105) | 126 (122 to 129) |
 | LIBERO-Plus, 100 sampled | GPT-6 Astra + check | 100 | 73 / 68 | +5.0 (-5.0 to +15.0) | 79 (67 to 91) | 112 (91 to 131) |
 |  | GPT-6.2 Astra | 100 | 77 / 80 | -3.0 (-11.0 to +5.0) | 91 (72 to 111) | 123 (108 to 141) |
 |  | Opus 5.5 | 100 | 44 / 41 | +3.0 (-7.0 to +13.0) | 94 (82 to 109) | 101 (79 to 151) |
@@ -49,7 +49,7 @@ it says finish too early (229 of the 400 LIBERO episodes instead of 277).
 |  | Opus 5.5 | 49 | 15 / 20 | -10.2 (-24.5 to +4.1) | 120 (100 to 144) | 129 (91 to 193) |
 |  | Opus 5.6 | 49 | 37 / 39 | -4.1 (-14.3 to +6.1) | 92 (79 to 107) | 97 (87 to 147) |
 
-LIBERO is each model's LIBERO episodes together: 2,000 for GPT-6 Astra and Opus 5.5, 400 for the two newer models. Its
+LIBERO is its whole test set, 2,000 episodes, for every model. Its
 two parts separately, the 400 episodes that the parts of the harness were developed on and the other 1,600, which were
 not looked at while choosing them:
 
@@ -61,12 +61,14 @@ not looked at while choosing them:
 |  | Opus 5.5 | 400 | 207 / 175 | +8.0 (+2.8 to +13.2) | 80 (74 to 87) | 88 (71 to 104) |
 |  | Opus 5.6 | 400 | 376 / 377 | -0.3 (-2.7 to +2.2) | 103 (94 to 113) | 125 (117 to 133) |
 | LIBERO, the other 1,600 episodes | GPT-6 Astra + check | 1600 | 1153 / 1013 | +8.7 (+6.2 to +11.3) | 81 (77 to 84) | 111 (106 to 118) |
+|  | GPT-6.2 Astra | 1600 | 1279 / 1250 | +1.8 (-0.5 to +4.1) | 86 (81 to 90) | 112 (109 to 115) |
 |  | Opus 5.5 | 1600 | 772 / 674 | +6.1 (+3.3 to +8.9) | 84 (81 to 88) | 91 (84 to 101) |
+|  | Opus 5.6 | 1600 | 1495 / 1487 | +0.5 (-0.8 to +1.8) | 100 (96 to 105) | 126 (122 to 130) |
 
 The 400-episode LIBERO rows of GPT-6.2 Astra and Opus 5.5 were run on 2026-12-24 with a reply cap of 4,096 output tokens, which no
 call of theirs reached; every other row has the cap of 16,384. GPT-6 Astra and Opus 5.5 are on initial states 1 to 10 of
-every LIBERO task, the two newer models on 0 to 9; the other 1,600 episodes are initial states 0 and 11 to 49 of the same
-40 tasks. RoboTwin is scored by its own rule (its check held after some control step). On RoboCasa, Codex with GPT-6
+every LIBERO task, the two newer models on 0 to 9; the other 1,600 episodes are the remaining initial states of the same 40 tasks (0 and
+11 to 49, or 10 to 49; the two newer models' were run on 2026-12-26). RoboTwin is scored by its own rule (its check held after some control step). On RoboCasa, Codex with GPT-6
 Astra had run twice, and its two runs are averaged per task (hence the half). Three of GPT-6 Astra's 1,600 episodes
 were started twice by mistake, by two sessions writing to one folder; the run that was started first counts, and in all
 three the two runs agree on whether the episode was solved.
@@ -75,20 +77,20 @@ Per-episode rows: [results/release_setting_episodes.csv](../results/release_sett
 
 **What these runs support, and what they do not** (28 pairs of model and benchmark, LIBERO counted once; each model
 pooled over its benchmarks in [results/release_setting_by_model.csv](../results/release_setting_by_model.csv): 2,562
-episodes for GPT-6 Astra and Opus 5.5, which also ran LIBERO's other 1,600, and 962 for the two newer models).
+episodes a model, 2,000 of them LIBERO's).
 
 - *About as many episodes solved as the model's own agent, and more with two of the four models.* One pair is clearly
-  behind (Opus 5.5 on the robosuite arms, 30 against 38 of 48) and six are clearly ahead (Opus 5.5 on LIBERO; GPT-6 Astra
-  with the second look on LIBERO, LIBERO-PRO, LIBERO-MAX, the arms and RoboTwin); in the other 21 the interval includes
-  zero. Pooled: GPT-6 Astra +9.0 points (+7.0 to +10.9), Opus 5.5 +5.1 (+2.8 to +7.3), Opus 5.6 0.0 (-1.9 to +1.9),
-  GPT-6.2 Astra -2.4 (-5.4 to +0.5). Two of these need a second sentence. Opus 5.5's lead is LIBERO's,
-  which is 2,000 of its 2,562 episodes: with its seven benchmarks weighted equally it is -2.4 (-6.6 to +1.9), ahead on
-  LIBERO and LIBERO-MAX, level on LIBERO-Plus and LIBERO-PRO, behind on the three other robots. GPT-6.2 Astra is at or below Codex on all seven
-  benchmarks, never outside the interval but always in the same direction, so "level" is the most that can be said for
-  it, and "slightly behind" may be the truth.
-- *Cheaper for some models, not for all.* Cost is 72 to 151% of the own agent's and lower in 15 of the 28 pairs. Pooled:
-  GPT-6 Astra 82% (79 to 85), Opus 5.5 87% (84 to 90), GPT-6.2 Astra 97% (90 to 103), Opus 5.6 102% (96 to 109). On
-  LIBERO and its three harder relatives mini-RUA is cheaper in 12 of 16 pairs; on the other robots (robosuite arms,
+  behind (Opus 5.5 on the robosuite arms, 30 against 38 of 48) and six are clearly ahead
+  (GPT-6 Astra with the second look on LIBERO, LIBERO-PRO, LIBERO-MAX, the robosuite arms and RoboTwin; Opus 5.5 on LIBERO);
+  in the other 21 the interval includes zero. Pooled: GPT-6 Astra +9.0 (+7.0 to +10.9) points, Opus 5.5 +5.1 (+2.9 to +7.2), Opus 5.6 +0.3 (-0.8 to +1.4), GPT-6.2 Astra +0.2 (-1.6 to +2.0).
+  These pooled numbers are mostly LIBERO's, which is 2,000 of each model's 2,562 episodes. With the seven benchmarks
+  weighted equally: GPT-6 Astra +10.9 (+7.1 to +14.9), GPT-6.2 Astra -2.5 (-6.1 to +1.3), Opus 5.5 -2.4 (-6.5 to +1.8), Opus 5.6 -0.1 (-2.7 to +2.4).
+  Opus 5.5 is ahead on LIBERO and LIBERO-MAX, level on LIBERO-Plus and LIBERO-PRO, behind on the three other robots.
+  GPT-6.2 Astra is above Codex on LIBERO and at or below it on the other six,
+  never outside the interval.
+- *Cheaper for some models, not for all.* Cost is 72 to 151% of the own agent's and lower in 16 of the 28 pairs. Pooled:
+  GPT-6 Astra 82% (79 to 85), Opus 5.5 87% (84 to 90), GPT-6.2 Astra 90% (86 to 93), Opus 5.6 101% (97 to 105). On
+  LIBERO and its three harder relatives mini-RUA is cheaper in 13 of 16 pairs; on the other robots (robosuite arms,
   RoboCasa, RoboTwin) in 3 of 12, and Opus 5.5 costs half as much again as Claude Code on RoboCasa.
 - *Not faster.* The median time per episode is 69 to 166% of the own agent's and shorter in 6 of the 28 pairs.
 - *Fewer input tokens in every pair* (39 to 96%). That is not the same as cheaper: an agent CLI's input is almost all

@@ -5,7 +5,7 @@
 A general-purpose model looks at a robot's camera images and drives the robot with short JSON commands. mini-RUA is a
 simple, universal harness around that idea: any vision model, any robot, one loop. Because the harness is the same for
 every model, models can be compared inside it. Against each model's default harness (Codex, Claude Code) it solves about
-as many episodes, for 82% to 102% of the cost. It is to robots what
+as many episodes, for 82% to 101% of the cost. It is to robots what
 [mini-SWE-agent](https://github.com/SWE-agent/mini-swe-agent) is to code: small enough to read in one sitting, and a
 baseline to start from before building anything more elaborate.
 
@@ -21,8 +21,7 @@ nothing else, and has to say by itself when it is done.
 
 **Figure 1.** LIBERO's test set: success rate against cost per episode (log scale). Each model is two circles, open in
 its default harness and blue in mini-RUA, on the same episodes. Up and to the left is better. The test set is 2,000 episodes (40
-tasks, 50 initial states each) for GPT-6 Astra and Opus 5.5; the two newer models have run 400 of them (10 initial
-states per task).
+tasks, 50 initial states each), and every model ran all of them in both harnesses.
 
 <p align="center"><img src="docs/fig_overview.png" width="820" alt="Seven panels, one per benchmark: success rate against cost per episode on a log scale, each model in its default harness and in mini-RUA"></p>
 
@@ -31,8 +30,8 @@ Seven benchmarks, four models, 28 pairs.
 
 - **About as many episodes solved.** In 21 of the 28 pairs the difference is within the noise. mini-RUA is clearly
   ahead in 6 and clearly behind in 1 (Opus 5.5 on the robosuite arms).
-- **A little cheaper with most models.** Cost per episode is 72% to 151% of the default harness's, and lower in 15 of the 28
-  pairs: in 12 of 16 on LIBERO and its harder variants, in 3 of 12 on the other robots.
+- **A little cheaper with most models.** Cost per episode is 72% to 151% of the default harness's, and lower in 16 of the 28
+  pairs: in 13 of 16 on LIBERO and its harder variants, in 3 of 12 on the other robots.
 - **Not faster.** The median time per episode is shorter in only 6 of the 28 pairs.
 
 Each model over all of its benchmarks:
@@ -45,13 +44,14 @@ right. Grey is the default harness, blue is mini-RUA; the difference is written 
 | Model | Episodes | Solved: mini-RUA / own agent | Difference, points | Cost, % of own agent's |
 |---|---|---|---|---|
 | GPT-6 Astra | 2,562 | 71.1% / 62.1% | +9.0 (+7.0 to +10.9) | 82 |
-| Opus 5.5 | 2,562 | 47.8% / 42.7% | +5.1 (+2.8 to +7.3) | 87 |
-| Opus 5.6 | 962 | 91.4% / 91.4% | 0.0 (-1.9 to +1.9) | 102 |
-| GPT-6.2 Astra | 962 | 72.8% / 75.2% | -2.4 (-5.4 to +0.5) | 97 |
+| Opus 5.5 | 2,562 | 47.8% / 42.7% | +5.1 (+2.9 to +7.2) | 87 |
+| Opus 5.6 | 2,562 | 92.7% / 92.3% | +0.3 (-0.8 to +1.4) | 101 |
+| GPT-6.2 Astra | 2,562 | 77.2% / 77.0% | +0.2 (-1.6 to +2.0) | 90 |
 
-Brackets are 95% intervals. Two caveats. Opus 5.5's lead comes from LIBERO, which is 2,000 of its episodes; with its
-seven benchmarks weighted equally it is -2.4 points (-6.6 to +1.9), and it is behind on the three other robots.
-GPT-6 Astra is run with mini-RUA's optional finish check, the other three with the defaults.
+Brackets are 95% intervals. Two caveats. LIBERO is 2,000 of each model's 2,562 episodes, so these numbers are mostly
+LIBERO's. With the seven benchmarks weighted equally the differences are
++10.9 (GPT-6 Astra), -2.5 (GPT-6.2 Astra), -2.4 (Opus 5.5), -0.1 (Opus 5.6) points, and Opus 5.5 is behind
+on the three other robots. GPT-6 Astra is run with mini-RUA's optional finish check, the other three with the defaults.
 
 The same loop also ran fourteen models on the same 40 LIBERO episodes, with nothing changed per model: from 38 of 40
 solved (Opus 5.6) down to none. That table, all 28 pairs and the per-episode data are in
@@ -197,7 +197,7 @@ python docs/make_figures.py                               # the five figures
 ```
 
 Every episode behind the figures is a row in
-[results/release_setting_episodes.csv](results/release_setting_episodes.csv) (14,161 rows).
+[results/release_setting_episodes.csv](results/release_setting_episodes.csv) (20,561 rows).
 
 ## What this is not
 

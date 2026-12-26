@@ -1,8 +1,8 @@
 benchmark,model,setting,own agent,episodes,of,solved,own solved,points,points lo,points hi,$ per episode,own $,cost %,cost lo,cost hi,median s,own median s,time %,time lo,time hi,mean time %,input tokens k,own input tokens k,tokens %
 LIBERO,GPT-6 Astra,"goal step, images kept, finish check",Codex,2000,2000,1430.0,1272.0,7.9,5.7,10.2,1.162,1.415,82,79.0,85.0,128,111,115,110.0,121.0,115,553,891,62
-LIBERO,GPT-6.2 Astra,"goal step, images kept",Codex,400,400,305.0,311.0,-1.5,-6.0,3.0,0.394,0.384,103,93.0,113.0,48,47,102,95.0,112.0,123,226,333,68
+LIBERO,GPT-6.2 Astra,"goal step, images kept",Codex,2000,2000,1584.0,1561.0,1.2,-1.0,3.2,0.36,0.406,89,85.0,93.0,48,44,110,107.0,112.0,114,199,366,54
 LIBERO,Opus 5.5,"goal step, images kept",Claude Code,2000,2000,979.0,849.0,6.5,4.1,9.0,0.79,0.947,83,80.0,87.0,224,249,90,84.0,98.0,82,855,2163,40
-LIBERO,Opus 5.6,"goal step, images kept",Claude Code,400,400,376.0,377.0,-0.3,-2.7,2.2,0.419,0.407,103,94.0,113.0,84,67,125,117.0,133.0,151,285,522,55
+LIBERO,Opus 5.6,"goal step, images kept",Claude Code,2000,2000,1871.0,1864.0,0.3,-0.8,1.5,0.418,0.414,101,97.0,105.0,84,66,126,122.0,129.0,146,279,532,53
 "LIBERO-Plus, 100 sampled",GPT-6 Astra,"goal step, images kept, finish check",Codex,100,100,73.0,68.0,5.0,-5.0,15.0,1.088,1.386,79,67.0,91.0,125,111,112,91.0,131.0,110,516,881,59
 "LIBERO-Plus, 100 sampled",GPT-6.2 Astra,"goal step, images kept",Codex,100,100,77.0,80.0,-3.0,-11.0,5.0,0.364,0.401,91,72.0,111.0,56,45,123,108.0,141.0,131,203,373,54
 "LIBERO-Plus, 100 sampled",Opus 5.5,"goal step, images kept",Claude Code,100,100,44.0,41.0,3.0,-7.0,13.0,0.849,0.902,94,82.0,109.0,272,268,101,79.0,151.0,88,947,2024,47

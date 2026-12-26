@@ -6,7 +6,7 @@ success, wall, usd, input) and writes results/release_setting_pairs.csv: per ben
 systems ran, how many each solved, the difference in points, cost and median time as a share of the own agent's, each
 with a 95% interval from resampling the paired episodes 4,000 times (seed 0). Where an own agent ran an episode more than
 once (Codex with GPT-6 Astra on RoboCasa), its runs are averaged per episode first. With --libero-as-one, LIBERO is one
-benchmark (each model's 2,000 or 400 episodes) instead of two rows, as in the figures, and the table goes to
+benchmark (each model's 2,000 episodes) instead of two rows, as in the figures, and the table goes to
 results/release_setting_pairs_libero_pooled.csv. With --by-model, one row per model over all of its benchmarks, to
 results/release_setting_by_model.csv. Needs numpy and pandas.
 """
