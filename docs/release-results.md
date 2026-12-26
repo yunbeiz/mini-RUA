@@ -15,7 +15,7 @@ checks the final state. One run per episode; intervals are 95%, from resampling 
 the last 16 to 32 turns kept, no second look. GPT-6 Astra is run with the second look as well (`--check`): without it
 it says finish too early (229 of the 400 LIBERO episodes instead of 277).
 
-<p align="center"><img src="fig_overview.png" width="760" alt="Per benchmark, cost per episode against success rate: each model in its default harness and in mini-RUA"></p>
+<p align="center"><img src="fig_overview.png" width="760" alt="Per benchmark, success rate against cost per episode on a log scale: each model in its default harness and in mini-RUA"></p>
 
 <!-- release table: made by results/scripts/release_pairs.py --libero-as-one -->
 | Benchmark | Model | Episodes | Solved: mini-RUA / own agent | Difference, points | Cost, % of own agent's | Median time, % |
