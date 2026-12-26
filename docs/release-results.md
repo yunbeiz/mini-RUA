@@ -1,7 +1,7 @@
 # Results with the release setting
 
-All 28 pairs of model and benchmark behind the figures in the [README](../README.md), the reading of them, and the
-table of fourteen models. Runs of 2026-12-24 to 2026-12-26. What was measured before, with other settings, is in
+All 28 pairs of model and benchmark behind the figures in the [README](../README.md) and the
+[blog post](https://yunbeizhang.github.io/mini-rua/), the reading of them, and the table of fourteen models. Runs of 2026-12-24 to 2026-12-26. What was measured before, with other settings, is in
 [results.md](results.md).
 
 
@@ -125,3 +125,23 @@ GPT-6 Astra is run with the second look. Kimi, Qwen and Gemma keep the images of
 their requests at about 4 MB. The seven models from GPT-6.1 Terra down do not get these tasks done in this loop: most
 say finish and are wrong, Grok and Nova spend the budget first. Grok, Qwen and Kimi did no better inside their makers'
 own terminal agents on 20 of these episodes ([docs/results.md](results.md)).
+
+## Reproducing the numbers
+
+```bash
+# one LIBERO suite as in the tables, in LIBERO's own environment (more in docs/usage.md)
+python -m bench.run --model bedrock/gpt-6-astra --spec bedrock/gpt-6-astra --check bedrock/gpt-6-astra \
+       --suite libero_10 --tasks 0-9 --inits 1-10 --turns 100 --budget 4 --seconds 1500 --out runs/mine steps=3000 size=768
+python -m bench.cli_agent --agent codex --model openai.gpt-6-astra --effort low \
+       --suite libero_10 --tasks 0-9 --inits 1-10 --out runs/codex steps=3000 size=768     # the same episodes in Codex
+
+python results/scripts/release_pairs.py --libero-as-one   # the table of 28 pairs, from results/release_setting_episodes.csv
+python results/scripts/release_pairs.py --by-model        # each model over all of its benchmarks
+python docs/make_figures.py                               # the five figures
+node docs/video/film.js scene B harness.mp4               # the clip of the harness (docs/video/index.html, filmed frame by frame)
+```
+
+Every episode behind the figures is a row in
+[results/release_setting_episodes.csv](../results/release_setting_episodes.csv) (20,561 rows). The five figures
+([LIBERO](fig_headline.png), [every benchmark](fig_overview.png), [each model](fig_pooled.png),
+[the harness](fig_harness.png), [what each part adds](fig_components.png)) are drawn by [make_figures.py](make_figures.py).
