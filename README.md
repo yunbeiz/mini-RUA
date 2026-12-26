@@ -3,10 +3,10 @@
 <p align="center"><b>A minimal harness for robot-use agents: one model, one conversation, one loop of 100 lines.</b></p>
 
 <p align="center">
-  <a href="https://yunbeizhang.github.io/mini-rua/">📝 Blog post</a> &nbsp;·&nbsp;
-  <a href="docs/release-results.md">📊 All results</a> &nbsp;·&nbsp;
-  <a href="docs/usage.md">📖 Usage</a> &nbsp;·&nbsp;
-  <a href="LICENSE">⚖️ MIT license</a>
+  📝 <a href="https://yunbeizhang.github.io/mini-rua/">Blog post</a> &nbsp;·&nbsp;
+  📊 <a href="docs/release-results.md">All results</a> &nbsp;·&nbsp;
+  📖 <a href="docs/usage.md">Usage</a> &nbsp;·&nbsp;
+  ⚖️ <a href="LICENSE">MIT license</a>
 </p>
 
 A robot-use agent is a general-purpose model that looks through a robot's cameras and drives the robot with short JSON
